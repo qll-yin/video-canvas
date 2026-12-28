@@ -5,6 +5,8 @@ import { Clapperboard } from "lucide-react";
 import { toast } from "sonner";
 
 import { getAuthConfig, login, type AuthConfig } from "@/api/auth";
+import { sevenConfig } from "@/api/seven";
+import { startSeven } from "@/utils/seven";
 import { Logo } from "@/components/brand/logo";
 import { ShowcaseCaption } from "@/components/showcase/showcase-caption";
 import { ShowcaseLayers } from "@/components/showcase/showcase-layers";
@@ -56,6 +58,7 @@ export default function Login() {
   const params = new URLSearchParams(location.search);
   const destination = getDestination(location.search);
   const wantsRegister = params.get("tab") === "register";
+  const [seven, setSeven] = useState("");
   const [config, setConfig] = useState<AuthConfig | null>(null);
   const [cardOpen, setCardOpen] = useState(wantsRegister || params.has("next"));
   const [mode, setMode] = useState<AuthMode>(wantsRegister ? "register" : "login");
@@ -79,6 +82,11 @@ export default function Login() {
 
   useEffect(() => {
     let alive = true;
+    void sevenConfig()
+      .then((value) => {
+        if (alive) setSeven(value.origin);
+      })
+      .catch(() => undefined);
     getAuthConfig()
       .then((value) => alive && setConfig(value))
       // 取不到配置时只保留登录；失败的全局 toast 已弹
@@ -228,6 +236,14 @@ export default function Login() {
               onPasswordChange={setPassword}
               onSubmit={handleSubmit}
               onRegistered={handleRegistered}
+              onSeven={
+                seven
+                  ? () => {
+                      saveCarry(idea.trim());
+                      void startSeven(seven, "login", destination);
+                    }
+                  : undefined
+              }
             />
           </IdeaDock>
         </div>

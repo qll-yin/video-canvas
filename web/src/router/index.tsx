@@ -24,6 +24,7 @@ import AuditsPage from "@/pages/admin/logs";
 import EmailSettingsPage from "@/pages/admin/settings/email-settings";
 import ShowcaseSettingsPage from "@/pages/admin/settings/showcase";
 import AnnouncementsSettingsPage from "@/pages/admin/settings/announcements";
+import SevenSettingsPage from "@/pages/admin/settings/seven-settings";
 import PricingSettingsPage from "@/pages/admin/settings/pricing-settings";
 import RegisterSettingsPage from "@/pages/admin/settings/register-settings";
 import VersionSettingsPage from "@/pages/admin/settings/version-settings";
@@ -37,6 +38,7 @@ import DramaWorkspace from "@/pages/drama/workspace";
 import Home from "@/pages/home";
 import HomeLayout from "@/pages/home/layout";
 import Login from "@/pages/login";
+import { SevenRedirect } from "@/pages/login/seven";
 import MarketingDetail from "@/pages/marketing/detail";
 import MarketingList from "@/pages/marketing";
 import PayReturn from "@/pages/pay/return";
@@ -93,6 +95,8 @@ export const router = createBrowserRouter([
   {
     element: <RootLayout />,
     children: [
+      { path: "/seven/start", element: <SevenRedirect start /> },
+      { path: "/seven/callback", element: <SevenRedirect /> },
       {
         path: "/login",
         element: <Login />,
@@ -205,6 +209,7 @@ export const router = createBrowserRouter([
               { path: "settings/storage", element: <StoragePage /> },
               { path: "settings/image-processor", element: <ImageProcessorPage /> },
               { path: "settings/register", element: <RegisterSettingsPage /> },
+              { path: "settings/seven", element: <SevenSettingsPage /> },
               { path: "settings/pricing", element: <PricingSettingsPage /> },
               { path: "settings/email", element: <EmailSettingsPage /> },
               { path: "settings/announcements", element: <AnnouncementsSettingsPage /> },

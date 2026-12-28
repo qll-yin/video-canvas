@@ -71,6 +71,7 @@ export const ADMIN_NAV: AdminNavSection[] = [
       { to: "settings/storage", label: "存储配置", icon: HardDrive },
       { to: "settings/image-processor", label: "图片服务", icon: ImageDown },
       { to: "settings/register", label: "注册设置", icon: UserPlus },
+      { to: "settings/seven", label: "7Code 快捷登录", icon: KeyRound },
       { to: "settings/pricing", label: "定价设置", icon: Coins },
       { to: "settings/email", label: "邮件服务", icon: Mail },
       { to: "settings/announcements", label: "公告", icon: Megaphone },

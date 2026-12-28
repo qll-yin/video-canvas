@@ -8,6 +8,7 @@ import (
 	"net/http"
 	"os"
 	"os/exec"
+	"strconv"
 	"time"
 
 	"github.com/jackc/pgx/v5/pgxpool"
@@ -47,6 +48,7 @@ import (
 )
 
 type App struct {
+	seven  *service.SevenService
 	fx     *fx.Service
 	cfg    *config.Config
 	db     *gorm.DB
@@ -99,6 +101,15 @@ func NewApp(cfg *config.Config) (*App, error) {
 		Debug: cfg.Server.Mode == "debug", // 仅 debug 模式把验证码打到日志
 	})
 
+	cost, _ := strconv.Atoi(os.Getenv("APP_SEVEN_QUOTA_PER_UNIT"))
+	credits, _ := strconv.Atoi(os.Getenv("APP_SEVEN_CREDITS_PER_UNIT"))
+	seven := service.NewSevenDeployment(service.SevenConfig{
+		Origin:      os.Getenv("APP_SEVEN_ORIGIN"),
+		Secret:      os.Getenv("APP_SEVEN_SERVICE_SECRET"),
+		UnitCost:    cost,
+		UnitCredits: credits,
+		Label:       os.Getenv("APP_SEVEN_UNIT_LABEL"),
+	}, repository.NewSevenRepository(db), userSvc, cfg.AI.SecretKey)
 	// 对外 ID 编码：画布 ID 等以十六进制串暴露，库里主键不变
 	idKey := cfg.Server.IDKey
 	if idKey == "" {
@@ -446,6 +457,7 @@ func NewApp(cfg *config.Config) (*App, error) {
 		AgentProxy:          agentProxy,
 		Health:              handler.NewHealthHandler(db, rdb),
 		User:                handler.NewUserHandler(userSvc),
+		Seven:               &handler.SevenHandler{Service: seven},
 		Me:                  handler.NewMeHandler(meSvc),
 		CanvasProject:       handler.NewCanvasProjectHandler(canvasProjectSvc),
 		ProjectCreditUsage:  handler.NewProjectCreditUsageHandler(service.NewProjectCreditUsageService(repository.NewProjectCreditUsageRepository(db, cfg.Canvas.CollaborationEnabled))),
@@ -521,6 +533,7 @@ func NewApp(cfg *config.Config) (*App, error) {
 	})
 
 	return &App{
+		seven:               seven,
 		fx:                  fx.New(pricingRepo, outboundIPPolicy(cfg)),
 		cfg:                 cfg,
 		db:                  db,
@@ -648,6 +661,12 @@ func (p cmdProcess) Kill() error {
 func (a *App) Run(ctx context.Context) error {
 	defer a.close()
 	defer a.startFiling()()
+	if a.seven != nil {
+		sevenCtx, stopSeven := context.WithCancel(ctx)
+		done := make(chan struct{})
+		go func() { defer close(done); a.seven.Run(sevenCtx) }()
+		defer func() { stopSeven(); <-done }()
+	}
 	stopCanvasBus := runCanvasBus(a.canvasBus, a.canvasCollaboration)
 	defer stopCanvasBus()
 	// 与现有清理和同步任务共用可取消 ticker 的生命周期，不依赖生成 worker 是否启用。

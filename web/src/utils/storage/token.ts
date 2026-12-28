@@ -1,3 +1,5 @@
+import { SEVEN_PENDING, SEVEN_PROOF } from "@/utils/seven";
+
 const tokenKey = "video_design_token";
 const expireAtKey = "video_design_token_expire_at";
 const roleKey = "video_design_role";
@@ -34,6 +36,13 @@ export const setToken = (token: string, expireAt: number, role?: string) => {
 
 /** 清除登录 token */
 export const removeToken = () => {
+  // 禁用会话存储时也必须正常退出本地账号。
+  try {
+    sessionStorage.removeItem(SEVEN_PROOF);
+    sessionStorage.removeItem(SEVEN_PENDING);
+  } catch {
+    // 会话存储不可访问时继续移除持久化的登录信息。
+  }
   localStorage.removeItem(tokenKey);
   localStorage.removeItem(expireAtKey);
   localStorage.removeItem(roleKey);

@@ -9,6 +9,7 @@ import { closeDialog, openDialog, type DialogControl } from "@/store/dialog";
 import { usePaymentStore } from "@/store/payment";
 import { findProduct } from "@/utils/payment/flow";
 
+import { SevenWalletPanel } from "./seven-wallet";
 import { ProductGrid } from "./product-grid";
 import {
   AbnormalPanel,
@@ -154,6 +155,9 @@ export function PaymentStoreDialog({ open, onClose, onExited }: DialogControl) {
             <Stat label="总余额" value={credits?.balance} />
             <Stat label="生成中冻结" value={credits?.frozen} />
           </div>
+        </div>
+        <div className="px-5 pt-4 empty:hidden">
+          <SevenWalletPanel />
         </div>
         <div className="grid gap-4 p-5 lg:grid-cols-[minmax(0,1fr)_300px]">
           {store ? (

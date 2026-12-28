@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, test } from "bun:test";
 
+import { SEVEN_PENDING, SEVEN_PROOF } from "@/utils/seven";
 import { clearSession } from "@/utils/storage/session";
 import { getRole, getToken, setToken } from "@/utils/storage/token";
 
@@ -35,7 +36,11 @@ describe("clearSession（退出登录要清掉的浏览器数据）", () => {
 
   test("不动其他会话数据", () => {
     sessionStorage.setItem("other", "keep");
+    sessionStorage.setItem(SEVEN_PROOF, "proof");
+    sessionStorage.setItem(SEVEN_PENDING, "pending");
     clearSession();
+    expect(sessionStorage.getItem(SEVEN_PROOF)).toBeNull();
+    expect(sessionStorage.getItem(SEVEN_PENDING)).toBeNull();
     expect(sessionStorage.getItem("other")).toBe("keep");
   });
 

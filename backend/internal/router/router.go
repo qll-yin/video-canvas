@@ -12,6 +12,7 @@ import (
 
 // Handlers 汇总所有 handler，新增模块时在这里加字段并注册路由。
 type Handlers struct {
+	Seven         *handler.SevenHandler
 	Health        *handler.HealthHandler
 	User          *handler.UserHandler
 	Me            *handler.MeHandler // 个人中心：资料、头像、改密码、统计、热力图、积分流水
@@ -124,6 +125,16 @@ func New(mode, jwtSecret string, h Handlers) *gin.Engine {
 		v1.Any("/admin/river/*path", h.RiverUI.Serve)
 		// 需要登录：JWT 校验之后再查用户状态（停用 → 403，token_version 不符 → 401），封禁与重置密码立即生效
 		auth := v1.Group("", middleware.JWTAuth(jwtSecret), middleware.RequireActive(h.UserState))
+		if h.Seven != nil {
+			v1.GET("/seven/config", h.Seven.Config)
+			if h.Seven.Service != nil {
+				v1.POST("/seven/login", h.Seven.Login)
+				auth.POST("/seven/bind", h.Seven.Bind)
+				auth.POST("/seven/wallet", h.Seven.Wallet)
+				auth.POST("/seven/buy", h.Seven.Buy)
+				auth.POST("/seven/policy", h.Seven.Configure)
+			}
+		}
 		mediaSecret := jwtSecret + ":drama-media"
 		v1.GET("/drama-media/:id/:asset", func(c *gin.Context) {
 			ticket, _ := c.Cookie("drama_media")
@@ -614,6 +625,11 @@ func New(mode, jwtSecret string, h Handlers) *gin.Engine {
 		assistant.POST("/sessions", agentRoute(h.AgentProxy))
 		settings.GET("/pricing", h.PricingSettings.Get)
 		settings.PUT("/pricing", h.PricingSettings.Update)
+		if h.Seven != nil && h.Seven.Service != nil {
+			settings.PUT("/seven-rate", h.Seven.UpdateRate)
+			settings.GET("/seven", h.Seven.Connection)
+			settings.PUT("/seven", superOnly, h.Seven.UpdateConnection)
+		}
 		settings.PUT("/register", superOnly, h.AdminSettings.UpdateRegister)
 		settings.GET("/smtp", h.AdminSettings.GetSMTP)
 		settings.PUT("/smtp", superOnly, h.AdminSettings.UpdateSMTP)

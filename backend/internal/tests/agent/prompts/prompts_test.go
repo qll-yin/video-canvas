@@ -19,6 +19,7 @@ func TestSystem_VersionHeaderMatchesConst(t *testing.T) {
 func TestSystem_SelfAwareness(t *testing.T) {
 	all := prompts.System("all")
 	for _, must := range []string{
+		"7Code", "定价设置", "重新开启", "独立授权页", "7Code 用户名和昵称", "7Code 快捷登录", "允许站点", "自动兑换", "不能代用户兑换",
 		"小镜",         // 自己的名字
 		"连镜",         // 产品名
 		"意义，在镜头之间",   // 产品理念，解释为什么连线和节点一样重要

@@ -17,7 +17,7 @@ type BaseModel struct {
 // All 返回需要自动迁移的模型，新增表时在这里注册。
 func All() []any {
 	return []any{
-		&User{},
+		&User{}, &SevenLink{}, &SevenOrder{},
 		&CanvasProject{}, &CanvasViewer{}, &CanvasDelivery{}, &CanvasDeliveryStage{},
 		&CanvasCollaborationRecord{}, &CanvasCollaborationReceipt{}, &CanvasCollaborationEvent{}, &CanvasCollaborationComment{},
 		&CanvasCollaborationCheckpoint{}, &CanvasMediaDraft{}, &CanvasComposeJob{}, &CanvasAutomationKey{},

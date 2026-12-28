@@ -45,6 +45,7 @@ export function AuthPanel({
   onPasswordChange,
   onSubmit,
   onRegistered,
+  onSeven,
 }: {
   mode: AuthMode;
   config: AuthConfig | null;
@@ -62,6 +63,7 @@ export function AuthPanel({
   onUsernameChange: (value: string) => void;
   onPasswordChange: (value: string) => void;
   onSubmit: (event: FormEvent<HTMLFormElement>) => void;
+  onSeven?: () => void;
   onRegistered: (firstUser: boolean) => void;
 }) {
   return (
@@ -86,6 +88,22 @@ export function AuthPanel({
             <Notice tone="warning" className="mt-4">
               暂未开放注册
             </Notice>
+          )}
+          {onSeven && (
+            <>
+              <Button
+                type="button"
+                className="mt-4 h-11 w-full rounded-full"
+                variant="outline"
+                onClick={onSeven}
+                disabled={loading}
+              >
+                使用 7Code 账号登录
+              </Button>
+              <p className="text-muted-foreground mt-2 text-center text-xs leading-relaxed">
+                已有画布账号？请先用原账号登录，再到个人中心的积分页绑定，避免新建账号。
+              </p>
+            </>
           )}
           <form className="mt-4 space-y-3" onSubmit={onSubmit}>
             <div className="relative">

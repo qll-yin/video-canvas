@@ -23,6 +23,7 @@ import {
 
 import { useAliveRef } from "../use-admin";
 import { SettingsError, SettingsSkeleton } from "./settings-state";
+import { SevenRateSettings } from "./seven-rate-settings";
 import { usePricingSettings } from "./use-settings";
 
 /**
@@ -176,6 +177,7 @@ export default function PricingSettingsPage() {
         {status === "ready" && data && (
           <PricingForm key={version} settings={data} onSaved={setData} />
         )}
+        <SevenRateSettings />
       </main>
     </div>
   );

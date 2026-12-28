@@ -18,6 +18,7 @@ import {
 import { getMeLedger } from "@/api/me";
 import type { LedgerFilter, LedgerPageDto, LedgerPageSize, LedgerType } from "@/api/me/type";
 import { Segmented } from "@/components/home/segmented";
+import { SevenWalletPanel } from "@/components/payment/seven-wallet";
 import { openPaymentStore } from "@/components/payment/payment-dialog";
 import { Button } from "@/components/ui/button";
 import {
@@ -381,6 +382,7 @@ export function CreditsTab() {
         <BalanceCard label="余额" value={credits?.balance} hint="含冻结部分" />
         <BalanceCard label="冻结" value={credits?.frozen} hint="进行中任务占用" />
       </div>
+      <SevenWalletPanel onCredited={retry} />
       {payEnabled ? (
         <Button className="justify-self-start" onClick={() => openPaymentStore()}>
           <Wallet /> 充值积分
