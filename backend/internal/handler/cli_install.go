@@ -29,6 +29,11 @@ func (h *CLIInstallHandler) Windows(c *gin.Context) {
 	serveScript(c, cliinstall.WindowsScript)
 }
 
+// Package 为手动安装命令提供本站固定地址，仍由原发布渠道提供安装包。
+func (h *CLIInstallHandler) Package(c *gin.Context) {
+	c.Redirect(http.StatusFound, "https://github.com/zaylora/video-canvas/releases/latest/download/video-canvas-cli.tgz")
+}
+
 // serveScript 按纯文本下发：PowerShell 的 irm 拿到 text/plain 才会得到字符串，二进制类型会让 iex 失败。
 // 脚本不是 JSON 信封，直接写字节，不走 response 包。
 func serveScript(c *gin.Context, body []byte) {

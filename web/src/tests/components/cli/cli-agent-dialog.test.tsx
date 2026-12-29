@@ -39,7 +39,7 @@ describe("开场有戏 CLI 弹窗", () => {
     const { unmount } = await mountDialog(async () => true);
     const text = body().textContent ?? "";
     expect(text).toContain("在你的 Agent 里用开场有戏创作");
-    expect(text).toContain("画布 CLI");
+    expect(text).toContain("Opening Act CLI");
     for (const item of CLI_FEATURE_GROUPS.flat()) expect(text).toContain(item);
     expect(copyButton()).toBeDefined();
     expect(body().querySelector('a[href="/cli/docs"]')).toBeNull();

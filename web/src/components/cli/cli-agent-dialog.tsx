@@ -1,4 +1,4 @@
-import { siteName } from "@/store/site";
+import { englishName, siteName } from "@/store/site";
 import { uiFormat } from "@/i18n/ui";
 import { useEffect, useRef, useState, type ComponentType } from "react";
 import ClaudeCode from "@lobehub/icons/es/ClaudeCode/components/Color";
@@ -53,7 +53,7 @@ export const CLI_FEATURE_GROUPS: string[][] = [
 ];
 
 /**
- * 「连镜 CLI」弹窗：一张画布 CLI 卡片，复制给 Agent 的整段安装提示（见 utils/cli/install.ts）。
+ * 「连接 CLI」弹窗：一张画布 CLI 卡片，复制给 Agent 的整段安装提示（见 utils/cli/install.ts）。
  * 常驻挂载，用 open 开关，正文由 DialogSession 包住（coding-standards 6.3）。
  * @param copy 复制动作，默认复制本站的安装提示并弹 toast；测试里传假的
  */
@@ -121,7 +121,7 @@ function CLICard({ copy }: { copy: () => Promise<boolean> }) {
           <SquareTerminal className="size-5" aria-hidden="true" />
         </span>
         <div className="min-w-0 flex-1">
-          <h3 className="text-base font-semibold">画布 CLI</h3>
+          <h3 className="text-base font-semibold">{englishName()} CLI</h3>
           <p className="text-muted-foreground mt-0.5 text-sm">在终端里读写画布、批量生成</p>
         </div>
         <CopyForAgentButton copy={copy} />

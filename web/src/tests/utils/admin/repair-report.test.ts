@@ -7,7 +7,7 @@ import {
   buildUploadRepairReport,
   pickFailedSteps,
   REPAIR_BLOCK_MAX_BYTES,
-  REPAIR_INTRO,
+  repairIntro,
   REPAIR_TOTAL_MAX_BYTES,
   TRUNCATED_MARK,
   truncateUtf8,
@@ -158,7 +158,7 @@ describe("buildUploadRepairReport：上传预检", () => {
   test("拿不到插件 key 和版本号：不写“插件：”，也不编造", () => {
     expect(buildUploadRepairReport({ issues })).toBe(
       [
-        REPAIR_INTRO,
+        repairIntro(),
         "",
         "阶段：上传预检",
         "",
@@ -170,8 +170,8 @@ describe("buildUploadRepairReport：上传预检", () => {
   });
 
   test("开头说明就是约定的那句话", () => {
-    expect(REPAIR_INTRO).toBe(
-      "我的 video-canvas 协议插件出错了，请按插件契约修复，输出完整的 .js 文件（版本号不用改，上传时会自动递增）。",
+    expect(repairIntro()).toBe(
+      "我的 Opening Act 协议插件出错了，请按插件契约修复，输出完整的 .js 文件（版本号不用改，上传时会自动递增）。",
     );
   });
 
@@ -212,7 +212,7 @@ describe("buildUploadRepairReport：上传预检", () => {
   });
 
   test("没有问题就不写“问题：”这一节", () => {
-    expect(buildUploadRepairReport({ issues: [] })).toBe(`${REPAIR_INTRO}\n\n阶段：上传预检`);
+    expect(buildUploadRepairReport({ issues: [] })).toBe(`${repairIntro()}\n\n阶段：上传预检`);
   });
 
   test("单条问题说明超过 2KB 会截断；问题特别多时整体不超过 16KB", () => {
@@ -231,7 +231,7 @@ describe("buildUploadRepairReport：上传预检", () => {
     });
     expect(bytes(many)).toBeLessThanOrEqual(REPAIR_TOTAL_MAX_BYTES);
     expect(many.endsWith(TRUNCATED_MARK)).toBe(true);
-    expect(many.startsWith(REPAIR_INTRO)).toBe(true);
+    expect(many.startsWith(repairIntro())).toBe(true);
     expectWellFormed(many);
   });
 });
@@ -253,7 +253,7 @@ describe("buildRunRepairReport：试跑失败", () => {
     ]);
     expect(buildRunRepairReport({ ...base, steps })).toBe(
       [
-        REPAIR_INTRO,
+        repairIntro(),
         "",
         "插件：yswg-image v1.3.1",
         "阶段：试跑（图片模型 yswg-gpt-image）",
@@ -359,7 +359,7 @@ describe("buildRunRepairReport：试跑失败", () => {
     expect(text).not.toContain("失败步骤");
     expect(text).toBe(
       [
-        REPAIR_INTRO,
+        repairIntro(),
         "",
         "插件：yswg-image v1.3.1",
         "阶段：试跑（图片模型 yswg-gpt-image）",
@@ -370,7 +370,7 @@ describe("buildRunRepairReport：试跑失败", () => {
 
   test("什么都拿不到：只剩阶段，不出现 undefined 或 null", () => {
     const text = buildRunRepairReport({ steps: [] });
-    expect(text).toBe(`${REPAIR_INTRO}\n\n阶段：试跑`);
+    expect(text).toBe(`${repairIntro()}\n\n阶段：试跑`);
     const partial = buildRunRepairReport({
       plugin: { key: "p", version: null },
       modelKey: null,
@@ -453,7 +453,7 @@ describe("buildRunRepairReport：试跑失败", () => {
     const text = buildRunRepairReport({ ...base, steps });
     expect(bytes(text)).toBeLessThanOrEqual(REPAIR_TOTAL_MAX_BYTES);
     expect(text.endsWith(TRUNCATED_MARK)).toBe(true);
-    expect(text.startsWith(`${REPAIR_INTRO}\n\n插件：yswg-image v1.3.1\n阶段：试跑`)).toBe(true);
+    expect(text.startsWith(`${repairIntro()}\n\n插件：yswg-image v1.3.1\n阶段：试跑`)).toBe(true);
     expect(text).toContain("错误：plugin_error · 统一结果的 status 不合法");
     expect(text).toContain("[1] hook0");
     expect(text).not.toContain("[12] hook11");
@@ -498,7 +498,7 @@ describe("buildChannelCheckRepairReport：渠道连通性检查失败", () => {
         message: "HTTP 401",
       }),
     ).toBe(
-      [REPAIR_INTRO, "", "插件：yswg-image v1.3.1", "阶段：渠道连通性检查", "错误：HTTP 401"].join(
+      [repairIntro(), "", "插件：yswg-image v1.3.1", "阶段：渠道连通性检查", "错误：HTTP 401"].join(
         "\n",
       ),
     );
@@ -506,10 +506,10 @@ describe("buildChannelCheckRepairReport：渠道连通性检查失败", () => {
 
   test("拿不到插件就不写“插件：”；说明为空就不写“错误：”", () => {
     expect(buildChannelCheckRepairReport({ message: "dial tcp: i/o timeout" })).toBe(
-      `${REPAIR_INTRO}\n\n阶段：渠道连通性检查\n错误：dial tcp: i/o timeout`,
+      `${repairIntro()}\n\n阶段：渠道连通性检查\n错误：dial tcp: i/o timeout`,
     );
     expect(buildChannelCheckRepairReport({ plugin: { key: "p", version: "" }, message: " " })).toBe(
-      `${REPAIR_INTRO}\n\n插件：p\n阶段：渠道连通性检查`,
+      `${repairIntro()}\n\n插件：p\n阶段：渠道连通性检查`,
     );
   });
 

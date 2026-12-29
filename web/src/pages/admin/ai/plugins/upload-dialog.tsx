@@ -1,3 +1,4 @@
+import { useSite, englishName } from "@/store/site";
 import { useRef, useState, type DragEvent } from "react";
 import { FileCode2, Loader2 } from "lucide-react";
 import { toast } from "sonner";
@@ -27,7 +28,7 @@ import { buildUploadRepairReport, REPAIR_COPY_FAILED } from "@/utils/admin/repai
 import { CopyButton } from "@/components/admin-ui/copy-button";
 import { Notice } from "@/components/admin-ui/notice";
 import { useAliveRef } from "../../use-admin";
-import { PLUGIN_AUTHORING_PROMPT } from "./plugin-prompt";
+import { buildAuthoringPrompt } from "./plugin-prompt";
 
 /**
  * 上传插件对话框（仅运维）。
@@ -270,6 +271,7 @@ function UploadBody({
  * 提示词默认收起，展开可预览全文。
  */
 function AiPromptHint() {
+  const prompt = buildAuthoringPrompt(useSite(englishName));
   return (
     <section
       aria-label="用 AI 生成插件"
@@ -277,14 +279,14 @@ function AiPromptHint() {
     >
       <div className="flex items-center gap-2">
         <span className="font-medium">用 AI 生成插件</span>
-        <CopyButton className="ml-auto" text={PLUGIN_AUTHORING_PROMPT} label="复制提示词" />
+        <CopyButton className="ml-auto" text={prompt} label="复制提示词" />
       </div>
       <details className="group">
         <summary className="text-muted-foreground hover:text-foreground cursor-pointer select-none">
           预览提示词
         </summary>
         <pre className="bg-background mt-1.5 max-h-56 overflow-auto rounded-md border p-2 font-mono text-xs leading-relaxed whitespace-pre-wrap">
-          {PLUGIN_AUTHORING_PROMPT}
+          {prompt}
         </pre>
       </details>
     </section>

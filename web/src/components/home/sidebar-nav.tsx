@@ -1,4 +1,4 @@
-import { useSite } from "@/store/site";
+import { displayName, useSite } from "@/store/site";
 import { motion } from "motion/react";
 import { Link } from "react-router";
 
@@ -30,7 +30,7 @@ export function NavActiveHighlight({ layoutId }: { layoutId: string }) {
 }
 
 /**
- * 侧栏顶部的「Logo + 连镜」链接，首页侧栏和后台侧栏共用；侧栏收起后只剩 Logo
+ * 侧栏顶部的「Logo + 站点名称」链接，首页侧栏和后台侧栏共用；侧栏收起后只剩 Logo
  * @param to 点击跳转的地址
  */
 export function SidebarBrand({ to }: { to: string }) {
@@ -38,12 +38,12 @@ export function SidebarBrand({ to }: { to: string }) {
   return (
     <Link
       to={to}
-      aria-label={site.name}
+      aria-label={displayName(site)}
       className="focus-visible:ring-ring/50 flex min-w-0 items-center gap-2.5 rounded-md text-lg font-semibold tracking-wide outline-none focus-visible:ring-3"
     >
       <Logo size={30} />
       <span className="font-display truncate font-black tracking-wide group-data-[collapsible=icon]:hidden">
-        {site.name}
+        {displayName(site)}
         {site.signature && (
           <small className="text-muted-foreground block text-[11px] font-medium tracking-normal leading-tight">
             by 7Code

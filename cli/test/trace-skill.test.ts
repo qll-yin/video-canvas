@@ -69,10 +69,15 @@ test("skill path --json：给脚本 path 与各平台的拷贝命令", async () 
   assert.match(body.data.install.windows, /Copy-Item/);
 });
 
+/** Windows 的 os.homedir() 使用 USERPROFILE，不能只设置 HOME。 */
+function isolatedHome(home: string) {
+  return { HOME: home, USERPROFILE: home, XDG_CONFIG_HOME: tempConfig() };
+}
+
 test("skill install：默认装进 Claude Code，已有 ~/.codex 时也装进 Codex", async () => {
   const home = mkdir();
   fs.mkdirSync(path.join(home, ".codex"));
-  const res = await runCli(["skill", "install"], { HOME: home, XDG_CONFIG_HOME: tempConfig() });
+  const res = await runCli(["skill", "install"], isolatedHome(home));
   assert.equal(res.code, 0, res.stderr);
   for (const root of [".claude", ".codex"]) {
     const skillMd = path.join(home, root, "skills", "video-canvas-cli", "SKILL.md");
@@ -88,7 +93,7 @@ test("skill install：重装会覆盖旧版本，残留文件不留下", async (
   const dest = path.join(home, ".claude", "skills", "video-canvas-cli");
   fs.mkdirSync(dest, { recursive: true });
   fs.writeFileSync(path.join(dest, "stale.md"), "old");
-  const res = await runCli(["skill", "install"], { HOME: home, XDG_CONFIG_HOME: tempConfig() });
+  const res = await runCli(["skill", "install"], isolatedHome(home));
   assert.equal(res.code, 0, res.stderr);
   assert.ok(fs.existsSync(path.join(dest, "SKILL.md")));
   assert.equal(fs.existsSync(path.join(dest, "stale.md")), false);
@@ -97,10 +102,7 @@ test("skill install：重装会覆盖旧版本，残留文件不留下", async (
 test("skill install --to：只装到指定的技能目录，--json 列出装好的位置", async () => {
   const home = mkdir();
   const custom = path.join(mkdir(), "skills");
-  const res = await runCli(["skill", "install", "--to", custom, "--json"], {
-    HOME: home,
-    XDG_CONFIG_HOME: tempConfig(),
-  });
+  const res = await runCli(["skill", "install", "--to", custom, "--json"], isolatedHome(home));
   assert.equal(res.code, 0, res.stderr);
   const body = JSON.parse(res.stdout.trim()) as {
     ok: boolean;

@@ -1,8 +1,8 @@
 import { DefaultMark } from "@/components/brand/logo";
 import { useState } from "react";
 import { Moon, Sun, Plus } from "lucide-react";
-import { uiText as t } from "@/i18n/ui";
-import { palette, type SiteSettings } from "@/store/site";
+import { language, uiText as t } from "@/i18n/ui";
+import { displayName, englishName, palette, type SiteSettings } from "@/store/site";
 import { validImage } from "@/utils/admin/site";
 
 /** 登录舞台固定使用深色 Logo，工作台跟随预览主题。 */
@@ -23,7 +23,7 @@ export function PreviewBrand({
       ) : (
         <DefaultMark color={ink} />
       )}
-      <b className="truncate">{site.name.trim() || t("未命名站点")}</b>
+      <b className="truncate">{displayName(site).trim() || t("未命名站点")}</b>
       {site.signature && <span className="shrink-0 text-[11px] opacity-70">by 7Code</span>}
     </div>
   );
@@ -39,7 +39,7 @@ export function SitePreview({ site, seo }: { site: SiteSettings; seo: boolean })
       : site.theme === "dark");
   const tones = palette(site.brand_color);
   const ink = dark ? tones.dark : tones.light;
-  const name = site.name.trim() || t("未命名站点");
+  const name = displayName(site).trim() || t("未命名站点");
   const title = site.seo_title || name;
   const cover = site.share_image && validImage(site.share_image) ? site.share_image : "";
   const action = (
@@ -80,6 +80,9 @@ export function SitePreview({ site, seo }: { site: SiteSettings; seo: boolean })
         {!seo ? (
           <div className="min-h-64 p-6">
             <PreviewBrand site={site} dark={dark} ink={ink} />
+            <p className="mt-2 truncate opacity-70">
+              {language === "en" ? site.name : englishName(site)}
+            </p>
             <h3 className="mt-10 mb-4 text-lg font-semibold">{t("我的作品")}</h3>
             <div className="mb-5 grid grid-cols-2 gap-3">
               <div className="aspect-video rounded-xl bg-current/5 ring-1" style={{ color: ink }} />

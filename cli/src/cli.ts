@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// video-canvas-cli：连镜的命令行入口。
+// Opening Act CLI 命令行入口。
 // 运行时只依赖 Node 22.18+ 内置能力（技能脚本是 .ts，需要默认的类型擦除）；源码是 TypeScript，构建产物是 dist/cli.js，
 // 经 GitHub Release 分发：npm i -g <Release 上的 video-canvas-cli.tgz>，或站点的一键安装脚本。
 
@@ -92,10 +92,12 @@ import { credentialsPath, loadCredentials } from "./config.ts";
 import type { Args, Ctx, Flags } from "./types.ts";
 import { fetchLatestVersion, isNewer, upgradeHint } from "./update.ts";
 
-const USAGE = `video-canvas-cli（beta）— 连镜命令行
+const USAGE = `Opening Act CLI（beta）— 开场有戏命令行
 
 用法：
-  video-canvas-cli <命令> [参数]
+  oa <命令> [参数]
+  vc <命令> [参数]
+  opening-act-cli <命令> [参数]
 
 身份与会话
   login [--base URL] [--web URL] [--name 名称] [--no-open]
@@ -500,7 +502,7 @@ async function main(argv: string[]): Promise<void> {
     if (rest.includes("--json")) {
       process.stdout.write(`${JSON.stringify({ ok: true, data })}\n`);
     } else {
-      process.stdout.write(`${data.name} ${data.version} (${CLI_CHANNEL})\n`);
+      process.stdout.write(`Opening Act CLI ${data.version} (${CLI_CHANNEL})\n`);
     }
     return;
   }

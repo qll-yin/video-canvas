@@ -1,10 +1,10 @@
-# video-canvas-cli（beta）
+# Opening Act CLI（beta）
 
-连镜（video-canvas）的命令行。用设备码登录，不用把密码或长期令牌交给脚本；画布、模型与积分、生成任务、
+开场有戏的命令行。本站构建支持 `oa`、`opening-act-cli` 和原有的 `vc`。用设备码登录，不用把密码或长期令牌交给脚本；画布、模型与积分、生成任务、
 画布 Agent（小镜）、短剧只读、运行记录都走已有的 HTTP 接口。
 
 **beta 渠道**：相当一段时间内保持测试状态，命令与参数尽量稳定，但输出格式与子命令仍可能调整。
-每次在终端里运行会在后台查一次 GitHub 最新 Release 的版本，有更新时在 stderr 提示升级命令（`VC_NO_UPDATE_CHECK=1` 可关掉）。
+每次在终端里运行会在后台查一次 GitHub 最新 Release 的版本，有更新时在 stderr 提示升级方法（`VC_NO_UPDATE_CHECK=1` 可关掉）。
 
 > 完整参考（5 分钟上手、输出契约、退出码表、排障）在站点 `/cli/docs`，
 > 正文是 `web/src/content/cli-docs.md`，改文档改那一份即可。
@@ -21,13 +21,13 @@ irm <站点>/api/v1/cli/install.ps1 | iex               # Windows PowerShell
 脚本内嵌在后端（`backend/internal/cliinstall/`），由 `GET /api/v1/cli/install.sh|.ps1` 下发。也可以手动装（不校验 sha256）：
 
 ```bash
-npm i -g https://github.com/zaylora/video-canvas/releases/latest/download/video-canvas-cli.tgz
+npm i -g <站点>/api/v1/cli/opening-act-cli.tgz
 vc skill install    # 把技能装进终端助手
-vc --version        # 与 video-canvas-cli --version 等价；--json 给脚本读
+vc --version        # 查看当前版本，脚本可加 --json
 ```
 
 升级就是重跑同一条命令。版本只看 `package.json`，**与站点版本无关**；发版时 `release-docker.yml` 用 `npm pack` 打包，
-连同 `.sha256` 与清单 `video-canvas-cli.json` 一起挂到 Release 上。
+连同 `.sha256` 与版本清单 一起挂到 Release 上。
 运行时零第三方依赖。
 
 ## 配套技能
@@ -73,7 +73,7 @@ vc login --base https://你的站点
 1. 终端打印用户码（形如 `ABCD-EFGH`）和完整的授权地址，并尝试自动打开浏览器（`--no-open` 可关掉）。
 2. 在网页上**核对页面上的用户码与终端一致**再确认授权（页面在 `/cli/authorize`，需要已登录）。
    不是你本人刚发起的登录，请不要点同意——拿到令牌的一方会获得你账号的完整权限。
-3. 命令行拿到 JWT，存到 `~/.config/video-canvas/credentials.json`（连同登录时的站点地址）。
+3. 命令行拿到 JWT，存到 本机 CLI 配置目录中的 `credentials.json`（连同登录时的站点地址）。
 
 `--base` 只给站点根即可，会自动补 `/api/v1`；也可以写进环境变量 `VC_API_BASE`。
 **必须带 `http://` 或 `https://`**——只写域名会直接报错，不做猜测补全。

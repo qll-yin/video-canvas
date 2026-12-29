@@ -1,4 +1,4 @@
-# 连镜（video-canvas）命令行一键安装（Windows）：装 CLI 并把配套技能装进终端助手。
+# Opening Act CLI 一键安装（Windows）：装 CLI 并把配套技能装进终端助手。
 # PowerShell：irm <站点>/api/v1/cli/install.ps1 | iex
 # CMD：powershell -NoProfile -ExecutionPolicy Bypass -Command "irm <站点>/api/v1/cli/install.ps1 | iex"
 #
@@ -30,12 +30,12 @@ New-Item -ItemType Directory -Path $Tmp -Force | Out-Null
 try {
   $Pkg = Join-Path $Tmp $Asset
   $Sum = Join-Path $Tmp 'sum'
-  Write-Host "下载 video-canvas-cli：$($Base)/$($Asset)"
+  Write-Host "正在下载 Opening Act CLI…"
   try {
     Invoke-WebRequest -Uri "$Base/$Asset" -OutFile $Pkg -UseBasicParsing
     Invoke-WebRequest -Uri "$Base/$Asset.sha256" -OutFile $Sum -UseBasicParsing
   }
-  catch { Fail "下载失败：$($Base)/$($Asset)（GitHub 访问不畅时可设 `$env:VC_DOWNLOAD_BASE 指向镜像）" }
+  catch { Fail "下载失败（GitHub 访问不畅时可设 `$env:VC_DOWNLOAD_BASE 指向镜像）" }
 
   $expected = ((Get-Content $Sum -Raw).Trim() -split '\s+')[0].ToLower()
   $actual = (Get-FileHash -Algorithm SHA256 -Path $Pkg).Hash.ToLower()
@@ -53,7 +53,7 @@ finally {
 $prefix = (& npm.cmd prefix -g).Trim()
 $vc = Join-Path $prefix 'vc.cmd'
 if (-not (Test-Path $vc)) { Fail "安装完成但找不到 $($vc)" }
-Write-Host ('已装好：' + (& $vc --version))
+Write-Host 'Opening Act CLI 已安装，运行 vc --version 查看版本。'
 
 Write-Host ''
 & $vc skill install

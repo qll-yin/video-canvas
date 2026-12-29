@@ -20,6 +20,9 @@ export function validImage(raw: string) {
 }
 export function siteProblem(site: SiteSettings) {
   if (!site.name.trim() || site.name.trim().length > 32) return t("请填写站点名称");
+  const english = site.english_name?.trim() ?? "";
+  if (Array.from(english).length > 48 || /[\r\n\u2028\u2029]/.test(english))
+    return t("英文名称请使用单行文字，最多 48 个字符");
   if (!/^https:\/\/(?:[a-z0-9-]+\.)+[a-z0-9-]+(?::\d+)?\/?$/i.test(site.url.trim()))
     return t("请填写 HTTPS 站点地址，不包含路径");
   if (![site.logo, site.logo_dark, site.favicon, site.share_image].every(validImage))

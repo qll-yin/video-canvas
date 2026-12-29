@@ -1,7 +1,12 @@
 import { describe, expect, test } from "bun:test";
 
-import { PLUGIN_AUTHORING_PROMPT } from "@/pages/admin/ai/plugins/plugin-prompt";
+import { buildAuthoringPrompt } from "@/pages/admin/ai/plugins/plugin-prompt";
 
+const PLUGIN_AUTHORING_PROMPT = buildAuthoringPrompt("Studio");
+test("复制插件提示使用当前英文名称", () => {
+  expect(PLUGIN_AUTHORING_PROMPT).toContain("为 Studio 编写");
+  expect(PLUGIN_AUTHORING_PROMPT).not.toContain("video-canvas");
+});
 describe("协议插件编写提示词", () => {
   test("模型没有固定参数：ctx.model 只有 key / kind / upstreamModel，输入全部来自面板配置的 ctx.input", () => {
     expect(PLUGIN_AUTHORING_PROMPT).toContain("model:   { key, kind, upstreamModel }");

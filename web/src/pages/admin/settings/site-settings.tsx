@@ -130,7 +130,17 @@ export default function SiteSettingsPage() {
       <Input
         disabled={disabled}
         value={draft[key]}
-        maxLength={key === "name" ? 32 : key === "slogan" ? 60 : key === "description" ? 100 : 300}
+        maxLength={
+          key === "name"
+            ? 32
+            : key === "english_name"
+              ? 48
+              : key === "slogan"
+                ? 60
+                : key === "description"
+                  ? 100
+                  : 300
+        }
         placeholder={hint}
         onChange={(e) => patch({ [key]: e.target.value })}
       />
@@ -270,6 +280,12 @@ export default function SiteSettingsPage() {
                     {tab === "brand" && (
                       <>
                         {field("name", t("站点名称"))}
+                        <div className="grid gap-2">
+                          {field("english_name", t("英文名称"), defaults.english_name)}
+                          <p className="text-muted-foreground text-xs">
+                            {t("用于英文界面和 CLI 提示，留空使用 Opening Act。")}
+                          </p>
+                        </div>
                         {toggle("signature", t("显示 by 7Code 署名"))}
                         {field("description", t("站点简介"))}
                         <hr />

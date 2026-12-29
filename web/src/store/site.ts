@@ -1,9 +1,11 @@
+import { language, type Language } from "@/i18n/ui";
 import { create } from "zustand";
 import type { ThemeSetting } from "@/lib/theme";
 
 /** 公开站点配置。名称、署名与第三方授权来源相互独立。 */
 export type SiteSettings = {
   name: string;
+  english_name: string;
   signature: boolean;
   slogan: string;
   description: string;
@@ -25,6 +27,7 @@ export type SiteSettings = {
 };
 export const defaults: SiteSettings = {
   name: "开场有戏",
+  english_name: "Opening Act",
   signature: true,
   slogan: "第一秒，就让人入戏。",
   description: "AI 短剧与视频创作平台",
@@ -58,7 +61,16 @@ function readEmbedded(): SiteSettings | undefined {
 }
 export const initialSite = readEmbedded();
 export const useSite = create<SiteSettings>(() => initialSite ?? defaults);
-export const siteName = () => useSite.getState().name;
+/** 兼容尚未保存英文名称的旧站点。 */
+export function englishName(site: SiteSettings = useSite.getState()) {
+  return site.english_name?.trim() || defaults.english_name;
+}
+
+export function displayName(site: SiteSettings, locale: Language = language) {
+  return locale === "en" ? englishName(site) : site.name;
+}
+
+export const siteName = () => displayName(useSite.getState());
 
 /** 保证浅底与深底上都能看清强调文字，按钮前景与背景成对变化。 */
 export function palette(hex: string) {
@@ -82,6 +94,7 @@ export function palette(hex: string) {
 
 export function applySite(site: SiteSettings) {
   const previous = siteName();
+  const name = displayName(site);
   useSite.setState(site);
   const { dark, light } = palette(site.brand_color);
   const root = document.documentElement;
@@ -98,8 +111,8 @@ export function applySite(site: SiteSettings) {
   const meta: Record<string, string> = {
     description: site.seo_description || site.description,
     keywords: site.keywords,
-    "og:site_name": site.name,
-    "og:title": site.share_title || site.seo_title || site.name,
+    "og:site_name": name,
+    "og:title": site.share_title || site.seo_title || name,
     "og:description": site.seo_description || site.description,
     "og:url": site.url + "/",
     "og:image": site.share_image ? new URL(site.share_image, site.url).href : "",
@@ -113,9 +126,15 @@ export function applySite(site: SiteSettings) {
     el.content = value;
     if (!el.isConnected) document.head.append(el);
   }
-  if (!document.title || document.title === previous) document.title = site.seo_title || site.name;
+  if (
+    !document.title ||
+    document.title === previous ||
+    document.title === site.name ||
+    document.title === defaults.name
+  )
+    document.title = site.seo_title || name;
   else if (document.title.endsWith(" - " + previous))
-    document.title = document.title.slice(0, -previous.length) + site.name;
+    document.title = document.title.slice(0, -previous.length) + name;
 }
 
 /** 与 Nginx 的入口白名单一致，SPA 导航后同步 robots 与规范链接。 */

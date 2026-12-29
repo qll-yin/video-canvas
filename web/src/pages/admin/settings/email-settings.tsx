@@ -1,3 +1,4 @@
+import { englishName } from "@/store/site";
 import { useState } from "react";
 import { KeyRound, Loader2, Send } from "lucide-react";
 import { toast } from "sonner";
@@ -295,7 +296,7 @@ function SmtpForm({
               <FormField label="发件人名称" htmlFor="smtp-from-name">
                 <Input
                   id="smtp-from-name"
-                  placeholder="Video Canvas"
+                  placeholder={englishName()}
                   value={values.from_name}
                   disabled={disabled}
                   onChange={(event) => patch({ from_name: event.target.value })}

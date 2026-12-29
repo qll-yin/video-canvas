@@ -31,7 +31,7 @@ export function isNewer(a: string, b: string): boolean {
 
 /** 升级提示：从 GitHub Release 重新装一次即可，装完记得 vc skill install 更新技能。 */
 export function upgradeHint(latest: string, local: string, channel = "beta"): string {
-  return `提示：命令行有新版本 ${latest}（当前 ${local}，${channel} 渠道）。升级：${INSTALL_COMMAND} && vc skill install`;
+  return `Opening Act CLI 有新版本 ${latest}（当前 ${local}，${channel} 渠道）。请在站点的「连接 CLI」页面重新运行安装命令。`;
 }
 
 /** 读最新 Release 的清单拿版本；超时、离线、被拦截都静默返回 null。 */

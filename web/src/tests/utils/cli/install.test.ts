@@ -1,7 +1,8 @@
+import { defaults, useSite } from "@/store/site";
 import { describe, expect, test } from "bun:test";
 
 import {
-  CLI_INSTALL_COMMAND,
+  manualInstallCommand,
   buildCLIAgentPrompt,
   cliInstallCommands,
   copyCLIAgentPrompt,
@@ -11,8 +12,8 @@ const API_BASE = "https://canvas.example.com/api/v1";
 
 describe("一键安装命令", () => {
   test("手动安装命令：npm 直接装 GitHub 最新 Release 的安装包", () => {
-    expect(CLI_INSTALL_COMMAND).toBe(
-      "npm i -g https://github.com/zaylora/video-canvas/releases/latest/download/video-canvas-cli.tgz",
+    expect(manualInstallCommand(API_BASE)).toBe(
+      "npm i -g https://canvas.example.com/api/v1/cli/opening-act-cli.tgz",
     );
   });
 
@@ -34,6 +35,8 @@ describe("一键安装命令", () => {
 describe("给 Agent 的安装提示", () => {
   test("按系统列出三条安装命令，再给本站的登录命令", () => {
     const prompt = buildCLIAgentPrompt(API_BASE);
+    expect(prompt).toContain("开场有戏（Opening Act）");
+    expect(prompt).not.toMatch(/video-canvas|连镜/i);
     const cmds = cliInstallCommands(API_BASE);
     expect(prompt).toContain(`macOS / Linux: ${cmds.unix}`);
     expect(prompt).toContain(`Windows PowerShell: ${cmds.powershell}`);
@@ -73,4 +76,15 @@ describe("给 Agent 的安装提示", () => {
     expect(ok).toBe(false);
     expect(messages).toEqual(["fail:复制失败，请到「命令行（CLI）」页手动复制"]);
   });
+});
+
+test("CLI 复制提示实时使用保存的英文名称，旧配置仍可显示默认名", () => {
+  try {
+    useSite.setState({ name: "新站", english_name: "Film Room" });
+    expect(buildCLIAgentPrompt(API_BASE)).toContain("新站（Film Room）");
+    useSite.setState({ english_name: "" });
+    expect(buildCLIAgentPrompt(API_BASE)).toContain("新站（Opening Act）");
+  } finally {
+    useSite.setState(defaults);
+  }
 });

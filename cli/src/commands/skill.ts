@@ -24,7 +24,7 @@ function bundledSkillDir(): string {
 function requireBundledSkill(): string {
   const dir = bundledSkillDir();
   if (!fs.existsSync(path.join(dir, "SKILL.md")))
-    throw new APIError(-1, `安装包里没有找到技能目录（${dir}），请重新安装 video-canvas-cli`, 0);
+    throw new APIError(-1, `安装包里没有找到技能目录（${dir}），请重新安装 Opening Act CLI`, 0);
   return dir;
 }
 
@@ -102,9 +102,9 @@ function skillInstall(ctx: Ctx, args: Args): void {
     ctx,
     { installed },
     [
-      "技能已装好：",
+      "Opening Act CLI 技能已装好：",
       ...installed.map(
-        (item) => `  ${item.agent === "custom" ? "指定目录" : item.agent}  ${item.path}`,
+        (item) => `  ${item.agent === "custom" ? path.dirname(item.path) : item.agent}`,
       ),
       "重开助手的会话后生效；升级 CLI 后再执行一次 vc skill install。",
     ].join("\n"),

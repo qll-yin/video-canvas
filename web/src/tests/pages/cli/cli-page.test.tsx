@@ -19,11 +19,10 @@ describe("/cli 页", () => {
   });
 
   test("手动安装（从 GitHub Release）与卸载仍然给出，不再指向 npm 仓库", () => {
-    expect(html).toContain(
-      "npm i -g https://github.com/zaylora/video-canvas/releases/latest/download/video-canvas-cli.tgz",
-    );
-    expect(html).toContain("npm uninstall -g video-canvas-cli");
-    expect(html).not.toContain("video-canvas-cli@latest");
+    expect(html).toContain("Opening Act CLI");
+    expect(html).toContain("/api/v1/cli/opening-act-cli.tgz");
+    expect(html).toContain("卸载");
+    expect(html).not.toMatch(/video-canvas|连镜|zaylora/i);
     expect(html).not.toContain("发布在 npm");
   });
 

@@ -1,3 +1,4 @@
+import { englishName } from "@/store/site";
 import type { ConfigIssue } from "@/api/admin/ai/type";
 
 import { MODEL_KIND_LABEL } from "./model-body";
@@ -23,8 +24,9 @@ export const REPAIR_COPY_FAILED =
   "复制失败：浏览器不允许写入剪贴板。请用 https 访问后台，或在浏览器地址栏允许剪贴板权限后重试。";
 
 /** 每段修复信息的开头：交代要做什么，并说明版本号不用管 */
-export const REPAIR_INTRO =
-  "我的 video-canvas 协议插件出错了，请按插件契约修复，输出完整的 .js 文件（版本号不用改，上传时会自动递增）。";
+export function repairIntro() {
+  return `我的 ${englishName()} 协议插件出错了，请按插件契约修复，输出完整的 .js 文件（版本号不用改，上传时会自动递增）。`;
+}
 
 /** 修复信息里的插件：key 拿不到就整行省略；版本号拿不到只省略版本号 */
 export type RepairPlugin = {
@@ -104,7 +106,7 @@ function field(label: string, raw: string | null | undefined, indent = ""): stri
 
 /** 拼上开头说明，各段之间空一行；全文超过 16KB 时从尾部截断，开头的关键信息保留 */
 function compose(...sections: string[]): string {
-  const text = [REPAIR_INTRO, ...sections].filter(Boolean).join("\n\n");
+  const text = [repairIntro(), ...sections].filter(Boolean).join("\n\n");
   return truncateUtf8(text, REPAIR_TOTAL_MAX_BYTES);
 }
 

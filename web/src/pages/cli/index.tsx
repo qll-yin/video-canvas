@@ -1,3 +1,4 @@
+import { englishName, useSite } from "@/store/site";
 import type { ReactNode } from "react";
 import { BookOpen, Terminal } from "lucide-react";
 import { Link } from "react-router";
@@ -21,7 +22,7 @@ import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { cliApiBase, cliSiteRoot } from "@/utils/cli/api-base";
 import {
-  CLI_INSTALL_COMMAND,
+  manualInstallCommand,
   CLI_NPM_PACKAGE,
   buildCLIAgentPrompt,
   cliInstallCommands,
@@ -37,6 +38,7 @@ import {
 export default function CLIPage() {
   // 站点与接口地址都在运行时算：换域名、换端口、把 API 挂在别的域上都自动跟着变，
   // 不写死任何一个域名，也不假设页面地址就是接口地址。
+  const brand = useSite(englishName);
   const apiBase = cliApiBase(import.meta.env.VITE_API_BASE_URL);
   const siteRoot = cliSiteRoot(import.meta.env.VITE_API_BASE_URL);
 
@@ -45,7 +47,7 @@ export default function CLIPage() {
   const agentPrompt = buildCLIAgentPrompt(apiBase);
 
   // 不跑脚本时：npm 直接装 GitHub Release 上的最新包（升级是同一条），再装技能
-  const manual = `${CLI_INSTALL_COMMAND}
+  const manual = `${manualInstallCommand(apiBase)}
 vc skill install`;
   const uninstall = `npm uninstall -g ${CLI_NPM_PACKAGE}`;
 
@@ -92,7 +94,7 @@ vc skill install --to <技能目录>`;
       <PageHeader>
         <PageHeaderHeading>
           <PageHeaderTitle>
-            命令行（CLI）
+            {brand} CLI
             <Badge variant="outline" className="ml-2 align-middle font-normal">
               beta
             </Badge>
@@ -157,10 +159,12 @@ vc skill install --to <技能目录>`;
             <CopyBlockTitle>卸载</CopyBlockTitle>
             <CopyButton text={uninstall} />
           </CopyBlockHeader>
-          <CopyBlockCode>{uninstall}</CopyBlockCode>
+          <p className="text-muted-foreground px-4 pb-3 text-xs">
+            复制 npm 全局卸载命令，仅移除 CLI，保留本机登录凭据。
+          </p>
         </CopyBlock>
         <p className="text-muted-foreground text-xs">
-          装好后有两个等价的命令名：<code>vc</code> 和 <code>video-canvas-cli</code>。
+          安装后使用 <code>vc --version</code> 检查版本，运行 <code>vc --help</code> 查看命令。
         </p>
       </Panel>
 
@@ -230,9 +234,8 @@ vc skill install --to <技能目录>`;
 
       <Panel title="凭据与安全">
         <p className="text-muted-foreground text-xs">
-          登录态保存在 <code>~/.config/video-canvas/credentials.json</code>
-          （目录 0700、文件 0600，内有站点地址与令牌）。 它等同你的登录态，能做的事和网页里一样，
-          不要提交进仓库、不要共享给他人。
+          登录态保存在当前用户的本机配置目录中 （目录 0700、文件 0600，内有站点地址与令牌）。
+          它等同你的登录态，能做的事和网页里一样， 不要提交进仓库、不要共享给他人。
         </p>
         <p className="text-muted-foreground text-xs">
           <code>vc logout</code>{" "}

@@ -1,4 +1,25 @@
 {
+  "英文名称": ["英文名稱", "English name"],
+  "用于英文界面和 CLI 提示，留空使用 Opening Act。": [
+    "用於英文介面和 CLI 提示，留空使用 Opening Act。",
+    "Shown in the English interface and CLI prompts. Leave blank to use Opening Act."
+  ],
+  "英文名称请使用单行文字，最多 48 个字符": [
+    "英文名稱請使用單行文字，最多 48 個字元",
+    "Enter the English name on one line using up to 48 characters."
+  ],
+  "复制 npm 全局卸载命令，仅移除 CLI，保留本机登录凭据。": [
+    "複製 npm 全域解除安裝指令，只移除 CLI，保留本機登入憑證。",
+    "Copy the npm uninstall command. It removes the CLI and keeps your local sign-in credentials."
+  ],
+  "安装后使用": ["安裝後使用", "After installation, use "],
+  "检查版本，运行": ["檢查版本，執行", " to check the version and "],
+  "查看命令。": ["查看指令。", " to list commands."],
+  "登录态保存在当前用户的本机配置目录中 （目录 0700、文件 0600，内有站点地址与令牌）。 它等同你的登录态，能做的事和网页里一样， 不要提交进仓库、不要共享给他人。": [
+    "登入憑證和網站地址儲存在目前使用者的本機設定目錄中（目錄 0700、檔案 0600）。憑證等同網頁登入權限，請勿提交到儲存庫或與他人分享。",
+    "Your site URL and token are stored in your local configuration directory (directory 0700, file 0600). The token grants the same access as your web session. Never share it or commit it to a repository."
+  ],
+  "CLI 文档": ["CLI 文件", "CLI docs"],
   "登录页播放已关闭": ["登入頁播放已關閉", "Playback is off on the sign-in page"],
   "没有启用的作品，显示默认背景": [
     "沒有啟用的作品，顯示預設背景",

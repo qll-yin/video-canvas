@@ -1,3 +1,4 @@
+import { englishName, useSite } from "@/store/site";
 import { Loader2 } from "lucide-react";
 
 import type { CLIDeviceInfo } from "@/api/auth/cli-device";
@@ -37,6 +38,12 @@ export function AuthorizeConfirm({
   onApprove: () => void;
   onDeny: () => void;
 }) {
+  const brand = useSite(englishName);
+  /** 仅兼容旧客户端的默认前缀，保留主机名和自定义设备名。 */
+  const deviceLabel = device.client_name?.replace(
+    /^video-canvas-cli@(?=[^@\s]+$)/,
+    () => brand + " CLI@",
+  );
   const allowed = canApprove(typed, device.user_code);
 
   return (
@@ -45,7 +52,7 @@ export function AuthorizeConfirm({
         <Row label="授权给账号" value={account || "未知"} />
         <Row label="发起时间" value={formatTime(device.created_at)} />
         <Row label="发起 IP" value={device.client_ip || "未知"} />
-        <Row label="设备（自报）" value={device.client_name || "命令行工具"} />
+        <Row label="设备（自报）" value={deviceLabel || "命令行工具"} />
         <Row label="到期时间" value={formatTime(device.expires_at)} />
       </dl>
       <p className="text-muted-foreground text-xs">

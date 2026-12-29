@@ -73,3 +73,12 @@ describe("授权确认卡片", () => {
     expect(buttonTag(html, "拒绝")).toContain(DISABLED);
   });
 });
+
+test("旧版默认设备名保留主机名和自报标记，自定义设备名原样显示", () => {
+  const html = render({ info: { ...device, client_name: "video-canvas-cli@studio-01" } });
+  expect(html).toContain("Opening Act CLI@studio-01");
+  expect(html).toContain("自报");
+  expect(render({ info: { ...device, client_name: "我的 video-canvas 项目" } })).toContain(
+    "我的 video-canvas 项目",
+  );
+});

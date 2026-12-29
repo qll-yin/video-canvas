@@ -1,4 +1,5 @@
-import { siteName } from "@/store/site";
+import { siteName, englishName } from "@/store/site";
+import { language } from "@/i18n/ui";
 import { toast } from "sonner";
 
 import { copyToClipboard } from "@/utils/admin/clipboard";
@@ -7,12 +8,10 @@ import { cliApiBase } from "@/utils/cli/api-base";
 /** CLI 的包名（npm 全局安装后用它卸载）；不发布到 npm 仓库，只经 GitHub Release 分发 */
 export const CLI_NPM_PACKAGE = "video-canvas-cli";
 
-/** 最新安装包：每次发版挂在 GitHub Release 上，文件名固定，latest 永远指向最新一版 */
-export const CLI_PACKAGE_URL =
-  "https://github.com/zaylora/video-canvas/releases/latest/download/video-canvas-cli.tgz";
-
-/** 手动安装 / 升级命令：一键脚本之外的备选（脚本会额外校验 sha256 并装好技能） */
-export const CLI_INSTALL_COMMAND = `npm i -g ${CLI_PACKAGE_URL}`;
+/** 手动安装用本站入口，安装包仍然来自原有的 GitHub Release。 */
+export function manualInstallCommand(apiBase: string) {
+  return `npm i -g ${apiBase.replace(/\/+$/, "")}/cli/opening-act-cli.tgz`;
+}
 
 /** 各平台的一键安装命令 */
 export interface CLIInstallCommands {
@@ -44,15 +43,38 @@ export function cliInstallCommands(apiBase: string): CLIInstallCommands {
  */
 export function buildCLIAgentPrompt(apiBase: string): string {
   const cmds = cliInstallCommands(apiBase);
-  return `请帮我安装${siteName()}（video-canvas）CLI 与配套 Skill，根据当前系统执行对应命令（需要 Node.js 22.18 及以上）：
+  const name = siteName().trim();
+  const brand =
+    name.toLowerCase() === englishName().toLowerCase()
+      ? englishName()
+      : `${name}（${englishName()}）`;
+  const instructions = {
+    "zh-CN": [
+      `请帮我安装${brand} CLI 与配套 Skill，根据当前系统执行对应命令（需要 Node.js 22.18 及以上）：`,
+      "登录本站时使用：",
+      "安装后请阅读 Skill，引导我完成可用性验证、登录和授权。",
+    ],
+    "zh-TW": [
+      `請幫我安裝${brand} CLI 與配套 Skill，依目前的作業系統執行對應指令（需要 Node.js 22.18 以上版本）：`,
+      "登入本站時使用：",
+      "安裝後請閱讀 Skill，引導我完成可用性驗證、登入與授權。",
+    ],
+    en: [
+      `Please install ${brand} CLI and its Skill using the command for this operating system (Node.js 22.18 or later required).`,
+      "Sign in to this site with",
+      "After installation, read the Skill and walk me through verification, sign-in and authorization.",
+    ],
+  } as const;
+  const [intro, login, finish] = instructions[language];
+  return `${intro}
 
 macOS / Linux: ${cmds.unix}
 Windows PowerShell: ${cmds.powershell}
 Windows CMD: ${cmds.cmd}
 
-登录本站时使用：vc login --base ${apiBase}
+${login} vc login --base ${apiBase}
 
-安装后请阅读 Skill，引导我完成可用性验证、登录和授权。`;
+${finish}`;
 }
 
 /** 当前页面对应的接口地址，与应用实际请求一致（见 api-base.ts） */

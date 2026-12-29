@@ -16,6 +16,7 @@ func newCLIInstallRouter() *gin.Engine {
 	gin.SetMode(gin.TestMode)
 	r := gin.New()
 	h := NewCLIInstallHandler()
+	r.GET("/api/v1/cli/opening-act-cli.tgz", h.Package)
 	r.GET("/api/v1/cli/install.sh", h.Unix)
 	r.GET("/api/v1/cli/install.ps1", h.Windows)
 	return r
@@ -49,6 +50,9 @@ func TestCLIInstall_ServesEmbeddedScriptsAsPlainText(t *testing.T) {
 		if ct := w.Header().Get("Content-Type"); !strings.HasPrefix(ct, "text/plain") {
 			t.Fatalf("%s Content-Type = %q，要 text/plain", tc.path, ct)
 		}
+		if !strings.Contains(w.Body.String(), "Opening Act CLI") {
+			t.Fatalf("缺少安装品牌 %s", tc.path)
+		}
 		if len(tc.want) == 0 || w.Body.String() != string(tc.want) {
 			t.Fatalf("%s 正文与内嵌脚本不一致", tc.path)
 		}
@@ -69,5 +73,12 @@ func TestCLIInstall_IgnoresRequestHeaders(t *testing.T) {
 	}
 	if strings.Contains(forged, "evil.example.com") {
 		t.Fatal("脚本里出现了请求头里的主机名")
+	}
+}
+
+func TestCLIInstall_BrandedURLUsesExistingRelease(t *testing.T) {
+	w := getInstallScript(newCLIInstallRouter(), "/api/v1/cli/opening-act-cli.tgz?url=other", map[string]string{"X-Forwarded-Host": "other.invalid"})
+	if w.Code != http.StatusFound || w.Header().Get("Location") != "https://github.com/zaylora/video-canvas/releases/latest/download/video-canvas-cli.tgz" {
+		t.Fatalf("下载来源异常 %d %v", w.Code, w.Header())
 	}
 }

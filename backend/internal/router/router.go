@@ -107,6 +107,7 @@ func New(mode, jwtSecret string, h Handlers) *gin.Engine {
 		v1.POST("/auth/cli/device", h.CLIDevice.Start)
 		v1.POST("/auth/cli/token", h.CLIDevice.Poll)
 		// 命令行一键安装：脚本是内嵌的固定内容，不读请求头；安装包从 GitHub Release 下载并校验 sha256
+		v1.GET("/cli/opening-act-cli.tgz", h.CLIInstall.Package)
 		v1.GET("/cli/install.sh", h.CLIInstall.Unix)
 		v1.GET("/cli/install.ps1", h.CLIInstall.Windows)
 		v1.GET("/site", h.AdminSettings.GetSite)

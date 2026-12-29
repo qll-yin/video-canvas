@@ -30,6 +30,9 @@ test("站点设置只有超级管理员能写，预览不修改线上资料，�
     });
     const name = container.querySelector("input");
     await dom.type(name, "新名称");
+    const english = container.querySelector<HTMLInputElement>('input[value="Opening Act"]');
+    expect(english?.disabled).toBe(false);
+    await dom.type(english, "New Studio");
     expect(container.querySelector("aside")?.textContent).toContain("新名称");
     expect(useSite.getState().name).toBe(defaults.name);
     await dom.click(button("外观"));
@@ -44,6 +47,7 @@ test("站点设置只有超级管理员能写，预览不修改线上资料，�
     expect(read).toHaveBeenCalledTimes(2);
     expect(useSite.getState()).toMatchObject({
       name: "新名称",
+      english_name: "New Studio",
       theme: "light",
       brand_color: "#68dfaf",
       seo_title: "新的搜索标题",

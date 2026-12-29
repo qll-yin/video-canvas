@@ -8,10 +8,8 @@ describe("CLI 文档与现状一致", () => {
   test("安装讲后端下发的一键脚本与手动安装，技能用 vc skill install", () => {
     expect(docs).toContain("/api/v1/cli/install.sh | sh");
     expect(docs).toContain("/api/v1/cli/install.ps1 | iex");
-    expect(docs).toContain(
-      "npm i -g https://github.com/zaylora/video-canvas/releases/latest/download/video-canvas-cli.tgz",
-    );
-    expect(docs).not.toContain("video-canvas-cli@latest");
+    expect(docs).toContain("opening-act-cli.tgz");
+    expect(docs).not.toMatch(/video-canvas|连镜|zaylora/i);
     expect(docs).toContain("vc skill install");
   });
 

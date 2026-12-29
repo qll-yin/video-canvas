@@ -14,6 +14,7 @@ import (
 )
 
 const siteKey = "site_public"
+const defaultEnglishName = "Opening Act"
 
 var brandColor = regexp.MustCompile("^#[0-9a-fA-F]{6}$")
 
@@ -23,7 +24,7 @@ func (s *SettingsService) Site(ctx context.Context) (*model.SiteSettings, error)
 	if err != nil {
 		return nil, err
 	}
-	v := &model.SiteSettings{Name: "开场有戏", Signature: true, Slogan: "第一秒，就让人入戏。", Description: "AI 短剧与视频创作平台", URL: "https://video.7code.cc", Indexable: true, Theme: "dark", BrandColor: "#51d4e0"}
+	v := &model.SiteSettings{Name: "开场有戏", EnglishName: defaultEnglishName, Signature: true, Slogan: "第一秒，就让人入戏。", Description: "AI 短剧与视频创作平台", URL: "https://video.7code.cc", Indexable: true, Theme: "dark", BrandColor: "#51d4e0"}
 	if raw := kv[siteKey]; raw != "" {
 		if err = json.Unmarshal([]byte(raw), v); err != nil {
 			return nil, err
@@ -53,6 +54,13 @@ func validateSite(v *model.SiteSettings) error {
 	v.Name = strings.TrimSpace(v.Name)
 	if v.Name == "" || utf8.RuneCountInString(v.Name) > 32 {
 		return errcode.ErrInvalidParams.WithMsg("站点名称须为 1 至 32 个字符")
+	}
+	v.EnglishName = strings.TrimSpace(v.EnglishName)
+	if v.EnglishName == "" {
+		v.EnglishName = defaultEnglishName
+	}
+	if utf8.RuneCountInString(v.EnglishName) > 48 || strings.ContainsAny(v.EnglishName, "\r\n\u2028\u2029") {
+		return errcode.ErrInvalidParams.WithMsg("英文名称请使用单行文字，最多 48 个字符")
 	}
 	if v.Theme != "dark" && v.Theme != "light" && v.Theme != "system" || !brandColor.MatchString(v.BrandColor) {
 		return errcode.ErrInvalidParams.WithMsg("请检查主题和品牌色")
@@ -85,6 +93,6 @@ func (s *SettingsService) UpdateSite(ctx context.Context, actorID uint64, v *mod
 	if err = s.repo.SetMany(ctx, map[string]string{siteKey: string(data)}, actorID); err != nil {
 		return nil, err
 	}
-	adminAudit(ctx, s.audit, actorID, model.AdminAuditSettingsSite, model.AdminAuditTargetSettings, 0, map[string]any{"name": v.Name, "theme": v.Theme, "indexable": v.Indexable})
+	adminAudit(ctx, s.audit, actorID, model.AdminAuditSettingsSite, model.AdminAuditTargetSettings, 0, map[string]any{"name": v.Name, "english_name": v.EnglishName, "theme": v.Theme, "indexable": v.Indexable})
 	return v, nil
 }

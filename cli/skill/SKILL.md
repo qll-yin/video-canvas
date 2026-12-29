@@ -1,10 +1,10 @@
 ---
 name: video-canvas-cli
-description: 用命令行 vc（video-canvas-cli）操作连镜画布上的一个项目：接入、找/建项目、生成图片视频音频文本、改节点与整图写回、交给画布 Agent，另含短剧只读与任务取消。适用于批量生成素材、脚本化出片、把画布接进自动化流程，以及在不开浏览器时核对任务与素材。触发词：vc 命令、命令行生成、批量出图、批量视频、查生成任务、短剧任务、canvas cli。
+description: 用 Opening Act CLI（vc）操作开场有戏画布上的一个项目：接入、找/建项目、生成图片视频音频文本、改节点与整图写回、交给画布 Agent，另含短剧只读与任务取消。适用于批量生成素材、脚本化出片、把画布接进自动化流程，以及在不开浏览器时核对任务与素材。触发词：vc 命令、命令行生成、批量出图、批量视频、查生成任务、短剧任务、canvas cli。
 agent_created: true
 ---
 
-# 连镜命令行（vc）操作手册
+# 开场有戏 · Opening Act CLI 操作手册
 
 用 `vc` 把一个项目从「没有」推到「有素材」。按业务主线走，每步只依赖上一步的产物：
 
@@ -39,14 +39,14 @@ vc credits            # 余额 / 冻结 / 可用：花钱之前先看
 没装时从 GitHub Release 装（需要 Node 22.18+），再把这份技能装进助手：
 
 ```bash
-npm i -g https://github.com/zaylora/video-canvas/releases/latest/download/video-canvas-cli.tgz
+npm i -g <站点>/api/v1/cli/opening-act-cli.tgz
 vc skill install
 vc login --base <站点>        # 浏览器里确认一次；确认前核对页面上的用户码与终端一致
 ```
 
 站点地址从用户给的信息里取，**没给就问，不要猜域名**。登录要**人**在浏览器里点同意，
 **不要替用户点，也不要把别人发来的授权链接交给用户去点**——点同意的人会把自己账号的完整权限交给发起登录的那一方。
-凭据在 `$XDG_CONFIG_HOME/video-canvas/credentials.json`（没设 XDG 就是 `~/.config/video-canvas/`），
+凭据在当前用户 CLI 配置目录下的 `credentials.json` 中（配置根目录使用 `XDG_CONFIG_HOME`，默认 `~/.config`），
 **令牌只属于登录时的站点**：`--base` 指向别处会被直接拒绝，要换站点用 `vc login --base <新站点>`。
 `vc logout` 只清本机凭据，服务端登录态要到期或改密码后才失效，不要对用户说「已经退出/已吊销」。
 API 与网页不在同一个域名时，登录打印的授权地址可能打不开，加 `--web <网页地址>`。
@@ -283,6 +283,6 @@ vc drama job-cancel <短剧编号> --job <任务id>   # 取消不退已花积分
 - 改完 `cd cli && npm ci && npm run build`，再 `npm run typecheck && npm run lint && npm run format:check && npm test`。
 - 本体就是这份技能：`cli/skill/` 随 npm 包发布（`vc skill path` 查位置）；站点文档正文
   `web/src/content/cli-docs.md`（线上 `/cli/docs`）。
-- CLI 通过 npm 发布（包名 `video-canvas-cli`），发版时由流水线按版本号发布，不在本地手动 `npm publish`。
+- CLI 通过 GitHub Release 分发，使用站点提供的安装命令，保留 `vc` 兼容现有脚本。
 
 不在本文档里写具体站点、具体模型、具体画布编号：这些每次都不一样，一律现场查。

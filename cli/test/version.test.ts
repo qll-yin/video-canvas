@@ -19,7 +19,7 @@ const run = (...args: string[]): string =>
   }).trim();
 
 test("--version 打印 package.json 里的版本并带 beta 标记", () => {
-  assert.equal(run("--version"), `video-canvas-cli ${pkg.version} (beta)`);
+  assert.equal(run("--version"), `Opening Act CLI ${pkg.version} (beta)`);
 });
 
 test("version --json 给脚本一行可解析的信息", () => {
@@ -38,6 +38,8 @@ test("version --json 给脚本一行可解析的信息", () => {
 test("--help 里写明 beta 与关闭升级检查的开关", () => {
   const help = run("--help");
   assert.match(help, /beta/);
+  assert.match(help, /Opening Act CLI/);
+  assert.doesNotMatch(help, /video-canvas|连镜/i);
   assert.match(help, /--no-update-check/);
   assert.match(help, /VC_NO_UPDATE_CHECK/);
 });

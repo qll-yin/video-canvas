@@ -27,7 +27,8 @@ test("安装包地址固定指向 GitHub 最新 Release 的附件", () => {
 
 test("upgradeHint：升级从 GitHub Release 装，不再指向 npm 仓库", () => {
   const hint = upgradeHint("0.7.0", "0.6.3");
-  assert.ok(hint.includes(INSTALL_COMMAND), hint);
+  assert.match(hint, /Opening Act CLI/);
+  assert.doesNotMatch(hint, /video-canvas|zaylora/i);
   assert.doesNotMatch(hint, /@latest/);
 });
 

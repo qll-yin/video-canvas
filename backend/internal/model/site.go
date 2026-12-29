@@ -3,6 +3,7 @@ package model
 // SiteSettings 仅包含可直接公开的站点展示配置。接入密钥与回调白名单独立管理。
 type SiteSettings struct {
 	Name           string `json:"name"`
+	EnglishName    string `json:"english_name"`
 	Signature      bool   `json:"signature"`
 	Slogan         string `json:"slogan"`
 	Description    string `json:"description"`

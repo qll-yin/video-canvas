@@ -1,5 +1,5 @@
 import { LanguagePicker } from "@/components/brand/language-picker";
-import { useSite } from "@/store/site";
+import { displayName, useSite } from "@/store/site";
 import { uiText, uiFormat } from "@/i18n/ui";
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import { Navigate, useLocation, useNavigate } from "react-router";
@@ -116,7 +116,7 @@ export default function Login() {
   /** 登录 / 注册成功：带上想法，盖上欢迎过渡，稍后进首页（减少动态效果时立刻进） */
   const enter = (name: string) => {
     saveCarry(idea.trim());
-    setWelcome(name ? uiFormat("欢迎，{0}", name) : uiFormat("欢迎来到{0}", site.name));
+    setWelcome(name ? uiFormat("欢迎，{0}", name) : uiFormat("欢迎来到{0}", displayName(site)));
     enterTimer.current = window.setTimeout(
       () => navigate(destination, { replace: true }),
       reducedMotion ? 0 : ENTER_MS,
@@ -159,7 +159,7 @@ export default function Login() {
       <header className="absolute inset-x-0 top-0 z-10 flex h-16 items-center justify-between px-4 md:h-18 md:px-8">
         <div className="flex min-w-0 items-center gap-2.5 text-lg font-semibold tracking-wide">
           <Logo size={32} bright />
-          <span className="truncate">{site.name}</span>
+          <span className="truncate">{displayName(site)}</span>
           {site.signature && (
             <span className="text-on-stage-muted shrink-0 text-xs font-medium tracking-normal max-sm:hidden">
               by 7Code
@@ -227,7 +227,7 @@ export default function Login() {
                 ? "登录"
                 : activeMode === "forgot"
                   ? "找回密码"
-                  : uiFormat("加入{0}", site.name)
+                  : uiFormat("加入{0}", displayName(site))
             }
             onIdeaChange={setIdea}
             onStart={() => openCard(registerOpen ? "register" : "login")}

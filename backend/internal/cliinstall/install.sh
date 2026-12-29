@@ -1,5 +1,5 @@
 #!/bin/sh
-# 连镜（video-canvas）命令行一键安装：装 CLI 并把配套技能装进终端助手。
+# Opening Act CLI 一键安装：装 CLI 并把配套技能装进终端助手。
 # 用法：curl -fsSL <站点>/api/v1/cli/install.sh | sh
 #
 # 安装包来自 GitHub Release（每次发版附带 video-canvas-cli.tgz 与它的 .sha256），
@@ -48,9 +48,9 @@ TMP="$(mktemp -d)"
 trap 'rm -rf "${TMP}"' EXIT INT TERM
 PKG="${TMP}/${ASSET}"
 
-say "下载 video-canvas-cli：${BASE}/${ASSET}"
-curl -fsSL "${BASE}/${ASSET}" -o "${PKG}" || die "下载失败：${BASE}/${ASSET}（GitHub 访问不畅时可设 VC_DOWNLOAD_BASE 指向镜像）"
-curl -fsSL "${BASE}/${ASSET}.sha256" -o "${TMP}/sum" || die "下载校验文件失败：${BASE}/${ASSET}.sha256"
+say "正在下载 Opening Act CLI…"
+curl -fsSL "${BASE}/${ASSET}" -o "${PKG}" || die "下载失败（GitHub 访问不畅时可设 VC_DOWNLOAD_BASE 指向镜像）"
+curl -fsSL "${BASE}/${ASSET}.sha256" -o "${TMP}/sum" || die "下载校验文件失败，请检查网络或镜像地址"
 
 EXPECTED=$(awk '{print $1; exit}' "${TMP}/sum" | tr 'A-F' 'a-f')
 ACTUAL=$(sha256_of "${PKG}")
@@ -68,7 +68,7 @@ else
 fi
 
 [ -x "${BIN}/vc" ] || die "安装完成但找不到 ${BIN}/vc"
-say "已装好：$("${BIN}/vc" --version 2>/dev/null || echo video-canvas-cli)"
+say "Opening Act CLI 已安装，运行 vc --version 查看版本。"
 
 say ""
 "${BIN}/vc" skill install || say "提示：技能没装上，稍后可以手动执行 vc skill install"

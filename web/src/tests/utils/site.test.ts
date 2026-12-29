@@ -1,5 +1,5 @@
 import { test, expect } from "bun:test";
-import { defaults, useSite, palette, canIndex } from "@/store/site";
+import { defaults, useSite, displayName, palette, canIndex } from "@/store/site";
 import { homePageTitle, canvasPageTitle } from "@/utils/page-title";
 import { siteProblem } from "@/utils/admin/site";
 
@@ -38,4 +38,13 @@ test("允许索引只适用于公开入口，回调参数、个人页面和关�
   ])
     expect(canIndex(path, true)).toBe(false);
   expect(canIndex("/", false)).toBe(false);
+});
+
+test("中英文品牌按语言选择，未设置英文名时回退，拒绝多行和超长名称", () => {
+  const site = { ...defaults, name: "片场", english_name: "First Take" };
+  expect(displayName(site, "en")).toBe("First Take");
+  expect(displayName(site, "zh-TW")).toBe("片场");
+  expect(displayName({ ...site, english_name: "" }, "en")).toBe("Opening Act");
+  expect(siteProblem({ ...site, english_name: "A\nB" })).toBeTruthy();
+  expect(siteProblem({ ...site, english_name: "a".repeat(49) })).toBeTruthy();
 });

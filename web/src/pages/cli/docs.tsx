@@ -12,6 +12,7 @@ import {
   PageHeaderTitle,
 } from "@/components/admin-ui/page-header";
 import { buttonVariants } from "@/components/ui/button";
+import { englishName, useSite } from "@/store/site";
 import cliDocs from "@/content/cli-docs.md?raw";
 
 /**
@@ -22,13 +23,14 @@ import cliDocs from "@/content/cli-docs.md?raw";
  * 就算带了标签也不会变成可执行内容；表格（退出码、排障）靠 gfm。
  */
 export default function CLIDocsPage() {
+  const brand = useSite(englishName);
   return (
     <DataPage>
       <PageHeader>
         <PageHeaderHeading>
           <PageHeaderTitle className="flex items-center gap-2">
             <FileText className="size-6" aria-hidden="true" />
-            命令行文档
+            {brand} CLI 文档
           </PageHeaderTitle>
           <p className="text-muted-foreground mt-1 text-sm">
             安装、5 分钟上手、输出契约与退出码、排障。装之前先看

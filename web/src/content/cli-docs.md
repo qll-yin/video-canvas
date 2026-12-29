@@ -1,9 +1,9 @@
-# 画布命令行（video-canvas-cli）beta
+# 命令行使用指南（beta）
 
 给人和脚本用的命令行：设备码登录，不用把密码或长期令牌交给脚本；画布、模型与积分、生成任务、短剧只读、
 运行记录都走已有的 HTTP 接口。
 
-用 TypeScript 写、运行时零第三方依赖，需要 Node 22.18+（随包的技能脚本直接跑 .ts，低于这个版本要带实验开关）。装好后有两个等价的命令名：`vc` 与 `video-canvas-cli`。
+用 TypeScript 写、运行时零第三方依赖，需要 Node 22.18+（随包的技能脚本直接跑 .ts，低于这个版本要带实验开关）。本指南用 `vc` 演示所有命令。
 
 > **beta 渠道**：相当一段时间内保持测试状态。命令名与参数会尽量稳定，但输出格式、提示语、
 > 新增子命令仍可能调整。每次运行会在后台查一次最新版本，有新版本时在 stderr 提示一行升级命令
@@ -113,7 +113,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -Command "irm <站点>/api/v1/cli/
 ```
 
 地址和 `vc login --base` 用的是同一个接口根（`/cli` 页和「复制命令给 Agent」给出的是本站的完整地址）。
-脚本是编译进后端的固定内容，不随请求变化，也不含任何站点地址。它从 GitHub 最新 Release 下载 `video-canvas-cli.tgz`
+脚本是编译进后端的固定内容，不随请求变化，也不含任何站点地址。它从 GitHub 最新 Release 下载 CLI 安装包
 和同名的 `.sha256`，**校验通过才**交给 `npm i -g` 本地安装，最后执行 `vc skill install`。
 全局目录没有写权限时（macOS / Linux），脚本改装到 `~/.local` 并提示把 `~/.local/bin` 加进 PATH，不会调用 sudo。
 
@@ -127,23 +127,23 @@ powershell -NoProfile -ExecutionPolicy Bypass -Command "irm <站点>/api/v1/cli/
 也可以手动装：
 
 ```bash
-npm i -g https://github.com/zaylora/video-canvas/releases/latest/download/video-canvas-cli.tgz
+npm i -g <站点>/api/v1/cli/opening-act-cli.tgz
 vc skill install
 ```
 
 手动安装不会校验 sha256；在意这一点就用上面的一键脚本。
 
-装好后有 `vc` 与 `video-canvas-cli` 两个命令。侧栏头像菜单的「在 Agent 里使用」弹窗和 `/cli` 页上都有「复制命令给 Agent」，复制的是一段完整提示
+装好后可用 `vc` 运行命令。侧栏头像菜单的「在 Agent 里使用」弹窗和 `/cli` 页上都有「复制命令给 Agent」，复制的是一段完整提示
 （按系统挑的三条安装命令 + 本站登录命令），粘给终端里的 AI 助手，它会装好并带你完成登录授权。
 
 - 升级：重跑一键脚本，或执行上面的手动安装命令（升级后再 `vc skill install` 一次）。
-- 卸载：`npm uninstall -g video-canvas-cli`。
-- 固定版本：一键脚本加 `VC_CLI_VERSION=v0.7.3`，或手动装 `https://github.com/zaylora/video-canvas/releases/download/v0.7.3/video-canvas-cli.tgz`。
+- 卸载时，在「命令行」安装区复制卸载命令，在安装时所用的终端执行。
+- 固定版本：一键脚本加 `VC_CLI_VERSION=v0.7.3`。
 
 ### 自检
 
 ```bash
-vc --version          # video-canvas-cli 0.5.0
+vc --version          # 显示客户端版本和发布渠道
 vc --version --json   # {"ok":true,"data":{...,"node":"v22.22.2","os":"darwin","arch":"x64"}}
 ```
 
@@ -215,7 +215,7 @@ vc logout
 | 命令      | 参数          | 默认                         | 说明                                                                           |
 | --------- | ------------- | ---------------------------- | ------------------------------------------------------------------------------ |
 | `login`   | `--base URL`  | 已保存的地址或 `VC_API_BASE` | 站点根或完整的 `/api/v1` 都可以                                                |
-|           | `--name 名称` | `video-canvas-cli@主机名`    | 授权页上标注为「自报」的设备名，最长 64 字，仅供参考，不能凭它判断是不是你自己 |
+|           | `--name 名称` | CLI 名称与主机名             | 授权页上标注为「自报」的设备名，最长 64 字，仅供参考，不能凭它判断是不是你自己 |
 |           | `--no-open`   | 自动开浏览器                 | 只打印授权地址，不拉起浏览器                                                   |
 | `logout`  | 无            | ——                           | **只删本地凭据**；服务端令牌到期或改密码才失效                                 |
 | `whoami`  | 无            | ——                           | 实时调 `/me`，令牌失效会立刻报错，可当健康检查                                 |
@@ -245,7 +245,7 @@ vc logout
 
 ### 多站点与凭据
 
-凭据存在 `$XDG_CONFIG_HOME/video-canvas/credentials.json`（没设 XDG 就是 `~/.config/video-canvas/`），
+凭据文件 `credentials.json` 存在当前用户的 CLI 配置目录中，配置根目录由 `XDG_CONFIG_HOME` 指定，默认使用 `~/.config`。
 目录 `0700`、文件 `0600`，里面有站点地址、令牌、过期时间、设备名。
 
 | 想做什么       | 怎么做                                                    |

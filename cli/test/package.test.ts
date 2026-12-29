@@ -26,6 +26,8 @@ const pkg = JSON.parse(fs.readFileSync(path.join(root, "package.json"), "utf8"))
 test("package.json：只经 GitHub Release 分发，标成 private 防止误发到 npm", () => {
   assert.equal(pkg.name, "video-canvas-cli");
   assert.equal(pkg.private, true);
+  for (const name of ["vc", "oa", "opening-act-cli", "video-canvas-cli"])
+    assert.equal(pkg.bin?.[name], "./dist/cli.js");
   assert.equal(pkg.publishConfig, undefined);
   assert.equal(pkg.scripts?.prepublishOnly, undefined);
   assert.equal(pkg.license, "MIT");
@@ -42,7 +44,10 @@ test("package.json：CI 与发布流程按这些脚本名调用", () => {
 });
 
 test("npm pack：随包有 dist、skill（含 .ts 脚本）、README，不带 src 与 test", () => {
-  const out = spawnSync("npm", ["pack", "--dry-run", "--json", "--ignore-scripts"], {
+  /** Windows 上 npm 是 .cmd 脚本。npm test 已提供当前版本的 JS 入口。 */
+  const npm = process.env.npm_execpath;
+  const args = ["pack", "--dry-run", "--json", "--ignore-scripts"];
+  const out = spawnSync(npm ? process.execPath : "npm", npm ? [npm, ...args] : args, {
     cwd: root,
     encoding: "utf8",
   });
