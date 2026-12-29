@@ -1,4 +1,5 @@
 **/.git
+.prod
 **/node_modules
 backend/bin
 backend/data
