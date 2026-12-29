@@ -1,3 +1,4 @@
+import { uiFormat } from "@/i18n/ui";
 import type { ModelInfo, RefKind } from "@/api/model/type";
 import { fanoutCount, quote } from "@/utils/pricing/quote";
 import {
@@ -147,8 +148,8 @@ export function refIdsByKind(refs: ComposerRef[]): Record<RefKind, number[]> {
 function droppedHint(model: ModelInfo, kind: RefKind, op: unknown): string {
   const label = REF_KEYS.find((ref) => ref.kind === kind)?.label.replace("参考", "") ?? "素材";
   if (!acceptableRefKinds(model.capabilities).includes(kind))
-    return `当前模型不支持${label}参考，请移除或换个模型`;
+    return uiFormat("当前模型不支持{0}参考，请移除或换个模型", label);
   const name =
     typeof op === "string" && op in OP_LABEL ? OP_LABEL[op as keyof typeof OP_LABEL] : "当前方式";
-  return `「${name}」不接收${label}参考，请切换生成方式或移除`;
+  return uiFormat("「{0}」不接收{1}参考，请切换生成方式或移除", name, label);
 }

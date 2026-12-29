@@ -1,3 +1,4 @@
+import { siteName } from "@/store/site";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router";
 import { MotionConfig } from "motion/react";
@@ -114,7 +115,7 @@ function Workspace({ id, viewer }: { id: string; viewer: boolean }) {
     <FocusLoader
       icon={<Logo size={56} animated />}
       plainIcon
-      title="连镜"
+      title={siteName()}
       subtitle={drama ? `正在打开「${drama.title}」` : "正在打开短剧"}
       label={drama ? `正在打开短剧「${drama.title}」` : "正在打开短剧"}
       ready={!!value}

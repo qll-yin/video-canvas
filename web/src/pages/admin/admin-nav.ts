@@ -3,7 +3,7 @@ import {
   ArrowUpCircle,
   Clapperboard,
   Coins,
-  Film,
+  Globe,
   HardDrive,
   History,
   ImageDown,
@@ -68,6 +68,7 @@ export const ADMIN_NAV: AdminNavSection[] = [
   {
     label: "系统设置",
     items: [
+      { to: "settings/site", label: "站点设置", icon: Globe },
       { to: "settings/storage", label: "存储配置", icon: HardDrive },
       { to: "settings/image-processor", label: "图片服务", icon: ImageDown },
       { to: "settings/register", label: "注册设置", icon: UserPlus },
@@ -75,7 +76,6 @@ export const ADMIN_NAV: AdminNavSection[] = [
       { to: "settings/pricing", label: "定价设置", icon: Coins },
       { to: "settings/email", label: "邮件服务", icon: Mail },
       { to: "settings/announcements", label: "公告", icon: Megaphone },
-      { to: "settings/showcase", label: "登录页展示", icon: Film },
       { to: "settings/version", label: "版本与升级", icon: ArrowUpCircle },
     ],
   },

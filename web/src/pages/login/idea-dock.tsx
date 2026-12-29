@@ -126,7 +126,7 @@ export function IdeaDock({
         <motion.button
           type="submit"
           whileTap={TAP}
-          className="group/cta bg-on-stage text-stage focus-visible:ring-on-stage/60 inline-flex h-full items-center gap-2 rounded-full px-6 text-[15px] font-semibold outline-none hover:opacity-90 focus-visible:ring-2"
+          className="group/cta bg-beam-bright text-stage focus-visible:ring-on-stage/60 inline-flex h-full items-center gap-2 rounded-full px-6 text-[15px] font-semibold outline-none hover:opacity-90 focus-visible:ring-2"
         >
           <span className="max-sm:hidden">开始创作</span>
           <ArrowRight className="size-4 transition-transform duration-200 group-hover/cta:translate-x-0.5 motion-reduce:group-hover/cta:translate-x-0" />

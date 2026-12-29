@@ -79,6 +79,8 @@ export async function installDom(): Promise<DomEnv> {
     url: "http://localhost/",
   });
   const win = jsdom.window as unknown as Window & typeof globalThis;
+  // 既有组件用例按简中断言，语言选择测试另行传入浏览器语言与显式偏好。
+  Object.defineProperty(win.navigator, "language", { value: "zh-CN", configurable: true });
   const g = globalThis as unknown as Record<string, unknown>;
   const saved: Record<string, PropertyDescriptor | undefined> = {};
   for (const key of GLOBALS) {

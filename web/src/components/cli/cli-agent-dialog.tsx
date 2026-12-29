@@ -1,3 +1,5 @@
+import { siteName } from "@/store/site";
+import { uiFormat } from "@/i18n/ui";
 import { useEffect, useRef, useState, type ComponentType } from "react";
 import ClaudeCode from "@lobehub/icons/es/ClaudeCode/components/Color";
 import CodeBuddy from "@lobehub/icons/es/CodeBuddy/components/Color";
@@ -74,7 +76,7 @@ export function CLIAgentDialog({
           <div className="min-h-0 flex-1 overflow-y-auto px-6 pt-12 pb-8 sm:px-12 sm:pt-14 sm:pb-12">
             <AgentStack />
             <DialogTitle className="mt-8 text-center text-3xl font-semibold tracking-tight">
-              在你的 Agent 里用连镜创作
+              {uiFormat("在你的 Agent 里用{0}创作", siteName())}
             </DialogTitle>
             <DialogDescription className="text-muted-foreground mt-3 text-center text-sm">
               支持日常创作、批量生产，适用主流终端 Agent

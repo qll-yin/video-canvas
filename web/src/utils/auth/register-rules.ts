@@ -1,3 +1,4 @@
+import { uiText } from "@/i18n/ui";
 /** 验证码重发冷却（秒）：与后端同邮箱 60 秒限频一致 */
 export const CODE_COOLDOWN_SECONDS = 60;
 
@@ -98,7 +99,8 @@ export function validateRegisterForm(values: RegisterValues, needCode: boolean):
   if (username) errors.username = username;
   const email = validateEmail(values.email);
   if (email) errors.email = email;
-  if (needCode && !/^\d{6}$/.test(values.code.trim())) errors.code = "请输入 6 位数字验证码";
+  if (needCode && !/^\d{6}$/.test(values.code.trim()))
+    errors.code = uiText("请输入 6 位数字验证码");
   const password = validatePassword(values.password, values.username);
   if (password) errors.password = password;
   const confirm = validateConfirm(values.password, values.confirm);

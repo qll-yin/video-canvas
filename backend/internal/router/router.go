@@ -109,6 +109,8 @@ func New(mode, jwtSecret string, h Handlers) *gin.Engine {
 		// 命令行一键安装：脚本是内嵌的固定内容，不读请求头；安装包从 GitHub Release 下载并校验 sha256
 		v1.GET("/cli/install.sh", h.CLIInstall.Unix)
 		v1.GET("/cli/install.ps1", h.CLIInstall.Windows)
+		v1.GET("/site", h.AdminSettings.GetSite)
+		v1.GET("/site/head", h.AdminSettings.SiteHead)
 		v1.GET("/showcase", h.Showcase.Public) // 登录页背景轮播：未登录即可读取，只暴露播放所需字段
 		// 画风预览图：后台新上传的图落在平台存储里，<img> 需要直接引用。
 		// 与 /files 一样不鉴权（key 里是 uuid，猜不出来），但归属是预设而不是素材，所以按 preview_key 反查存储
@@ -619,6 +621,8 @@ func New(mode, jwtSecret string, h Handlers) *gin.Engine {
 
 		// 系统设置（注册 / 邮件）：读 = admin 或 super_admin；写 = 仅 super_admin。SMTP 密码只写不读。
 		settings := auth.Group("/admin/settings", middleware.RequireAdmin(h.AdminRole))
+		settings.GET("/site", h.AdminSettings.GetSite)
+		settings.PUT("/site", superOnly, h.AdminSettings.UpdateSite)
 		settings.GET("/register", h.AdminSettings.GetRegister)
 		assistant := auth.Group("/admin/assistant", middleware.RequireAdmin(h.AdminRole))
 		assistant.GET("/sessions", agentRoute(h.AgentProxy))

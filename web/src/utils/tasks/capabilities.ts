@@ -1,3 +1,4 @@
+import { uiText, uiFormat } from "@/i18n/ui";
 import type {
   Capabilities,
   GenerationOp,
@@ -310,7 +311,7 @@ export function resolveBindings(
   if (audioPort) out.audios.push(...virtualVoices);
   else if (virtualVoices.length && imagePort) {
     out.ignored.push(...virtualVoices);
-    out.notices.push("当前模型不支持参考音频，角色卡声音未生效");
+    out.notices.push(uiText("当前模型不支持参考音频，角色卡声音未生效"));
   }
   return out;
 }
@@ -383,11 +384,14 @@ export function videoReferencePrompt(
   if (hasRefs || (op !== "i2v" && op !== "omni")) return undefined;
   const kinds = refKindsOf(caps, op);
   if (kinds.length === 0) return undefined;
-  if (op === "i2v") return { action: "添加参考图", hint: "可选画布图片，或上传参考图" };
+  if (op === "i2v") return { action: uiText("添加参考图"), hint: "可选画布图片，或上传参考图" };
   const labels = REF_KEYS.filter((ref) => kinds.includes(ref.kind)).map((ref) =>
     ref.label.replace("参考", ""),
   );
-  return { action: "添加参考素材", hint: `此模型支持 ${labels.join(" / ")}，可从画布选择或上传` };
+  return {
+    action: uiText("添加参考素材"),
+    hint: `此模型支持 ${labels.join(" / ")}，可从画布选择或上传`,
+  };
 }
 
 /**
@@ -790,14 +794,14 @@ export function buildTaskInput(
     total += all.length;
   }
   if ((op === "i2v" || op === "i2i") && !input.images && !errors.images && linked === 0)
-    errors.images = "图生方式需要至少 1 张参考图片";
+    errors.images = uiText("图生方式需要至少 1 张参考图片");
   if (
     op === "omni" &&
     total === 0 &&
     linked === 0 &&
     !Object.keys(errors).some((k) => k in REF_INDEX)
   )
-    errors.images = "全能参考需要至少 1 个参考素材";
+    errors.images = uiText("全能参考需要至少 1 个参考素材");
 
   // 提示词：手填的先展开 @ 的素材，没被 @ 的上游文字按连线顺序追加在后面，手填为空就只剩上游文字
   const link = bindings.prompt;
@@ -814,17 +818,17 @@ export function buildTaskInput(
   const sound = caps.params?.generate_audio;
   const soundValue = sound?.open ? input.generate_audio : sound?.default;
   if (hasVoice && sound && (soundValue === false || soundValue === "false"))
-    errors.generate_audio = "使用角色音色时请开启声音生成";
+    errors.generate_audio = uiText("使用角色音色时请开启声音生成");
   const body = composePrompt(typed, links, link, input, character.names);
   const prompt = [body, ...character.blocks].filter(Boolean).join("\n\n");
   const promptError = !body
     ? link
       ? `上游「${link.sourceLabel}」还没有文字`
-      : "请填写提示词"
+      : uiText("请填写提示词")
     : maxLength > 0 && [...prompt].length > maxLength
       ? promptPresets(typed).length > 0
-        ? `预设展开后提示词超过 ${maxLength} 个字，请去掉一个预设或缩短文字`
-        : `提示词不能超过 ${maxLength} 个字`
+        ? uiFormat("预设展开后提示词超过 {0} 个字，请去掉一个预设或缩短文字", maxLength)
+        : uiFormat("提示词不能超过 {0} 个字", maxLength)
       : null;
   // 素材编号要等参考素材收齐才能展开，所以提示词最后算；报错仍排在最前，节点上先提示它
   if (promptError) return { input, errors: { prompt: promptError, ...errors } };

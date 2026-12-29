@@ -136,7 +136,7 @@
   /* 浮层投影（Agent 浮窗等）：近处一层浅的、远处一层柔和的；浅色主题下更轻 */
   --elevation-near: oklch(0 0 0 / 0.06);
   --elevation-far: oklch(0 0 0 / 0.18);
-  /* 品牌「连镜」：Logo 镜间光的琥珀光束。beam 跟随主题（浅底用深琥珀），
+  /* Logo 的光束随品牌色和主题变化，
      beam-bright 给永远偏暗的底用（登录页舞台），两个主题取同一个值 */
   --beam: oklch(0.62 0.16 55);
   --beam-bright: oklch(0.78 0.15 70);
@@ -623,7 +623,7 @@ html:has([data-shell="home"]) {
 .canvas-loader[data-leaving] .canvas-loader-focus {
   animation: canvas-focus-out 0.32s cubic-bezier(0.4, 0, 1, 1) both;
 }
-/* 连镜 Logo 的加载动画「开镜 · 对焦 · 光铺开」（docs/design/品牌Logo）：
+/* 品牌 Logo 的加载动画「开镜 · 对焦 · 光铺开」（docs/design/品牌Logo）：
    Logo 拆成光晕、左弧、右弧、光束四层（<Logo animated />），每层是独立的盒子，只动 transform / opacity。
    进场放完（0.9s，和 FocusLoader 的 MIN_SHOW_MS 对齐）接着循环「对焦」，两段写在同一条 animation 里，不靠 JS 切状态。 */
 .logo-anim [data-part="glow"] > svg {
@@ -1096,7 +1096,7 @@ html:has([data-shell="home"]) {
    不加颜色 token：层次靠 1px 顶部内高光（--sheen）、近 + 远两层投影（--elevation-*）、极淡的品牌渐变。
    这几样组合写成工具类，各组件复用，不在组件里拼长串 shadow-[…]。 */
 
-/* 品牌光球的渐变（设计稿 6.12）：「连镜」的琥珀光，加载占位、嵌入式助手和状态行小圆点共用 */
+/* 品牌光球的渐变（设计稿 6.12）：品牌光，加载占位、嵌入式助手和状态行小圆点共用 */
 @utility agent-orb {
   background: radial-gradient(
     circle at 35% 30%,
@@ -1321,4 +1321,31 @@ html:has([data-shell="home"]) {
   .canvas-add-menu [role="separator"] {
     grid-column: 1/-1;
   }
+}
+
+/* 工作区继承站点色，积分、任务状态和错误提示保留各自语义。 */
+:root,
+:root.admin-theme,
+.drama-theme {
+  --beam: var(--site-light, #006877);
+  --beam-bright: var(--site-dark, #51d4e0);
+  --primary: var(--beam);
+  --primary-foreground: white;
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --node-ring: var(--beam);
+  --ring: var(--beam);
+  --stage-glow-a: color-mix(in oklab, var(--beam-bright) 20%, transparent);
+  --stage-glow-b: color-mix(in oklab, var(--beam-bright) 9%, transparent);
+}
+:root.dark,
+:root.dark.admin-theme,
+.dark .drama-theme {
+  --beam: var(--beam-bright);
+  --primary: var(--beam);
+  --primary-foreground: #091719;
+  --ring: var(--beam);
+}
+:lang(en) {
+  letter-spacing: normal;
 }

@@ -1,3 +1,4 @@
+import { uiText } from "@/i18n/ui";
 import type { ReactNode } from "react";
 import { ChevronsUpDown, LogOut } from "lucide-react";
 
@@ -94,7 +95,9 @@ function NavUser({
             <DropdownMenuGroup>
               <DropdownMenuItem variant="destructive" onClick={logout}>
                 <LogOut />
-                退出登录
+                {typeof location !== "undefined" && location.pathname.startsWith("/admin")
+                  ? "退出登录"
+                  : uiText("退出登录")}
               </DropdownMenuItem>
             </DropdownMenuGroup>
           </DropdownMenuContent>

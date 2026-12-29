@@ -1,3 +1,4 @@
+import { LanguagePicker } from "@/components/brand/language-picker";
 import type { ComponentType, SVGProps } from "react";
 import { Link, useLocation, useNavigate } from "react-router";
 import {
@@ -189,6 +190,9 @@ export function AppSidebar() {
       </SidebarContent>
 
       <SidebarFooter className="px-2 pb-3 group-data-[collapsible=icon]:px-1">
+        <div className="text-muted-foreground group-data-[collapsible=icon]:hidden">
+          <LanguagePicker side="top" />
+        </div>
         <SidebarAccount>
           {isAdmin && (
             <DropdownMenuItem onClick={() => navigate("/admin/ai")}>

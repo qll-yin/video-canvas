@@ -1,3 +1,4 @@
+import { uiText, uiFormat } from "@/i18n/ui";
 import { useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Loader2, Music, Play, Plus, RotateCw, X } from "lucide-react";
@@ -18,7 +19,11 @@ import { canPeek } from "@/utils/canvas/ref-peek";
 import { acceptableRefKinds, refMax } from "@/utils/tasks/capabilities";
 
 /** 各种参考素材在提示里的叫法 */
-const KIND_NAME: Record<RefKind, string> = { image: "图片", video: "视频", audio: "音频" };
+const KIND_NAME: Record<RefKind, string> = {
+  image: uiText("图片"),
+  video: uiText("视频"),
+  audio: uiText("音频"),
+};
 
 /** 桌面 / 手机上单张参考图的尺寸（px） */
 const SIZE_DESKTOP: RefSize = { w: 56, h: 72 };
@@ -84,12 +89,12 @@ export function ComposerRefs({
   const allFull =
     accepted.length > 0 && accepted.every((kind) => usedOf(kind) >= refMax(caps, kind));
   const limitText = accepted
-    .map((kind) => `${KIND_NAME[kind]}最多 ${refMax(caps, kind)} 个`)
+    .map((kind) => uiFormat("{0}最多 {1} 个", KIND_NAME[kind], refMax(caps, kind)))
     .join("、");
   const disabledReason = !modelReady
-    ? "暂无可用模型"
+    ? uiText("暂无可用模型")
     : accepted.length === 0
-      ? "当前模型不支持参考素材"
+      ? uiText("当前模型不支持参考素材")
       : allFull
         ? `参考素材已满（${limitText}）`
         : null;

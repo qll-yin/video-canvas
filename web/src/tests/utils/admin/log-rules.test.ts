@@ -413,6 +413,7 @@ describe("动作中文名", () => {
     "user.role",
     "user.reset_password",
     "user.limit",
+    "settings.site",
     "settings.register",
     "settings.smtp",
     "showcase.create",

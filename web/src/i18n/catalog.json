@@ -1,0 +1,4562 @@
+{
+  "登录页播放已关闭": ["登入頁播放已關閉", "Playback is off on the sign-in page"],
+  "没有启用的作品，显示默认背景": [
+    "沒有啟用的作品，顯示預設背景",
+    "No videos are enabled. Showing the default background."
+  ],
+  "{0} 条 · 一轮约 {1} 秒": ["{0} 部影片 · 每輪約 {1} 秒", "{0} in playlist · About {1}s per loop"],
+  "实时预览": ["即時預覽", "Live preview"],
+  "轮播设置": ["輪播設定", "Slideshow settings"],
+  "每条播放时长": ["每部影片播放時間", "Time per video"],
+  "减少一秒": ["減少一秒", "Decrease by one second"],
+  "{0} 秒": ["{0} 秒", "{0}s"],
+  "增加一秒": ["增加一秒", "Increase by one second"],
+  "登录页播放": ["登入頁播放", "Play on the sign-in page"],
+  "省流量时只显示封面": ["省流量時只顯示封面", "Show covers only in data saver mode"],
+  "宣传语随站点设置保存，作品和轮播调整即时生效。": [
+    "宣傳語隨網站設定儲存，作品和輪播調整立即生效。",
+    "Save site settings to publish the tagline. Video and slideshow changes take effect immediately."
+  ],
+  "展示作品": ["展示作品", "Showcase videos"],
+  "{0} / {1} 已启用": ["已啟用 {0} / {1} 部", "{0} / {1} enabled"],
+  "上传视频": ["上傳影片", "Upload video"],
+  "从素材库添加": ["從素材庫新增", "Add from library"],
+  "没有启用的作品，登录页显示默认背景": [
+    "沒有啟用的作品，登入頁顯示預設背景",
+    "No videos are enabled. The sign-in page will show the default background."
+  ],
+  "已启用 {0} 条，建议不超过 {1} 条": [
+    "已啟用 {0} 部，建議不超過 {1} 部",
+    "{0} enabled. We recommend up to {1}."
+  ],
+  "还没有展示作品": ["尚無展示作品", "No showcase videos yet"],
+  "还没有平台生成的视频": ["尚無平台生成的影片", "No videos generated on this platform yet"],
+  "已在片单": ["已在片單", "Already in playlist"],
+  "（无提示词）": ["（無提示詞）", "(No prompt)"],
+  "竖屏": ["直式", "Portrait"],
+  "已选 {0} 个": ["已選取 {0} 個", "{0} selected"],
+  "未选择": ["未選取", "None selected"],
+  "添加 {0} 个": ["新增 {0} 個", "Add {0}"],
+  "提示词不能为空，它会显示在画面上": [
+    "請填寫提示詞，這段文字會顯示在畫面上",
+    "Enter a prompt to display on the video."
+  ],
+  "提示词不能超过 {0} 字": ["提示詞不能超過 {0} 字", "Use at most {0} characters in the prompt."],
+  "起始秒必须是不小于 0 的数字": [
+    "起始秒數必須為 0 或正數",
+    "Enter a start time of zero or more seconds."
+  ],
+  "请先上传视频": ["請先上傳影片", "Upload a video first."],
+  "请选择一张封面图片": ["請選擇一張封面圖片", "Choose a cover image."],
+  "请拖入视频文件（MP4 / WebM）": [
+    "請拖入影片檔案（MP4 / WebM）",
+    "Drop an MP4 or WebM video here."
+  ],
+  "没能自动截取封面，先不带封面保存，之后可以在编辑里上传一张": [
+    "無法自動擷取封面，先不帶封面儲存，之後可在編輯時上傳",
+    "Couldn’t extract a cover. Save without one and upload it later."
+  ],
+  "已保存，前台立即生效": ["已儲存，前台立即生效", "Saved and live on the sign-in page."],
+  "保持现有": ["保留現有封面", "Keep current cover"],
+  "自动截取第一帧": ["自動擷取第一個畫面", "Use first frame"],
+  "不要封面": ["不要封面", "No cover"],
+  "编辑作品": ["編輯作品", "Edit video"],
+  "显示在登录页画面左下角的是「生成它的那句话」，访客可以一键做同款。": [
+    "登入頁左下角會顯示生成影片的提示詞，訪客可以一鍵創作同款。",
+    "The prompt appears at the bottom left of the sign-in page. Visitors can reuse it in one click."
+  ],
+  "替换视频": ["替換影片", "Replace video"],
+  "MP4 / WebM · 16:9 · 10 MB 内": [
+    "MP4 / WebM · 16:9 · 10 MB 以內",
+    "MP4 / WebM · 16:9 · Up to 10 MB"
+  ],
+  "模型标签（可选）": ["模型標籤（選填）", "Model label (optional)"],
+  "如 Seedance 2.0": ["例如 Seedance 2.0", "e.g. Seedance 2.0"],
+  "从第几秒开始": ["從第幾秒開始", "Start time in seconds"],
+  "当前封面": ["目前封面", "Current cover"],
+  "启用": ["啟用", "Enable"],
+  "体积偏大，首屏会变慢": ["檔案偏大，首頁載入會變慢", "Large files slow down initial loading"],
+  "竖屏素材，横屏会被裁切": [
+    "直式素材，橫向顯示時會裁切",
+    "Portrait video will be cropped in landscape"
+  ],
+  "拖动排序": ["拖曳排序", "Drag to reorder"],
+  "从 {0}s 开始": ["從第 {0} 秒開始", "Starts at {0}s"],
+  "已启用": ["已啟用", "Enabled"],
+  "未启用": ["未啟用", "Disabled"],
+  "已撤销移除": ["已復原移除操作", "Video restored"],
+  "已从片单移除": ["已從片單移除", "Removed from playlist"],
+  "已添加 {0} 个作品，提示词已从生成记录带入": [
+    "已新增 {0} 部作品，提示詞已從生成紀錄帶入",
+    "Added {0} videos with their original prompts."
+  ],
+  "顺序已保存": ["順序已儲存", "Order saved"],
+  "+赠": ["+贈", "+ bonus"],
+  "1 {0} 可兑换 {1} 积分": ["1 {0} 可兌換 {1} 積分", "1 {0} = {1} credits"],
+  "16 宫格 (4×4)": ["16 宮格 (4×4)", "16 tiles (4×4)"],
+  "25 宫格 (5×5)": ["25 宮格 (5×5)", "25 tiles (5×5)"],
+  "3D 摆位与运镜预演": ["3D 擺位與運鏡預演", "3D staging and camera preview"],
+  "4 宫格 (2×2)": ["4 宮格 (2×2)", "4 tiles (2×2)"],
+  "6 位验证码": ["6 位驗證碼", "6-digit code"],
+  "7Code 账号": ["7Code 帳號", "7Code account"],
+  "7Code 钱包 · #": ["7Code 錢包 · #", "7Code wallet · #"],
+  "9 宫格 (3×3)": ["9 宮格 (3×3)", "9 tiles (3×3)"],
+  "AI 生成": ["AI 生成", "AI-generated"],
+  "AI 短剧与视频创作平台": ["AI 短劇與影片創作平臺", "AI drama and video studio"],
+  "Agent 模型": ["Agent 模型", "Agent model"],
+  "Agent 模型和上下文用量在输入框右下角": [
+    "Agent 模型和上下文用量在輸入框右下角",
+    "Model and context usage appear at the bottom right of the input."
+  ],
+  "Agent 设置": ["Agent 設定", "Agent settings"],
+  "BytePlus · 当前模型渠道": ["BytePlus · 當前模型渠道", "BytePlus · Current provider"],
+  "English 旁白": ["English 旁白", "English narration"],
+  "npm 包附带一份技能文档，供终端里的 AI 助手（Claude Code、Codex、WorkBuddy 等）查阅：适用场景、模型与参数的查询方式、节点 id 的选取方法、需要人工确认的操作。": [
+    "npm 包附帶一份技能文件，供終端裡的 AI 助手（Claude Code、Codex、WorkBuddy 等）查閱：適用場景、模型與引數的查詢方式、節點 id 的選取方法、需要人工確認的操作。",
+    "The npm package includes a guide for terminal assistants such as Claude Code, Codex and WorkBuddy. It covers use cases, model parameters, node IDs and actions requiring approval."
+  ],
+  "seedance 分区块": ["seedance 分割槽塊", "Seedance blocks"],
+  "seedance 原稿，出片前转写为 H3": [
+    "seedance 原稿，出片前轉寫為 H3",
+    "Seedance source, converted to H3 before rendering"
+  ],
+  "txt · md · docx　500 万字以内": [
+    "txt · md · docx　500 萬字以內",
+    "TXT, MD or DOCX · Up to 5 million characters"
+  ],
+  "vc login --base 新地址": ["vc login --base 新地址", "vc login --base NEW_URL"],
+  "{0}\n展开后约 {1} 字，超过当前模型的 {2} 字上限，不能选": [
+    "{0}\n展開後約 {1} 字，超過當前模型的 {2} 字上限，不能選",
+    "{0} expands to about {1} characters, exceeding the model limit of {2}."
+  ],
+  "{0} · {1} 集": ["{0} · {1} 集", "{0} · {1} episodes"],
+  "{0} · 待采用": ["{0} · 待採用", "{0} · Pending"],
+  "{0} · 版本 {1}": ["{0} · 版本 {1}", "{0} · Version {1}"],
+  "{0} · 版本{1}": ["{0} · 版本{1}", "{0} · Version {1}"],
+  "{0} · 第 {1} 集": ["{0} · 第 {1} 集", "{0} · Episode {1}"],
+  "{0} · 补充图 {1}": ["{0} · 補充圖 {1}", "{0} · Extra image {1}"],
+  "{0} 不是视频、图片或音频": [
+    "{0} 不是影片、圖片或音訊",
+    "{0} is not a video, image or audio file"
+  ],
+  "{0} 个": ["{0} 個", "{0} items"],
+  "{0} 个关键帧": ["{0} 個關鍵幀", "{0} keyframes"],
+  "{0} 个文件打包失败，可在右上角的下载任务里重试": [
+    "{0} 個檔案打包失敗，可在右上角的下載任務裡重試",
+    "Failed to package {0} files. Retry in Downloads at the top right."
+  ],
+  "{0} 个片段转写失败，已跳过：片段 {1}": [
+    "{0} 個片段轉寫失敗，已跳過：片段 {1}",
+    "Conversion failed for {0} clips. Skipped clips {1}."
+  ],
+  "{0} 个片段还没转写为 {1}": [
+    "{0} 個片段還沒轉寫為 {1}",
+    "{0} clips still need conversion to {1}"
+  ],
+  "{0} 个素材找不到，已留空": ["{0} 個素材找不到，已留空", "{0} missing assets left blank"],
+  "{0} 个节点接不到{1}上，已跳过": [
+    "{0} 個節點接不到{1}上，已跳過",
+    "Skipped {0} nodes incompatible with {1}"
+  ],
+  "{0} 人在线": ["{0} 人線上", "{0} online"],
+  "{0} 年": ["{0} 年", "{0}"],
+  "{0} 张已加入备案队列": ["{0} 張已加入備案佇列", "Queued {0} images for registration"],
+  "{0} 张帧图上传失败，可以在节点上重试": [
+    "{0} 張幀圖上傳失敗，可以在節點上重試",
+    "{0} frame uploads failed. Retry on the node."
+  ],
+  "{0} 张没能开始生成：{1}": ["{0} 張沒能開始生成：{1}", "Could not start {0} images. {1}"],
+  "{0} 张角色卡在用": ["{0} 張角色卡在用", "Used by {0} character cards"],
+  "{0} 最多收 {1} 张参考图": ["{0} 最多收 {1} 張參考圖", "{0} supports up to {1} reference images"],
+  "{0} 根连线指向不存在的节点，已丢弃": [
+    "{0} 根連線指向不存在的節點，已丟棄",
+    "Discarded {0} links to missing nodes"
+  ],
+  "{0} 的功能区": ["{0} 的功能區", "{0} controls"],
+  "{0} 的大图": ["{0} 的大圖", "Enlarge {0}"],
+  "{0} 秒后重发": ["{0} 秒後重發", "Resend in {0}s"],
+  "{0} 积分": ["{0} 積分", "{0} credits"],
+  "{0} 补充图 {1}": ["{0} 補充圖 {1}", "{0} · Extra image {1}"],
+  "{0} 超过 {1}MB": ["{0} 超過 {1}MB", "{0} exceeds {1} MB"],
+  "{0} 镜没能开始生成：{1}": ["{0} 鏡沒能開始生成：{1}", "Could not start {0} shots. {1}"],
+  "{0} 集 ·": ["{0} 集 ·", "{0} episodes ·"],
+  "{0} 集剧本已就绪": ["{0} 集劇本已就緒", "{0} scripts ready"],
+  "{0} 集等着出片": ["{0} 集等著出片", "{0} episodes awaiting rendering"],
+  "{0} 集还没有剧本": ["{0} 集還沒有劇本", "{0} episodes need scripts"],
+  "{0} 项": ["{0} 項", "{0} items"],
+  "{0}% · 取消": ["{0}% · 取消", "{0}% · Cancel"],
+  "{0}-{1}-{2} 加入": ["{0}-{1}-{2} 加入", "Joined {0}-{1}-{2}"],
+  "{0}Z 可以恢复": ["{0}Z 可以恢復", "Press {0}Z to restore"],
+  "{0}s · {1}（右键切换）": ["{0}s · {1}（右鍵切換）", "{0}s · {1} (right-click to switch)"],
+  "{0}s/集{1}": ["{0}s/集{1}", "{0}s/episode{1}"],
+  "{0}{1}\n点击定位到节点": ["{0}{1}\n點選定位到節點", "{0}{1} · Locate node"],
+  "{0}包含无效字符": ["{0}包含無效字元", "{0} contains invalid characters"],
+  "{0}名字": ["{0}名字", "{0} name"],
+  "{0}名或别名": ["{0}名或別名", "{0} name or alias"],
+  "{0}最多 {1} 个": ["{0}最多 {1} 個", "Up to {1} {0} references"],
+  "{0}月": ["{0}月", "Month {0}"],
+  "{0}正在移动": ["{0}正在移動", "{0} is moving"],
+  "{0}正在编辑": ["{0}正在編輯", "{0} is editing"],
+  "{0}的备案图片": ["{0}的備案圖片", "Registered photos for {0}"],
+  "{0}的头像": ["{0}的頭像", "{0}’s avatar"],
+  "{0}节点": ["{0}節點", "{0} node"],
+  "{0}输入 @ 引用画布里的素材。": [
+    "{0}輸入 @ 引用畫布裡的素材。",
+    "{0}Type @ to reference canvas assets."
+  ],
+  "{0}风格预览": ["{0}風格預覽", "Preview {0}"],
+  "{0}（已停用）": ["{0}（已停用）", "{0} (disabled)"],
+  "{0}（手动添加）": ["{0}（手動新增）", "{0} (manual)"],
+  "{0}（数值）": ["{0}（數值）", "{0} (value)"],
+  "{0}（点击试听 / 暂停）": ["{0}（點選試聽 / 暫停）", "{0} (play/pause)"],
+  "{0}（点开项目设置）": ["{0}（點開專案設定）", "{0} (open settings)"],
+  "{0}，已移除参考视频": ["{0}，已移除參考影片", "{0}. Reference video removed."],
+  "{0}，点击进入积分商城{1}": ["{0}，點選進入積分商城{1}", "{0} · Open credit store{1}"],
+  "{0}，需要先完成前一道工序": [
+    "{0}，需要先完成前一道工序",
+    "{0}. Complete the previous step first."
+  ],
+  "{0}：Agent 需要你批准一批生成": [
+    "{0}：Agent 需要你批准一批生成",
+    "{0} · Your approval is needed for a batch of generations"
+  ],
+  "{0}：{1} · 方法：{2}": ["{0}：{1} · 方法：{2}", "{0} · {1} · Method {2}"],
+  "{0}：拖动调节，双击还原": [
+    "{0}：拖動調節，雙擊還原",
+    "{0} · Drag to adjust, double-click to reset"
+  ],
+  "{0}：无": ["{0}：無", "{0} · None"],
+  "{0}：生成已完成，Agent 正在验收": [
+    "{0}：生成已完成，Agent 正在驗收",
+    "{0} · Generation complete. Agent is reviewing."
+  ],
+  "{0}：补充": ["{0}：補充", "{0} · More"],
+  "· {0} 个镜头": ["· {0} 個鏡頭", "· {0} shots"],
+  "· {0} 张": ["· {0} 張", "· {0} images"],
+  "· {0} 项应用即生效": ["· {0} 項應用即生效", "· {0} changes apply immediately"],
+  "· 下次处理 {0}": ["· 下次處理 {0}", "· Next run {0}"],
+  "· 剩余": ["· 剩餘", "· Remaining"],
+  "· 只读预览": ["· 只讀預覽", "· Read-only preview"],
+  "· 可用名额 {0} 张": ["· 可用名額 {0} 張", "· {0} slots available"],
+  "· 回滚 {0}": ["· 回滾 {0}", "· Roll back {0}"],
+  "· 失败不扣积分": ["· 失敗不扣積分", "· No charge for failed tasks"],
+  "· 已失效": ["· 已失效", "· Expired"],
+  "· 已拆解 {0} 集": ["· 已拆解 {0} 集", "· {0} episodes analyzed"],
+  "· 已换图（原素材": ["· 已換圖（原素材", "· Replaced (original asset "],
+  "· 当前连续 {0} 天": ["· 當前連續 {0} 天", "· {0}-day streak"],
+  "· 未提交": ["· 未提交", "· Not submitted"],
+  "· 格式化器「": ["· 格式化器「", "· Formatter “"],
+  "· 活跃 {0} 天": ["· 活躍 {0} 天", "· {0} active days"],
+  "· 用时 {0}": ["· 用時 {0}", "· Took {0}"],
+  "· 第 {0} 次": ["· 第 {0} 次", "· Attempt {0}"],
+  "· 等你": ["· 等你", "· Waiting for you"],
+  "· 约": ["· 約", "· About"],
+  "· 跳过": ["· 跳過", "· Skipped"],
+  "· 预计约": ["· 預計約", "· Estimated"],
+  "· 默认": ["· 預設", "· Default"],
+  "← 共享给我": ["← 共享給我", "← Shared with me"],
+  "》角色卡「": ["》角色卡「", "” Character card “"],
+  "「{0}」{1} 份脚本已写好": ["「{0}」{1} 份指令碼已寫好", "“{0}” · {1} scripts ready"],
+  "「{0}」上传失败，可以在节点上重试": [
+    "「{0}」上傳失敗，可以在節點上重試",
+    "Failed to upload “{0}”. Retry on the node."
+  ],
+  "「{0}」不接收{1}参考，请切换生成方式或移除": [
+    "「{0}」不接收{1}參考，請切換生成方式或移除",
+    "“{0}” does not accept {1} references. Switch modes or remove them."
+  ],
+  "「{0}」写脚本失败，积分已退回": [
+    "「{0}」寫指令碼失敗，積分已退回",
+    "Script failed for “{0}”. Credits refunded."
+  ],
+  "「{0}」敬请期待": ["「{0}」敬請期待", "“{0}” is coming soon"],
+  "「{0}」有一条成片已出好": ["「{0}」有一條成片已出好", "“{0}” · Video ready"],
+  "「{0}」有素材已失效。继续批量生成时会跳过失效素材，并保留可用的参考。": [
+    "「{0}」有素材已失效。繼續批次生成時會跳過失效素材，並保留可用的參考。",
+    "Some assets in “{0}” have expired. Batch generation will use valid references only."
+  ],
+  "「{0}」有素材已失效。继续生成时会跳过失效素材，并保留可用的参考。": [
+    "「{0}」有素材已失效。繼續生成時會跳過失效素材，並保留可用的參考。",
+    "Some assets in “{0}” have expired. Continue with valid references only."
+  ],
+  "「{0}」正文": ["「{0}」正文", "“{0}” text"],
+  "「{0}」版本 {1}。{2} 位编辑者、{3} 位查看者。{4}": [
+    "「{0}」版本 {1}。{2} 位編輯者、{3} 位檢視者。{4}",
+    "“{0}” version {1}. {2} editors and {3} viewers. {4}"
+  ],
+  "「{0}」版本 {1}。归档后，你和 {2} 位编辑者、{3} 位查看者都将失去访问权限。": [
+    "「{0}」版本 {1}。歸檔後，你和 {2} 位編輯者、{3} 位檢視者都將失去訪問許可權。",
+    "Archiving “{0}” version {1} removes access for you, {2} editors and {3} viewers."
+  ],
+  "「{0}」的操作": ["「{0}」的操作", "Actions for “{0}”"],
+  "「{0}」被 {1} 个片段的提示词引用。删除后这些引用会显示为失效，片段仍可生成，只是这部分只用文字。": [
+    "「{0}」被 {1} 個片段的提示詞引用。刪除後這些引用會顯示為失效，片段仍可生成，只是這部分只用文字。",
+    "{1} clips reference “{0}”. Deleting it invalidates those references. Clips can still be generated using text instead."
+  ],
+  "」按": ["」按", "” by"],
+  "一": ["一", "Mon"],
+  "一条消息最多 9 张，多出的 {0} 张没加": [
+    "一條訊息最多 9 張，多出的 {0} 張沒加",
+    "9 images per message. Skipped {0}."
+  ],
+  "一条消息最多 {0} 个文档，多出的 {1} 个没加": [
+    "一條訊息最多 {0} 個文件，多出的 {1} 個沒加",
+    "Up to {0} documents per message. Skipped {1}."
+  ],
+  "一次出 {0} 条": ["一次出 {0} 條", "Render {0} at once"],
+  "一次最多 {0} 集": ["一次最多 {0} 集", "Up to {0} episodes at a time"],
+  "一次最多附 {0} 张图，多出的 {1} 张没放进来": [
+    "一次最多附 {0} 張圖，多出的 {1} 張沒放進來",
+    "Up to {0} images. Skipped {1}."
+  ],
+  "一级标题": ["一級標題", "Heading 1"],
+  "一键脚本从 GitHub Release 下载安装包，校验后装好 CLI 和配套技能，需要 Node 22.18 及以上。": [
+    "一鍵指令碼從 GitHub Release 下載安裝包，校驗後裝好 CLI 和配套技能，需要 Node 22.18 及以上。",
+    "The installer downloads and verifies a GitHub release and installs the CLI and skills. Requires Node 22.18 or later."
+  ],
+  "三": ["三", "Wed"],
+  "三级标题": ["三級標題", "Heading 3"],
+  "上一个": ["上一個", "Previous"],
+  "上一步任务失败了，可以在上方重试，失败不扣积分。": [
+    "上一步任務失敗了，可以在上方重試，失敗不扣積分。",
+    "Previous task failed. Retry above. Failed tasks cost no credits."
+  ],
+  "上一页": ["上一頁", "Previous"],
+  "上下文": ["上下文", "Context"],
+  "上下文 {0}": ["上下文 {0}", "Context {0}"],
+  "上下文 {0}（{1}%）": ["上下文 {0}（{1}%）", "Context {0} ({1}%)"],
+  "上下文用量 {0}": ["上下文用量 {0}", "Context usage {0}"],
+  "上传": ["上傳", "Upload"],
+  "上传中": ["上傳中", "Uploading"],
+  "上传中 {0}%": ["上傳中 {0}%", "Uploading {0}%"],
+  "上传中…": ["上傳中…", "Uploading…"],
+  "上传分镜图": ["上傳分鏡圖", "Upload storyboard"],
+  "上传剧本 / 小说": ["上傳劇本 / 小說", "Upload script or novel"],
+  "上传参考图": ["上傳參考圖", "Upload reference"],
+  "上传参考素材": ["上傳參考素材", "Upload references"],
+  "上传参考素材（{0}），也可以直接粘贴或拖入": [
+    "上傳參考素材（{0}），也可以直接貼上或拖入",
+    "Upload references ({0}), paste or drop files here"
+  ],
+  "上传商品图（必填，1–4 张同一商品）": [
+    "上傳商品圖（必填，1–4 張同一商品）",
+    "Upload 1–4 photos of the same product (required)"
+  ],
+  "上传图片": ["上傳圖片", "Upload image"],
+  "上传失败": ["上傳失敗", "Upload failed"],
+  "上传失败，点此重试": ["上傳失敗，點此重試", "Upload failed. Click to retry."],
+  "上传失败：{0}": ["上傳失敗：{0}", "Upload failed. {0}"],
+  "上传已中断，请删除后重新上传": [
+    "上傳已中斷，請刪除後重新上傳",
+    "Upload interrupted. Remove and upload again."
+  ],
+  "上传或从素材库选一张图作为形象，也可以选中后直接生成。": [
+    "上傳或從素材庫選一張圖作為形象，也可以選中後直接生成。",
+    "Upload, select from the library or generate a look."
+  ],
+  "上传故事或剧本": ["上傳故事或劇本", "Upload story or script"],
+  "上传新头像": ["上傳新頭像", "Upload new avatar"],
+  "上传替换": ["上傳替換", "Upload replacement"],
+  "上传模特图（可选）": ["上傳模特圖（可選）", "Upload model photo (optional)"],
+  "上传素材": ["上傳素材", "Upload assets"],
+  "上传补充图": ["上傳補充圖", "Upload extra image"],
+  "上传资产": ["上傳資產", "Upload assets"],
+  "上摇": ["上搖", "Tilt up"],
+  "上游「{0}」的文字会自动并入，输入 @ 引用素材": [
+    "上游「{0}」的文字會自動併入，輸入 @ 引用素材",
+    "Text from “{0}” is included automatically. Type @ to reference assets."
+  ],
+  "上边": ["上邊", "Top"],
+  "上限": ["上限", "Limit"],
+  "上面的地址是按当前页面的接口配置实时算出来的，换域名或走内网地址访问，这里会自动跟着变， 不用手改。 用户码 10 分钟内有效；网页上要输入终端里显示的用户码才能同意，点「拒绝」命令会立刻退出， 什么都不做则等超时。不想自动开浏览器就加": [
+    "上面的地址是按當前頁面的介面配置實時算出來的，換域名或走內網地址訪問，這裡會自動跟著變， 不用手改。 使用者碼 10 分鐘內有效；網頁上要輸入終端裡顯示的使用者碼才能同意，點「拒絕」命令會立刻退出， 什麼都不做則等超時。不想自動開瀏覽器就加",
+    "This address follows the current API configuration. Enter the terminal code on the web within 10 minutes. Denying exits immediately. Otherwise the request times out. To skip opening a browser, add "
+  ],
+  "下 stdout 只有一行 JSON，进度与提示都走 stderr，管道里可以直接解析。": [
+    "下 stdout 只有一行 JSON，進度與提示都走 stderr，管道里可以直接解析。",
+    " writes one JSON line to stdout. Progress and messages go to stderr."
+  ],
+  "下一个": ["下一個", "Next"],
+  "下一步": ["下一步", "Next"],
+  "下一步（": ["下一步（", "Next ("],
+  "下一页": ["下一頁", "Next"],
+  "下午好": ["下午好", "Good afternoon"],
+  "下单失败，请稍后重试或换一种支付方式": [
+    "下單失敗，請稍後重試或換一種支付方式",
+    "Order failed. Try again later or choose another payment method."
+  ],
+  "下摇": ["下搖", "Tilt down"],
+  "下次查询": ["下次查詢", "Next check"],
+  "下次重试": ["下次重試", "Next retry"],
+  "下载": ["下載", "Download"],
+  "下载 ZIP": ["下載 ZIP", "Download ZIP"],
+  "下载上一次 ZIP": ["下載上一次 ZIP", "Download previous ZIP"],
+  "下载任务{0}{1}": ["下載任務{0}{1}", "Downloads {0}{1}"],
+  "下载任务已不可访问。": ["下載任務已不可訪問。", "Download task unavailable."],
+  "下载全部": ["下載全部", "Download all"],
+  "下载包不可用，请检查任务状态后重试": [
+    "下載包不可用，請檢查任務狀態後重試",
+    "Archive unavailable. Check task status and retry."
+  ],
+  "下载原文件": ["下載原檔案", "Download original"],
+  "下载成片": ["下載成片", "Download video"],
+  "下载没有完成，请重试": ["下載沒有完成，請重試", "Download incomplete. Retry."],
+  "下边": ["下邊", "Bottom"],
+  "不出现": ["不出現", "Off screen"],
+  "不刷新": ["不重新整理", "Off"],
+  "不可选": ["不可選", "Unavailable"],
+  "不指定": ["不指定", "Unspecified"],
+  "不支持的文件类型：{0}": ["不支援的檔案型別：{0}", "Unsupported file type {0}"],
+  "不支持的格式（{0}），请选择 PNG / JPEG / WebP / GIF": [
+    "不支援的格式（{0}），請選擇 PNG / JPEG / WebP / GIF",
+    "Unsupported format ({0}). Choose PNG, JPEG, WebP or GIF."
+  ],
+  "不是有效的 JSON 文件": ["不是有效的 JSON 檔案", "Invalid JSON file"],
+  "不是本系统导出的画布文件": ["不是本系統匯出的畫布檔案", "This file is not an exported canvas."],
+  "不用了": ["不用了", "No thanks"],
+  "不用了，并告诉 Agent 怎么改…": ["不用了，並告訴 Agent 怎麼改…", "Decline and suggest changes…"],
+  "不用等了": ["不用等了", "Stop waiting"],
+  "不能与当前密码相同，不能与用户名相同，也不能是常见弱密码。": [
+    "不能與當前密碼相同，不能與使用者名稱相同，也不能是常見弱密碼。",
+    "Avoid common passwords, your username and your current password."
+  ],
+  "不能包含换行或控制字符": [
+    "不能包含換行或控制字元",
+    "Line breaks and control characters are not allowed."
+  ],
+  "不能插在角色和台词中间": [
+    "不能插在角色和臺詞中間",
+    "Cannot insert between a character and dialogue"
+  ],
+  "不能看图": ["不能看圖", "No image support"],
+  "不试跑": ["不試跑", "Skip test"],
+  "不透明度": ["不透明度", "Opacity"],
+  "与上次导出一致，直接下载已有成片": [
+    "與上次匯出一致，直接下載已有成片",
+    "Unchanged since last export. Downloading existing video."
+  ],
+  "丢弃 #{0}": ["丟棄 #{0}", "Discard #{0}"],
+  "两次输入的密码不一致": ["兩次輸入的密碼不一致", "Passwords do not match"],
+  "两种支付方式都不可用，请联系管理员": [
+    "兩種支付方式都不可用，請聯絡管理員",
+    "No payment methods available. Contact an administrator."
+  ],
+  "个": ["個", "items"],
+  "个产物": ["個產物", "outputs"],
+  "个人中心": ["個人中心", "Profile"],
+  "个人撤销": ["個人撤銷", "Undo mine"],
+  "个人画布": ["個人畫布", "My canvases"],
+  "个人短剧": ["個人短劇", "My series"],
+  "个人营销片": ["個人營銷片", "My marketing videos"],
+  "个人资产库": ["個人資產庫", "My assets"],
+  "个人资料": ["個人資料", "Profile"],
+  "个人资料加载失败": ["個人資料載入失敗", "Could not load profile"],
+  "个人重做": ["個人重做", "Redo mine"],
+  "个候选版本": ["個候選版本", "candidate versions"],
+  "个失败": ["個失敗", "failed"],
+  "个字。": ["個字。", "characters."],
+  "个文件": ["個檔案", "files"],
+  "个片段": ["個片段", "clips"],
+  "个片段 ·": ["個片段 ·", "clips ·"],
+  "个素材；画布里已使用的素材不受影响。": [
+    "個素材；畫布裡已使用的素材不受影響。",
+    "assets. Existing canvas references are unaffected."
+  ],
+  "个节点": ["個節點", "nodes"],
+  "个节点，确定吗？": ["個節點，確定嗎？", "new nodes on this canvas?"],
+  "个角色": ["個角色", "characters"],
+  "个角色暂无形象": ["個角色暫無形象", "characters without a look"],
+  "个资产": ["個資產", "assets"],
+  "个镜头": ["個鏡頭", "shots"],
+  "个问题": ["個問題", "questions"],
+  "中": ["中", "in"],
+  "中午好": ["中午好", "Good afternoon"],
+  "中年": ["中年", "Middle-aged"],
+  "中文": ["中文", "Chinese"],
+  "中文旁白": ["中文旁白", "Chinese narration"],
+  "中止编码": ["中止編碼", "Stop encoding"],
+  "中转站暂未开放余额支付": ["中轉站暫未開放餘額支付", "Wallet payments are unavailable"],
+  "中间": ["中間", "Middle"],
+  "为相关节点分组和排布": ["為相關節點分組和排布", "Group and arrange related nodes"],
+  "主体 + 动作": ["主體 + 動作", "Subject and action"],
+  "主图": ["主圖", "Main image"],
+  "主轨静音": ["主軌靜音", "Mute main track"],
+  "主题": ["主題", "Theme"],
+  "举手": ["舉手", "Hand raised"],
+  "也可以把图片拖到这里": ["也可以把圖片拖到這裡", "Or drop your image here"],
+  "也可以直接粘贴或拖进输入框": [
+    "也可以直接貼上或拖進輸入框",
+    "You can also paste or drag into the input."
+  ],
+  "事实卡": ["事實卡", "Product brief"],
+  "二级标题": ["二級標題", "Heading 2"],
+  "二维码已过期": ["二維碼已過期", "QR code expired"],
+  "五": ["五", "Fri"],
+  "交付正在处理，可稍后再次核对": [
+    "交付正在處理，可稍後再次核對",
+    "Delivery pending. Check again later."
+  ],
+  "人像备案": ["人像備案", "Face registration"],
+  "人在线": ["人線上", "online"],
+  "人声分离": ["人聲分離", "Isolate vocals"],
+  "人物": ["人物", "Character"],
+  "人物传记": ["人物傳記", "Character bio"],
+  "人物小传": ["人物小傳", "Character bio"],
+  "人物形象与声音，只属于当前画布": [
+    "人物形象與聲音，只屬於當前畫布",
+    "Character and voice for this canvas only"
+  ],
+  "人物形象与声音，连到图片 / 视频生成节点": [
+    "人物形象與聲音，連到圖片 / 影片生成節點",
+    "Connect character looks and voices to image or video nodes."
+  ],
+  "人物模型加载失败，已用简化形体代替（导出仍可用）": [
+    "人物模型載入失敗，已用簡化形體代替（匯出仍可用）",
+    "Character model unavailable. A simplified figure will be used. Export is available."
+  ],
+  "人物资产清单": ["人物資產清單", "Character assets"],
+  "人物跟拍": ["人物跟拍", "Follow subject"],
+  "人群": ["人群", "Audience"],
+  "什么？": ["什麼？", "What?"],
+  "仅可查看": ["僅可檢視", "View only"],
+  "仅支持从 7Code 余额兑换画布积分，兑换后不可转回。": [
+    "僅支援從 7Code 餘額兌換畫布積分，兌換後不可轉回。",
+    "7Code funds can only be converted to canvas credits. This cannot be reversed."
+  ],
+  "仅查看": ["僅檢視", "View only"],
+  "仅看：": ["僅看：", "Show only "],
+  "仅首页和登录页可以收录，实际展示由搜索引擎决定。": [
+    "僅首頁和登入頁可以收錄，實際展示由搜尋引擎決定。",
+    "Only the home and sign-in pages are eligible. Search engines determine how results appear."
+  ],
+  "今天": ["今天", "Today"],
+  "仍然删除": ["仍然刪除", "Delete anyway"],
+  "仍用当前转写稿生成": ["仍用當前轉寫稿生成", "Generate with current version"],
+  "从一个节点开始": ["從一個節點開始", "Start with a node"],
+  "从剧本拆分镜": ["從劇本拆分鏡", "Storyboard from script"],
+  "从已写好的剧本里拆出角色、场景和道具": [
+    "從已寫好的劇本里拆出角色、場景和道具",
+    "Extract characters, scenes and props from completed scripts"
+  ],
+  "从当前画布开始创作。生成和删除操作会先请你确认。": [
+    "從當前畫布開始創作。生成和刪除操作會先請你確認。",
+    "Start on this canvas. You’ll be asked before anything is generated or deleted."
+  ],
+  "从当前短剧创建独立画布": [
+    "從當前短劇建立獨立畫布",
+    "Create a standalone canvas from this series"
+  ],
+  "从生成历史删除？": ["從生成歷史刪除？", "Remove from generation history?"],
+  "从真人库引入": ["從真人庫引入", "Import from people"],
+  "从真人库引入（替换主图和补充图）": [
+    "從真人庫引入（替換主圖和補充圖）",
+    "Replace main and extra images from people"
+  ],
+  "从真人库选择": ["從真人庫選擇", "Choose from people"],
+  "从短剧创建独立画布": ["從短劇建立獨立畫布", "Create standalone canvas from series"],
+  "从素材库选": ["從素材庫選", "Choose from library"],
+  "从素材库选补充图": ["從素材庫選補充圖", "Choose extra image from library"],
+  "从资产库替换": ["從資產庫替換", "Replace from library"],
+  "从资产库添加": ["從資產庫新增", "Add from library"],
+  "付款": ["付款", "Pay"],
+  "付款二维码": ["付款二維碼", "Payment QR code"],
+  "付款完成后回到这里，系统会自动确认。": [
+    "付款完成後回到這裡，系統會自動確認。",
+    "Return here after paying for automatic confirmation."
+  ],
+  "付款成功后积分会自动到账，通常几秒钟。请回到原来的页面查看，不要重复付款。": [
+    "付款成功後積分會自動到賬，通常幾秒鐘。請回到原來的頁面檢視，不要重複付款。",
+    "Credits usually arrive within seconds. Check the original page and avoid paying twice."
+  ],
+  "代码差异": ["程式碼差異", "Code changes"],
+  "价格不符": ["價格不符", "Price mismatch"],
+  "任务": ["任務", "Tasks"],
+  "任务 ID {0}，点击复制": ["任務 ID {0}，點選複製", "Task ID {0} · Click to copy"],
+  "任务 ID：": ["任務 ID：", "Task ID"],
+  "任务历史": ["任務歷史", "Task history"],
+  "任务历史加载失败": ["任務歷史載入失敗", "Could not load task history"],
+  "会话已结束": ["會話已結束", "Session ended"],
+  "会话标题": ["會話標題", "Chat title"],
+  "估算中…": ["估算中…", "Estimating…"],
+  "位置": ["位置", "Location"],
+  "位置 X": ["位置 X", "Position X"],
+  "位置 Z": ["位置 Z", "Position Z"],
+  "低于多少积分": ["低於多少積分", "When credits fall below"],
+  "体型": ["體型", "Body type"],
+  "余额": ["餘額", "Balance"],
+  "余额不足": ["餘額不足", "Insufficient balance"],
+  "余额不足（需 {0}，可用 {1}）": [
+    "餘額不足（需 {0}，可用 {1}）",
+    "Insufficient credits ({0} needed, {1} available)"
+  ],
+  "余额不足，还差 {0} 积分": ["餘額不足，還差 {0} 積分", "You need {0} more credits"],
+  "余额暂不可用": ["餘額暫不可用", "Balance unavailable"],
+  "作为新消息发送": ["作為新訊息傳送", "Send as new message"],
+  "作品": ["作品", "Projects"],
+  "作品范围": ["作品範圍", "Scope"],
+  "你也可以直接关闭这个标签页，回到原来的页面。": [
+    "你也可以直接關閉這個標籤頁，回到原來的頁面。",
+    "You can close this tab and return to the previous page."
+  ],
+  "你太久没有回应，这一轮已经结束": [
+    "你太久沒有回應，這一輪已經結束",
+    "This turn ended after a long period of inactivity."
+  ],
+  "你是首个用户，已成为超级管理员，请到后台配置邮件服务": [
+    "你是首個使用者，已成為超級管理員，請到後台配置郵件服務",
+    "As the first user, you are the super admin. Set up email in Admin."
+  ],
+  "你的决定": ["你的決定", "Your decision"],
+  "你的回答：{0}": ["你的回答：{0}", "Your answer · {0}"],
+  "使用 7Code 账号登录": ["使用 7Code 帳號登入", "Sign in with 7Code"],
+  "使用我的草稿": ["使用我的草稿", "Use my draft"],
+  "使用范围": ["使用範圍", "Scope"],
+  "使用角色音色时请开启声音生成": [
+    "使用角色音色時請開啟聲音生成",
+    "Enable audio generation to use character voices"
+  ],
+  "例如：角色图": ["例如：角色圖", "e.g. Character art"],
+  "保存": ["儲存", "Save"],
+  "保存中": ["儲存中", "Saving"],
+  "保存中…": ["儲存中…", "Saving…"],
+  "保存为新的图片节点": ["儲存為新的圖片節點", "Save as a new image node"],
+  "保存失败 · 重试": ["儲存失敗 · 重試", "Save failed · Retry"],
+  "保存失败，修改已保留": ["儲存失敗，修改已保留", "Could not save. Your changes are still here."],
+  "保存失败，将重试": ["儲存失敗，將重試", "Save failed. Retrying"],
+  "保存失败，请稍后重试": ["儲存失敗，請稍後重試", "Could not save. Please try again."],
+  "保存时间线": ["儲存時間線", "Save timeline"],
+  "保持起点时与目标人物的相对位置，按人物走位每 0.5 秒烘焙一帧": [
+    "保持起點時與目標人物的相對位置，按人物走位每 0.5 秒烘焙一幀",
+    "Follow the character at a constant offset with keyframes every 0.5 s"
+  ],
+  "保留": ["保留", "Keep"],
+  "保留声音": ["保留聲音", "Keep audio"],
+  "保留已保存的提示词": ["保留已儲存的提示詞", "Keep saved prompt"],
+  "保留当前内容": ["保留當前內容", "Keep current"],
+  "保留当前时间线": ["保留當前時間線", "Keep current timeline"],
+  "保留最新内容": ["保留最新內容", "Keep latest"],
+  "保留的原关系 ·": ["保留的原關係 ·", "Original connections kept ·"],
+  "保留，并告诉 Agent 怎么改…": ["保留，並告訴 Agent 怎麼改…", "Keep and suggest changes…"],
+  "信息": ["資訊", "Info"],
+  "修改个人资产库中显示的素材名称。": [
+    "修改個人資產庫中顯示的素材名稱。",
+    "Change the name shown in your asset library."
+  ],
+  "修改前": ["修改前", "Before"],
+  "修改前后": ["修改前後", "Changes"],
+  "修改剧本": ["修改劇本", "Edit script"],
+  "修改只影响之后发起的任务，还没生成的资产会换成新的图片模型": [
+    "修改隻影響之後發起的任務，還沒生成的資產會換成新的圖片模型",
+    "Only future tasks are affected. Pending assets will use the new image model."
+  ],
+  "修改后": ["修改後", "After"],
+  "修改后，其他设备上的登录会立即失效，当前设备保持登录。": [
+    "修改後，其他裝置上的登入會立即失效，當前裝置保持登入。",
+    "Changing your password signs you out on other devices. This device stays signed in."
+  ],
+  "修改大纲": ["修改大綱", "Edit outline"],
+  "修改密码": ["修改密碼", "Change password"],
+  "修改片段": ["修改片段", "Edit clip"],
+  "修改画布": ["修改畫布", "Edit canvas"],
+  "修改角色名称、形象名称、补充图和音色": [
+    "修改角色名稱、形象名稱、補充圖和音色",
+    "Edit character, look, extra images and voice"
+  ],
+  "俯仰": ["俯仰", "Pitch"],
+  "倍数只在「原比例」下可选": [
+    "倍數只在「原比例」下可選",
+    "Scale is available only at the original ratio"
+  ],
+  "倍速": ["倍速", "Speed"],
+  "倒地": ["倒地", "Lying down"],
+  "偏航": ["偏航", "Yaw"],
+  "做同款": ["做同款", "Use prompt"],
+  "停止": ["停止", "Stop"],
+  "儿童": ["兒童", "Child"],
+  "允许搜索引擎收录公开入口": ["允許搜尋引擎收錄公開入口", "Allow indexing of public pages"],
+  "允许收藏素材": ["允許收藏素材", "Allow saving assets"],
+  "允许生成": ["允許生成", "Allow generation"],
+  "允许编辑": ["允許編輯", "Allow editing"],
+  "充值": ["充值", "Top up"],
+  "充值成功，已到账 {0} 积分": [
+    "充值成功，已到賬 {0} 積分",
+    "Top-up complete. Received {0} credits."
+  ],
+  "充值积分": ["充值積分", "Top up credits"],
+  "先上传文件或粘贴文本": ["先上傳檔案或貼上文字", "Upload a file or paste text first"],
+  "先写点提示词": ["先寫點提示詞", "Enter a prompt first"],
+  "先写第 {0} 镜的画面描述": ["先寫第 {0} 鏡的畫面描述", "Describe shot {0} first."],
+  "先把原稿转写为 {0}": ["先把原稿轉寫為 {0}", "Convert the original to {0} first"],
+  "先拆解第 {0} 集的资产": ["先拆解第 {0} 集的資產", "Analyze assets for episode {0} first"],
+  "先放一张主图": ["先放一張主圖", "Add a main image first"],
+  "先添加一台机位": ["先新增一臺機位", "Add a camera first"],
+  "先读后改；改剧本、改片段、提交任务前都会给出审批卡，批准后才写入": [
+    "先讀後改；改劇本、改片段、提交任務前都會給出審批卡，批准後才寫入",
+    "Review and approve script edits, clip changes and tasks before they are applied."
+  ],
+  "先选中一个人物或机位": ["先選中一個人物或機位", "Select a character or camera first"],
+  "先选中一台机位": ["先選中一臺機位", "Select a camera first"],
+  "先选资产类型": ["先選資產型別", "Select an asset type first"],
+  "免费注册": ["免費註冊", "Sign up free"],
+  "兑换 {0} 积分": ["兌換 {0} 積分", "Get {0} credits"],
+  "兑换金额（": ["兌換金額（", "Amount ("],
+  "兑换金额（{0}）": ["兌換金額（{0}）", "Amount ({0})"],
+  "入点": ["入點", "In point"],
+  "全屏": ["全屏", "Full screen"],
+  "全屏查看": ["全屏檢視", "Full screen"],
+  "全能创作": ["全能創作", "Create anything"],
+  "全能参考": ["全能參考", "Multimodal"],
+  "全能参考需要至少 1 个参考素材": [
+    "全能參考需要至少 1 個參考素材",
+    "Multimodal mode needs a reference"
+  ],
+  "全选": ["全選", "Select all"],
+  "全选可用": ["全選可用", "Select available"],
+  "全部": ["全部", "All"],
+  "全部出片": ["全部出片", "Render all"],
+  "全部加入同一个已有真人": ["全部加入同一個已有真人", "Add all to an existing person"],
+  "全部加入同一个新真人": ["全部加入同一個新真人", "Add all to one new person"],
+  "全部取消": ["全部取消", "Cancel all"],
+  "全部图片": ["全部圖片", "All images"],
+  "全部完成，查看成片": ["全部完成，檢視成片", "All done. View final cut."],
+  "全部定位": ["全部定位", "Locate all"],
+  "全部时间": ["全部時間", "All time"],
+  "全部来源": ["全部來源", "All sources"],
+  "全部步骤已完成": ["全部步驟已完成", "All steps completed"],
+  "全部添加到画布": ["全部新增到畫布", "Add all to canvas"],
+  "全部生成": ["全部生成", "Generate all"],
+  "全部（": ["全部（", "All ("],
+  "全集": ["全集", "All episodes"],
+  "公告": ["公告", "Announcements"],
+  "共": ["共", "Total"],
+  "共 {0} 秒": ["共 {0} 秒", "{0}s total"],
+  "共享": ["共享", "Share"],
+  "共享《{0}》": ["共享《{0}》", "Share “{0}”"],
+  "共享作品类型": ["共享作品型別", "Shared project type"],
+  "共享失败，请重试": ["共享失敗，請重試", "Sharing failed. Try again."],
+  "共享方式": ["共享方式", "Sharing mode"],
+  "共享画布": ["共享畫布", "Shared canvas"],
+  "共享给我": ["共享給我", "Shared with me"],
+  "共同起点": ["共同起點", "Common base"],
+  "关键词": ["關鍵詞", "Keywords"],
+  "关闭": ["關閉", "Close"],
+  "关闭修剪": ["關閉修剪", "Close trimmer"],
+  "关闭协作": ["關閉協作", "End collaboration"],
+  "关闭弹窗不影响订单：结果会自动推送，再次打开商城会回到这里。": [
+    "關閉彈窗不影響訂單：結果會自動推送，再次開啟商城會回到這裡。",
+    "Closing this window keeps the order active. Reopen the store to check payment status."
+  ],
+  "关闭截取帧": ["關閉擷取幀", "Close frame capture"],
+  "关闭标注": ["關閉標註", "Close annotation"],
+  "关闭标注（不保存）": ["關閉標註（不儲存）", "Close without saving"],
+  "关闭自动兑换": ["關閉自動兌換", "Turn off auto exchange"],
+  "关闭这张画布的协作？": ["關閉這張畫布的協作？", "Disable collaboration on this canvas?"],
+  "关闭这条公告": ["關閉這條公告", "Dismiss announcement"],
+  "关闭页面后，后台会继续处理已入队的图片。": [
+    "關閉頁面後，後台會繼續處理已入隊的圖片。",
+    "Queued images will continue processing after you close this page."
+  ],
+  "关闭（Esc）": ["關閉（Esc）", "Close (Esc)"],
+  "关闭（自动保存）": ["關閉（自動儲存）", "Close and save"],
+  "其中": ["其中", "including"],
+  "其中进行中的生成会被取消，积分退回。已经生成的素材仍保留在资产里。": [
+    "其中進行中的生成會被取消，積分退回。已經生成的素材仍保留在資產裡。",
+    "Active tasks will be canceled and credits refunded. Completed assets will remain in Assets."
+  ],
+  "其他": ["其他", "Other"],
+  "其他…": ["其他…", "Other…"],
+  "其他，我来说": ["其他，我來說", "Other answer"],
+  "内": ["內", "INT."],
+  "内外": ["內外", "INT./EXT."],
+  "内外景": ["內外景", "Setting"],
+  "内容": ["內容", "Content"],
+  "内容已在别处修改": ["內容已在別處修改", "Content changed elsewhere"],
+  "内容类型": ["內容型別", "Content type"],
+  "内置": ["內建", "Built-in"],
+  "内置提示词": ["內建提示詞", "Built-in prompts"],
+  "内置提示词加载失败 · 重试": ["內建提示詞載入失敗 · 重試", "Failed to load prompts · Retry"],
+  "内置角度": ["內建角度", "Built-in angles"],
+  "再写一轮": ["再寫一輪", "Write another"],
+  "再展开 {0} 个节点": ["再展開 {0} 個節點", "Expand {0} more nodes"],
+  "再次下载": ["再次下載", "Download again"],
+  "再次查询": ["再次查詢", "Check again"],
+  "再次生成": ["再次生成", "Regenerate"],
+  "再次输入密码": ["再次輸入密碼", "Re-enter password"],
+  "再次输入新密码": ["再次輸入新密碼", "Re-enter new password"],
+  "再生成一次": ["再生成一次", "Generate again"],
+  "再输入一次": ["再輸入一次", "Enter again"],
+  "写下你想讲的故事、场景或角色设定。例如：一个来自未来的机器人，在城市屋顶看星星。": [
+    "寫下你想講的故事、場景或角色設定。例如：一個來自未來的機器人，在城市屋頂看星星。",
+    "Describe your story, scene or character. Try a robot from the future stargazing on a rooftop."
+  ],
+  "写下脑海里的画面": ["寫下腦海裡的畫面", "Describe your scene"],
+  "写下脑海里的画面…": ["寫下腦海裡的畫面…", "Describe the scene you imagine…"],
+  "写下脑海里的画面，AI 帮你拆分镜、生成镜头，在一张画布上连成故事。": [
+    "寫下腦海裡的畫面，AI 幫你拆分鏡、生成鏡頭，在一張畫布上連成故事。",
+    "Describe your idea. AI turns it into storyboards and shots you can arrange on one canvas."
+  ],
+  "写下要交接的事项": ["寫下要交接的事項", "Write a handoff note"],
+  "写下要念的台词，或想要的配乐氛围。例如：低沉男声，念一段独白。": [
+    "寫下要念的臺詞，或想要的配樂氛圍。例如：低沉男聲，念一段獨白。",
+    "Write dialogue or describe the music. Try a deep male voice reading a monologue."
+  ],
+  "写完脚本后出片用的视频模型": [
+    "寫完指令碼後出片用的影片模型",
+    "Video model for rendering after scripting"
+  ],
+  "写意": ["寫意", "Expressive"],
+  "写脚本": ["寫指令碼", "Write script"],
+  "写脚本中": ["寫指令碼中", "Writing script"],
+  "写脚本失败": ["寫指令碼失敗", "Script generation failed"],
+  "写脚本的文本模型": ["寫指令碼的文字模型", "Text model for scripts"],
+  "写脚本预估积分（各环节之和），出片另计{0}": [
+    "寫指令碼預估積分（各環節之和），出片另計{0}",
+    "Estimated script cost. Video rendering is billed separately.{0}"
+  ],
+  "写脚本（Enter，Shift+Enter 换行）": [
+    "寫指令碼（Enter，Shift+Enter 換行）",
+    "Write script (Enter to send, Shift+Enter for a new line)"
+  ],
+  "写资产提示词": ["寫資產提示詞", "Write asset prompts"],
+  "冰川青": ["冰川青", "Glacier cyan"],
+  "冻结": ["凍結", "Held"],
+  "几何体": ["幾何體", "Geometry"],
+  "凭据与安全": ["憑據與安全", "Credentials and security"],
+  "出图后会接着生成音色": ["出圖後會接著生成音色", "Voice generation follows image generation."],
+  "出场人物：": ["出場人物：", "Characters"],
+  "出点": ["出點", "Out point"],
+  "出片": ["出片", "Render"],
+  "出片中": ["出片中", "Rendering"],
+  "出片失败": ["出片失敗", "Render failed"],
+  "出片用的视频模型": ["出片用的影片模型", "Video model for rendering"],
+  "出片规格": ["出片規格", "Output settings"],
+  "出现集数": ["出現集數", "Episodes"],
+  "出现集数 ·": ["出現集數 ·", "Episodes ·"],
+  "出现集数 · 都不勾 = 全集": ["出現集數 · 都不勾 = 全集", "Episodes · Select none for all"],
+  "出现集数：": ["出現集數：", "Episodes"],
+  "分享封面": ["分享封面", "Share image"],
+  "分享标题": ["分享標題", "Share title"],
+  "分辨率": ["解析度", "Resolution"],
+  "分镜": ["分鏡", "Storyboard"],
+  "分镜搭建": ["分鏡搭建", "Storyboarding"],
+  "分镜脚本": ["分鏡指令碼", "Shot list"],
+  "分镜脚本、旁白或提示词": ["分鏡指令碼、旁白或提示詞", "Shot list, narration or prompt"],
+  "分镜表": ["分鏡表", "Storyboard"],
+  "分镜表节点": ["分鏡表節點", "Storyboard node"],
+  "分镜表里已有": ["分鏡表裡已有", "Storyboard already contains"],
+  "分隔线": ["分隔線", "Divider"],
+  "分集": ["分集", "Episodes"],
+  "分集与工序进度": ["分集與工序進度", "Progress by episode and step"],
+  "分集剧本": ["分集劇本", "Episode scripts"],
+  "分集规划": ["分集規劃", "Episode plan"],
+  "分集规划已暂停": ["分集規劃已暫停", "Episode planning paused"],
+  "分集规划暂停": ["分集規劃暫停", "Pause episode planning"],
+  "分页": ["分頁", "Pages"],
+  "切换": ["切換", "Switch"],
+  "切换到": ["切換到", "Switch to"],
+  "切换到浅色": ["切換到淺色", "Switch to light mode"],
+  "切换到深色": ["切換到深色", "Switch to dark mode"],
+  "切换协作模式失败。": ["切換協作模式失敗。", "Could not change collaboration mode."],
+  "切换吸附": ["切換吸附", "Toggle snapping"],
+  "切换模型": ["切換模型", "Switch model"],
+  "切换视角": ["切換視角", "Switch view"],
+  "切换语言会刷新页面，未提交的内容将丢失。继续吗？": [
+    "切換語言會重新整理頁面，未提交的內容將丟失。繼續嗎？",
+    "Changing the language reloads this page. Unsaved entries will be lost. Continue?"
+  ],
+  "切换预览明暗": ["切換預覽明暗", "Toggle preview theme"],
+  "列表": ["列表", "List"],
+  "刚刚查询过了，请稍等几秒再试": [
+    "剛剛查詢過了，請稍等幾秒再試",
+    "Please wait a few seconds before checking again."
+  ],
+  "创作": ["創作", "Create"],
+  "创作方式": ["創作方式", "Creation mode"],
+  "创作模式": ["創作模式", "Creation mode"],
+  "创建": ["建立", "Create"],
+  "创建失败。刷新预览后可重新创建。": [
+    "建立失敗。重新整理預覽後可重新建立。",
+    "Creation failed. Refresh preview and try again."
+  ],
+  "创建独立画布": ["建立獨立畫布", "Create standalone canvas"],
+  "创建请求未确认，可以用同一次请求重试": [
+    "建立請求未確認，可以用同一次請求重試",
+    "Request unconfirmed. Retry the same request."
+  ],
+  "创意": ["創意", "Creative angle"],
+  "创意角度，当前 {0}": ["創意角度，當前 {0}", "Creative angle · {0}"],
+  "初始积分": ["初始積分", "Starting credits"],
+  "删除": ["刪除", "Delete"],
+  "删除 {0}": ["刪除 {0}", "Delete {0}"],
+  "删除 {0} 项": ["刪除 {0} 項", "Delete {0} items"],
+  "删除?": ["刪除?", "Delete?"],
+  "删除{0}？": ["刪除{0}？", "Delete {0}?"],
+  "删除「": ["刪除「", "Delete “"],
+  "删除「{0}」": ["刪除「{0}」", "Delete “{0}”"],
+  "删除「{0}」？": ["刪除「{0}」？", "Delete “{0}”?"],
+  "删除关键帧": ["刪除關鍵幀", "Delete keyframe"],
+  "删除后引用位置会保留，该音色将无法用于后续生成。": [
+    "刪除後引用位置會保留，該音色將無法用於後續生成。",
+    "References remain visible after deletion, but future generations cannot use this voice."
+  ],
+  "删除对话": ["刪除對話", "Delete chat"],
+  "删除文件夹「": ["刪除資料夾「", "Delete folder “"],
+  "删除片段 {0}？": ["刪除片段 {0}？", "Delete clip {0}?"],
+  "删除第": ["刪除第", "Delete shot "],
+  "删除线": ["刪除線", "Strikethrough"],
+  "删除组": ["刪除組", "Delete group"],
+  "删除组和组内节点": ["刪除組和組內節點", "Delete group and contents"],
+  "删除组和节点": ["刪除組和節點", "Delete group and nodes"],
+  "删除记录": ["刪除記錄", "Delete record"],
+  "删除请求检测到该音色仍被引用。确认后会再次请求删除，并将这些引用标记为失效。": [
+    "刪除請求檢測到該音色仍被引用。確認後會再次請求刪除，並將這些引用標記為失效。",
+    "This voice is still in use. Confirm to delete it and invalidate its references."
+  ],
+  "删除轨道": ["刪除軌道", "Delete track"],
+  "删除这一场": ["刪除這一場", "Delete scene"],
+  "删除这个片段": ["刪除這個片段", "Delete clip"],
+  "删除这个素材？": ["刪除這個素材？", "Remove this asset?"],
+  "删除这条记录？": ["刪除這條記錄？", "Delete this record?"],
+  "删除选中的关键帧（Delete）": ["刪除選中的關鍵幀（Delete）", "Delete selected keyframe (Delete)"],
+  "删除选中的片段": ["刪除選中的片段", "Delete selected clip"],
+  "删除选中节点": ["刪除選中節點", "Delete selected nodes"],
+  "删除选中（Delete）": ["刪除選中（Delete）", "Delete selection (Delete)"],
+  "删除镜头": ["刪除鏡頭", "Delete shot"],
+  "删除音色": ["刪除音色", "Delete voice"],
+  "删除音色失败": ["刪除音色失敗", "Voice deletion failed"],
+  "删除音频 {0}": ["刪除音訊 {0}", "Delete audio {0}"],
+  "别名": ["別名", "Alias"],
+  "到期时间": ["到期時間", "Expires"],
+  "到账": ["到賬", "Received"],
+  "到账合计": ["到賬合計", "Total credits"],
+  "到账积分": ["到賬積分", "Credits received"],
+  "制作工序": ["製作工序", "Workflow"],
+  "制作进度": ["製作進度", "Production progress"],
+  "刷新": ["重新整理", "Refresh"],
+  "刷新 7Code 余额": ["重新整理 7Code 餘額", "Refresh 7Code balance"],
+  "刷新失败，请重试。": ["重新整理失敗，請重試。", "Refresh failed. Retry."],
+  "刷新建议": ["重新整理建議", "Refresh"],
+  "刷新方式": ["重新整理方式", "Refresh mode"],
+  "刷新设置": ["重新整理設定", "Refresh settings"],
+  "刷新进度": ["重新整理進度", "Refresh progress"],
+  "前 3 秒": ["前 3 秒", "First 3 seconds"],
+  "前 {0} 集": ["前 {0} 集", "First {0} episodes"],
+  "前往": ["前往", "Go to"],
+  "前往充值": ["前往充值", "Top up"],
+  "剧本": ["劇本", "Script"],
+  "剧本 · 资产 · 视频": ["劇本 · 資產 · 影片", "Script · Assets · Video"],
+  "剧本 · 还没有写好": ["劇本 · 還沒有寫好", "Script · Incomplete"],
+  "剧本 · 还没有拆解资产": ["劇本 · 還沒有拆解資產", "Script · Assets not analyzed"],
+  "剧本、资产画布和为它创建的角色卡会一起删除，删除后无法恢复。": [
+    "劇本、資產畫布和為它建立的角色卡會一起刪除，刪除後無法恢復。",
+    "This permanently deletes the script, asset canvas and associated character cards."
+  ],
+  "剧本一次切完 ·": ["劇本一次切完 ·", "Split script at once ·"],
+  "剧本与分镜": ["劇本與分鏡", "Script and storyboard"],
+  "剧本元素": ["劇本元素", "Script elements"],
+  "剧本创编": ["劇本創編", "Scriptwriting"],
+  "剧本或小说正文": ["劇本或小說正文", "Script or novel"],
+  "剧本拆分镜": ["劇本拆分鏡", "Storyboard a script"],
+  "剧本按原分集": ["劇本按原分集", "Keep original episodes"],
+  "剧本整理完毕，下一步拆解角色和场景": [
+    "劇本整理完畢，下一步拆解角色和場景",
+    "Script ready. Next, extract characters and scenes."
+  ],
+  "剧本文稿": ["劇本文稿", "Script"],
+  "剧本来源": ["劇本來源", "Script source"],
+  "剧本直接导入": ["劇本直接匯入", "Import script directly"],
+  "剧本结构不合法：第": ["劇本結構不合法：第", "Invalid script structure at "],
+  "剩余 {0}": ["剩餘 {0}", "{0} left"],
+  "剪辑": ["剪輯", "Edit"],
+  "剪辑上传失败，可以在节点上重试": [
+    "剪輯上傳失敗，可以在節點上重試",
+    "Clip upload failed. Retry on the node."
+  ],
+  "剪辑封面": ["剪輯封面", "Edit cover"],
+  "副本已送达": ["副本已送達", "Copy delivered"],
+  "加入": ["加入", "Join"],
+  "加入{0}": ["加入{0}", "Join {0}"],
+  "加入「": ["加入「", "Add to “"],
+  "加入并提交备案": ["加入並提交備案", "Add and register"],
+  "加入方式": ["加入方式", "Add mode"],
+  "加入真人库": ["加入真人庫", "Add to people"],
+  "加入资产库": ["加入資產庫", "Add to library"],
+  "加入资产库…": ["加入資產庫…", "Add to library…"],
+  "加到已有真人": ["加到已有真人", "Add to existing person"],
+  "加到时间线": ["加到時間線", "Add to timeline"],
+  "加商品图": ["加商品圖", "Add product photo"],
+  "加粗": ["加粗", "Bold"],
+  "加载中": ["載入中", "Loading"],
+  "加载中…": ["載入中…", "Loading…"],
+  "加载失败": ["載入失敗", "Failed to load"],
+  "加载失败 · 重试": ["載入失敗 · 重試", "Failed to load · Retry"],
+  "加载失败，": ["載入失敗，", "Load failed, "],
+  "加载失败，点击重试": ["載入失敗，點選重試", "Failed to load. Click to retry."],
+  "加载失败，重试": ["載入失敗，重試", "Failed to load. Retry"],
+  "加载更多": ["載入更多", "Load more"],
+  "加载更多短剧": ["載入更多短劇", "Load more series"],
+  "加载更多营销片": ["載入更多營銷片", "Load more marketing videos"],
+  "加载更早的消息…": ["載入更早的訊息…", "Loading older messages…"],
+  "加载更早的版本": ["載入更早的版本", "Load earlier versions"],
+  "加载更早的记录": ["載入更早的記錄", "Load earlier messages"],
+  "加载更早的评论": ["載入更早的評論", "Load earlier comments"],
+  "加载最新（放弃本地改动）": ["載入最新（放棄本地改動）", "Load latest and discard local changes"],
+  "加载模型…": ["載入模型…", "Loading models…"],
+  "加载画布失败，请刷新重试。": [
+    "載入畫布失敗，請重新整理重試。",
+    "Could not load canvas. Refresh to retry."
+  ],
+  "加载进度": ["載入進度", "Loading progress"],
+  "动作": ["動作", "Action"],
+  "动图会保存为静态图": ["動圖會儲存為靜態圖", "Animated images are saved as stills."],
+  "动态出镜": ["動態出鏡", "In motion"],
+  "动画": ["動畫", "Animation"],
+  "助手": ["助手", "Assistant"],
+  "包装文字清晰": ["包裝文字清晰", "Legible packaging"],
+  "十字": ["十字", "Crosses"],
+  "升": ["升", "Rise"],
+  "协作成员": ["協作成員", "Collaborators"],
+  "协作模式（可编辑）": ["協作模式（可編輯）", "Collaboration (editable)"],
+  "协作画布不可访问或已关闭。": [
+    "協作畫布不可訪問或已關閉。",
+    "Shared canvas closed or unavailable."
+  ],
+  "协作编辑时拖动节点自动对齐": [
+    "協作編輯時拖動節點自動對齊",
+    "Align nodes while dragging in collaboration mode"
+  ],
+  "单个 ≤": ["單個 ≤", "Each ≤"],
+  "单个{0}不能超过 {1} MB": ["單個{0}不能超過 {1} MB", "Each {0} must be under {1} MB"],
+  "单包最多 100 个文件，请缩小选区": [
+    "單包最多 100 個檔案，請縮小選區",
+    "Select up to 100 files per archive."
+  ],
+  "单手指向": ["單手指向", "Pointing"],
+  "单批最多": ["單批最多", "Batch limit"],
+  "单批最多备案 {0} 张，请缩小选区": [
+    "單批最多備案 {0} 張，請縮小選區",
+    "Select up to {0} images per registration batch."
+  ],
+  "单次积分": ["單次積分", "Credits per run"],
+  "卖点": ["賣點", "Selling points"],
+  "卖点（每行一条）": ["賣點（每行一條）", "Selling points (one per line)"],
+  "即将上线": ["即將上線", "Coming soon"],
+  "即将完成": ["即將完成", "Almost done"],
+  "卸载": ["解除安裝", "Uninstall"],
+  "历史": ["歷史", "History"],
+  "历史会话": ["歷史會話", "Past chats"],
+  "历史会话 · 双击改名": ["歷史會話 · 雙擊改名", "History · Double-click to rename"],
+  "历史会话，当前：{0}": ["歷史會話，當前：{0}", "Chat history · {0}"],
+  "历史版本": ["歷史版本", "Versions"],
+  "历史版本（{0} 版）": ["歷史版本（{0} 版）", "History ({0} versions)"],
+  "历史结果": ["歷史結果", "Past results"],
+  "历史记录": ["歷史記錄", "History"],
+  "历史记录，共 {0} 版{1}": ["歷史記錄，共 {0} 版{1}", "History · {0} versions{1}"],
+  "原因可以不选": ["原因可以不選", "Reason optional"],
+  "原因未知": ["原因未知", "Unknown cause"],
+  "原图加载失败": ["原圖載入失敗", "Failed to load original"],
+  "原文读取失败，请稍后重试": ["原文讀取失敗，請稍後重試", "Cannot load source. Try again later."],
+  "原模型已下线": ["原模型已下線", "Original model discontinued"],
+  "原模型已下线，已换成 {0}": [
+    "原模型已下線，已換成 {0}",
+    "Original model unavailable. Switched to {0}."
+  ],
+  "原模型已下线，请重新编辑": [
+    "原模型已下線，請重新編輯",
+    "Original model unavailable. Edit again."
+  ],
+  "原模型已下线，请重新编辑后选择其他模型": [
+    "原模型已下線，請重新編輯後選擇其他模型",
+    "Original model unavailable. Edit and select another model."
+  ],
+  "原比例": ["原比例", "Original ratio"],
+  "原片": ["原片", "Original"],
+  "原片背书": ["原片背書", "Original endorsement"],
+  "原片背书：": ["原片背書：", "Original endorsement"],
+  "原稿在转写后改过": ["原稿在轉寫後改過", "Source changed after conversion"],
+  "原稿已修改": ["原稿已修改", "Source edited"],
+  "原稿已改": ["原稿已改", "Source changed"],
+  "原稿生成": ["原稿生成", "From source"],
+  "原著对照": ["原著對照", "Compare original"],
+  "去充值": ["去充值", "Top up"],
+  "去写剧本": ["去寫劇本", "Write script"],
+  "去处理": ["去處理", "Resolve"],
+  "去备案": ["去備案", "Register"],
+  "去拆解": ["去拆解", "Break down"],
+  "去掉声音": ["去掉聲音", "Mute audio"],
+  "去片场": ["去片場", "Open studio"],
+  "去生成": ["去生成", "Generate"],
+  "去画布里试试": ["去畫布裡試試", "Try the canvas"],
+  "去登录": ["去登入", "Sign in"],
+  "去角色资产": ["去角色資產", "Open character assets"],
+  "去资产管理": ["去資產管理", "Open assets"],
+  "去音轨": ["去音軌", "Remove audio track"],
+  "参数": ["引數", "Parameters"],
+  "参数不合法，请检查后重试": ["引數不合法，請檢查後重試", "Check your parameters and try again."],
+  "参数不合法：{0}": ["引數不合法：{0}", "Invalid parameter {0}"],
+  "参考": ["參考", "Reference"],
+  "参考 {0}s": ["參考 {0}s", "Reference {0}s"],
+  "参考只支持图片、视频和音频": [
+    "參考只支援圖片、影片和音訊",
+    "References must be images, videos or audio"
+  ],
+  "参考只支持视频": ["參考只支援影片", "Only video references are supported"],
+  "参考图": ["參考圖", "Reference image"],
+  "参考图备案": ["參考圖備案", "Reference registration"],
+  "参考图片": ["參考圖片", "Reference images"],
+  "参考拆解": ["參考拆解", "Reference breakdown"],
+  "参考片拆解失败：": ["參考片拆解失敗：", "Reference analysis failed"],
+  "参考素材": ["參考素材", "References"],
+  "参考素材 {0} 个": ["參考素材 {0} 個", "{0} references"],
+  "参考视频": ["參考影片", "Reference videos"],
+  "参考音频": ["參考音訊", "Reference audio"],
+  "双击打开导演台，摆人物、放机位、套运镜，导出预览视频。": [
+    "雙擊開啟導演臺，擺人物、放機位、套運鏡，匯出預覽影片。",
+    "Double-click to stage characters, position cameras, apply motion and export a preview."
+  ],
+  "双击编辑": ["雙擊編輯", "Double-click to edit"],
+  "双击输入文字": ["雙擊輸入文字", "Double-click to type"],
+  "双击重命名": ["雙擊重新命名", "Double-click to rename"],
+  "双手抱胸": ["雙手抱胸", "Arms folded"],
+  "发到画布": ["發到畫布", "Send to canvas"],
+  "发到画布精修": ["發到畫布精修", "Refine in canvas"],
+  "发到画布，即将上线": ["發到畫布，即將上線", "Send to canvas coming soon"],
+  "发起 IP": ["發起 IP", "Request IP"],
+  "发起时间": ["發起時間", "Requested"],
+  "发送中...": ["傳送中...", "Sending…"],
+  "发送中…": ["傳送中…", "Sending…"],
+  "发送副本": ["傳送副本", "Send a copy"],
+  "发送评论": ["傳送評論", "Send comment"],
+  "发送验证码": ["傳送驗證碼", "Send code"],
+  "取消": ["取消", "Cancel"],
+  "取消{0}": ["取消{0}", "Cancel {0}"],
+  "取消上传": ["取消上傳", "Cancel upload"],
+  "取消主轨静音": ["取消主軌靜音", "Unmute main track"],
+  "取消全选": ["取消全選", "Deselect all"],
+  "取消剩余": ["取消剩餘", "Cancel remaining"],
+  "取消多选": ["取消多選", "Exit selection"],
+  "取消导出": ["取消匯出", "Cancel export"],
+  "取消整轨静音": ["取消整軌靜音", "Unmute track"],
+  "取消订单": ["取消訂單", "Cancel order"],
+  "取消选择": ["取消選擇", "Deselect"],
+  "取消选择 {0}": ["取消選擇 {0}", "Deselect {0}"],
+  "取消静音": ["取消靜音", "Unmute"],
+  "取消静音（M）": ["取消靜音（M）", "Unmute (M)"],
+  "变更单": ["變更單", "Change request"],
+  "叠加": ["疊加", "Overlay"],
+  "叠加、字幕和声音": ["疊加、字幕和聲音", "Overlays, subtitles and sound"],
+  "叠加轨": ["疊加軌", "Overlay track"],
+  "古装": ["古裝", "Costume drama"],
+  "另一个导演台正在导出，请先等它完成": [
+    "另一個導演臺正在匯出，請先等它完成",
+    "Wait for the other export to finish."
+  ],
+  "另一标签页正在编辑；关闭那边后会自动接管。": [
+    "另一標籤頁正在編輯；關閉那邊後會自動接管。",
+    "Another tab is editing. Close it to take over automatically."
+  ],
+  "另一段视频正在编码，请先等它完成": [
+    "另一段影片正在編碼，請先等它完成",
+    "Wait for the other video to finish encoding."
+  ],
+  "另存为新画布": ["另存為新畫布", "Save as new canvas"],
+  "另存到我的作品": ["另存到我的作品", "Save to my projects"],
+  "另存失败，请重试。": ["另存失敗，請重試。", "Could not save a copy. Try again."],
+  "另有 {0} 个节点没有可下载的文件，已跳过": [
+    "另有 {0} 個節點沒有可下載的檔案，已跳過",
+    "Skipped {0} nodes without files."
+  ],
+  "另有 {0} 镜没写画面描述，这次先跳过。": [
+    "另有 {0} 鏡沒寫畫面描述，這次先跳過。",
+    "Skipping {0} shots with no description."
+  ],
+  "只写剧本和台词，不拆镜头、不建图片视频节点": [
+    "只寫劇本和臺詞，不拆鏡頭、不建圖片影片節點",
+    "Write scripts and dialogue without storyboarding or creating media nodes."
+  ],
+  "只删除本机凭据，服务端那枚令牌要等登录态到期或用网页改密码后才失效。 令牌绑定登录时的站点：": [
+    "只刪除本機憑據，服務端那枚令牌要等登入態到期或用網頁改密碼後才失效。 令牌繫結登入時的網站：",
+    " removes local credentials only. Server tokens remain valid until expiry or password change. Tokens are bound to the sign-in site."
+  ],
+  "只删除这个片段和它的提示词；已经生成的视频和素材不会被删除。": [
+    "只刪除這個片段和它的提示詞；已經生成的影片和素材不會被刪除。",
+    "Only the clip and prompt will be deleted. Generated videos and assets remain."
+  ],
+  "只存在本机浏览器里": ["只存在本機瀏覽器裡", "Stored only in this browser"],
+  "只支持 .txt 和 .md": ["只支援 .txt 和 .md", "Only .txt and .md files supported"],
+  "只支持图片": ["只支援圖片", "Images only"],
+  "只改已有节点的提示词，不新建不删除": [
+    "只改已有節點的提示詞，不新建不刪除",
+    "Refine prompts on existing nodes only."
+  ],
+  "只是不再显示在生成历史里；画布、对话和个人资产库中的这份素材不受影响。": [
+    "只是不再顯示在生成歷史裡；畫布、對話和個人資產庫中的這份素材不受影響。",
+    "This only hides the item in history. Copies in canvases, chats and your library stay available."
+  ],
+  "只生成已转写的": ["只生成已轉寫的", "Only generate converted clips"],
+  "只生成角色形象图": ["只生成角色形象圖", "Generate character images only"],
+  "只用文字": ["只用文字", "Text only"],
+  "只能添加图片，其他文件已忽略": [
+    "只能新增圖片，其他檔案已忽略",
+    "Images only. Other files ignored."
+  ],
+  "只能附图片，忽略了 {0} 个其他文件": [
+    "只能附圖片，忽略了 {0} 個其他檔案",
+    "Images only. Ignored {0} other files."
+  ],
+  "只读预览": ["只讀預覽", "Read-only preview"],
+  "可以关闭这个页面，回到命令行继续操作。": [
+    "可以關閉這個頁面，回到命令列繼續操作。",
+    "Close this page and continue in the terminal."
+  ],
+  "可以换个说法重试": ["可以換個說法重試", "Try rephrasing your request."],
+  "可以立即用于生成": ["可以立即用於生成", "Ready to use"],
+  "可以继续，或换个说法重试": [
+    "可以繼續，或換個說法重試",
+    "Continue or try rephrasing your request."
+  ],
+  "可以重试": ["可以重試", "Retry available"],
+  "可兑换": ["可兌換", "Available"],
+  "可协作编辑": ["可協作編輯", "Can collaborate"],
+  "可应用": ["可應用", "Applicable"],
+  "可提交": ["可提交", "Ready"],
+  "可提及成员": ["可提及成員", "Mention a member"],
+  "可收藏素材": ["可收藏素材", "Can save assets"],
+  "可查看原画布的人": ["可檢視原畫布的人", "Viewers of original canvas"],
+  "可查看此剧的人": ["可檢視此劇的人", "Series viewers"],
+  "可生成": ["可生成", "Can generate"],
+  "可用": ["可用", "Available"],
+  "可用积分": ["可用積分", "Available credits"],
+  "可编辑": ["可編輯", "Can edit"],
+  "可选画布图片，或上传参考图": [
+    "可選畫布圖片，或上傳參考圖",
+    "Select an image from the canvas or upload a reference."
+  ],
+  "台词": ["臺詞", "Dialogue"],
+  "台词前面没有角色行": ["臺詞前面沒有角色行", "Missing character before dialogue"],
+  "台词或旁白": ["臺詞或旁白", "Dialogue or narration"],
+  "右上小窗": ["右上小窗", "Top right"],
+  "右上角（等比）": ["右上角（等比）", "Top right (fixed ratio)"],
+  "右下角（等比）": ["右下角（等比）", "Bottom right (fixed ratio)"],
+  "右摇": ["右搖", "Pan right"],
+  "右栏": ["右欄", "Right panel"],
+  "右移": ["右移", "Move right"],
+  "右边": ["右邊", "Right"],
+  "合成任务没有提交成功，请重试": [
+    "合成任務沒有提交成功，請重試",
+    "Failed to start rendering. Retry."
+  ],
+  "合成整集": ["合成整集", "Render episode"],
+  "合成视频": ["合成影片", "Render video"],
+  "同意授权": ["同意授權", "Allow"],
+  "同意试跑": ["同意試跑", "Allow test"],
+  "同时导出首帧图": ["同時匯出首幀圖", "Also export first frame"],
+  "同步中": ["同步中", "Syncing"],
+  "名字": ["名字", "Name"],
+  "名称": ["名稱", "Name"],
+  "名称最多 {0} 个字": ["名稱最多 {0} 個字", "Use up to {0} characters"],
+  "名称最多 {0} 个字，不能与已有文件夹重名。": [
+    "名稱最多 {0} 個字，不能與已有資料夾重名。",
+    "Use a unique folder name up to {0} characters."
+  ],
+  "后台管理": ["後台管理", "Admin"],
+  "后台运行": ["後台執行", "Run in background"],
+  "后台还没有给技能标这个环节": ["後台還沒有給技能標這個環節", "No skills assigned to this step"],
+  "向你提问": ["向你提問", "Ask you"],
+  "向协作成员交接这个节点。": ["向協作成員交接這個節點。", "Hand off this node to a collaborator."],
+  "含": ["含", "Includes"],
+  "含产物": ["含產物", "With outputs"],
+  "含冻结部分": ["含凍結部分", "Includes held credits"],
+  "含音色": ["含音色", "With voice"],
+  "吸附": ["吸附", "Snap"],
+  "吸附：移动 0.25 米、旋转 15° 一档": [
+    "吸附：移動 0.25 米、旋轉 15° 一檔",
+    "Snap by 0.25 m and 15°"
+  ],
+  "命令行上显示的用户码": ["命令列上顯示的使用者碼", "User code from terminal"],
+  "命令行不会拿到令牌，可以关闭这个页面。": [
+    "命令列不會拿到令牌，可以關閉這個頁面。",
+    "The CLI will receive no token. You can close this page."
+  ],
+  "命令行文档": ["命令列文件", "CLI documentation"],
+  "命令行（CLI）": ["命令列（CLI）", "Command line (CLI)"],
+  "命令面板": ["命令面板", "Command palette"],
+  "命令面板（⌘K）": ["命令面板（⌘K）", "Command palette (⌘K)"],
+  "和": ["和", "and"],
+  "品牌色": ["品牌色", "Brand color"],
+  "品牌资料": ["品牌資料", "Brand"],
+  "哪里不对？（可选，≤{0} 字）": [
+    "哪裡不對？（可選，≤{0} 字）",
+    "What went wrong? (optional, up to {0} characters)"
+  ],
+  "商品": ["商品", "Product"],
+  "商品信息": ["商品資訊", "Product info"],
+  "商品名": ["商品名", "Product name"],
+  "商品名、卖点、想要的感觉，也可以不写": [
+    "商品名、賣點、想要的感覺，也可以不寫",
+    "Product name, selling points and tone (optional)"
+  ],
+  "商品图": ["商品圖", "Product photo"],
+  "商品图 {0}/{1}": ["商品圖 {0}/{1}", "Product image {0}/{1}"],
+  "商品图与模特": ["商品圖與模特", "Product and model photos"],
+  "商品图只支持图片": ["商品圖只支援圖片", "Use an image for the product"],
+  "商品图最多 {0} 张": ["商品圖最多 {0} 張", "Up to {0} product images"],
+  "商品怎么出现": ["商品怎麼出現", "Product placement"],
+  "商品描述": ["商品描述", "Product description"],
+  "回到右下角": ["回到右下角", "Return to bottom right"],
+  "回到底部": ["回到底部", "Jump to bottom"],
+  "回到开头": ["回到開頭", "Go to start"],
+  "回到画布查看": ["回到畫布檢視", "View on canvas"],
+  "回到首页": ["回到首頁", "Home"],
+  "回头": ["回頭", "Looking back"],
+  "回滚": ["回滾", "Roll back"],
+  "回答": ["回答", "Answer"],
+  "固定": ["固定", "Fixed"],
+  "固定开": ["固定開", "Always on"],
+  "固定机位": ["固定機位", "Fixed camera"],
+  "图": ["圖", "images"],
+  "图层": ["圖層", "Layers"],
+  "图片": ["圖片", "Image"],
+  "图片 {0}": ["圖片 {0}", "Image {0}"],
+  "图片、视频、音频": ["圖片、影片、音訊", "Images, videos and audio"],
+  "图片、视频、音频与文本生成，等到出结果": [
+    "圖片、影片、音訊與文字生成，等到出結果",
+    "Generate images, video, audio or text and wait for results"
+  ],
+  "图片上传失败": ["圖片上傳失敗", "Image upload failed"],
+  "图片加载失败": ["圖片載入失敗", "Failed to load image"],
+  "图片参数": ["圖片引數", "Image options"],
+  "图片地址或上传文件": ["圖片地址或上傳檔案", "Paste image URL or upload a file"],
+  "图片已失效": ["圖片已失效", "Image expired"],
+  "图片应使用站内文件或 HTTPS 地址": [
+    "圖片應使用站內檔案或 HTTPS 地址",
+    "Use a site file or HTTPS image URL"
+  ],
+  "图片归属": ["圖片歸屬", "Owner"],
+  "图片标注工具栏": ["圖片標註工具欄", "Image annotation tools"],
+  "图片生成": ["圖片生成", "Image generation"],
+  "图片编辑": ["圖片編輯", "Image editing"],
+  "图片节点": ["圖片節點", "Image node"],
+  "图生图": ["圖生圖", "Image to image"],
+  "图生方式需要至少 1 张参考图片": [
+    "圖生方式需要至少 1 張參考圖片",
+    "Image mode requires a reference image"
+  ],
+  "图生视频": ["圖生影片", "Image to video"],
+  "圆柱": ["圓柱", "Cylinder"],
+  "在 3D 空间中设计角色、机位与镜头": [
+    "在 3D 空間中設計角色、機位與鏡頭",
+    "Stage characters, cameras and shots in 3D"
+  ],
+  "在「创作」里生成的内容会出现在这里": [
+    "在「創作」裡生成的內容會出現在這裡",
+    "Your creations will appear here."
+  ],
+  "在上方插入": ["在上方插入", "Insert above"],
+  "在下方插入": ["在下方插入", "Insert below"],
+  "在下面输入想法开始": ["在下面輸入想法開始", "Enter an idea below to begin"],
+  "在你的 Agent 里用{0}创作": ["在你的 Agent 裡用{0}創作", "Create with {0} in your agent"],
+  "在播放头处加字幕": ["在播放頭處加字幕", "Add subtitle at playhead"],
+  "在播放头处拆分": ["在播放頭處拆分", "Split at playhead"],
+  "在新标签页完成付款": ["在新標籤頁完成付款", "Complete payment in the new tab"],
+  "在画布上定位": ["在畫布上定位", "Locate on canvas"],
+  "在画布中定位": ["在畫布中定位", "Locate in canvas"],
+  "在画布中打开": ["在畫布中開啟", "Open in canvas"],
+  "在画布中打开 {0}": ["在畫布中開啟 {0}", "Open {0} in canvas"],
+  "在画布中查看": ["在畫布中檢視", "View in canvas"],
+  "在终端或脚本里读写你名下的画布：登录、生成、导出。凭据是你自己的登录态，不涉及 MCP 令牌。": [
+    "在終端或指令碼里讀寫你名下的畫布：登入、生成、匯出。憑據是你自己的登入態，不涉及 MCP 令牌。",
+    "Sign in, generate and export from the terminal or scripts using your own session. No MCP token required."
+  ],
+  "在终端里读写画布、批量生成": [
+    "在終端裡讀寫畫布、批次生成",
+    "Read, edit and generate in batches from the terminal"
+  ],
+  "在视口或图层里选中一个对象，这里显示它的参数。": [
+    "在視口或圖層裡選中一個物件，這裡顯示它的引數。",
+    "Select an object in the viewport or layers to see its properties."
+  ],
+  "在这一场后新建一场（⌘/Ctrl + Enter）": [
+    "在這一場後新建一場（⌘/Ctrl + Enter）",
+    "Add scene below (⌘/Ctrl + Enter)"
+  ],
+  "在这一行后插入「{0}」": ["在這一行後插入「{0}」", "Insert “{0}” after this line"],
+  "地点": ["地點", "Location"],
+  "地点描述": ["地點描述", "Location details"],
+  "场": ["場", "scenes"],
+  "场景": ["場景", "Scenes"],
+  "场景图待生成": ["場景圖待生成", "Scene art pending"],
+  "场景过大，未保存": ["場景過大，未儲存", "Scene too large to save"],
+  "场次": ["場次", "Scene"],
+  "场第": ["場第", "scene"],
+  "坐": ["坐", "Sitting"],
+  "基础控制": ["基礎控制", "Basic controls"],
+  "基础积分": ["基礎積分", "Base credits"],
+  "填写模型的基本信息与接口地址": [
+    "填寫模型的基本資訊與介面地址",
+    "Enter model details and endpoint"
+  ],
+  "墙": ["牆", "Wall"],
+  "声音": ["聲音", "Voice"],
+  "声音未带入": ["聲音未帶入", "Voice excluded"],
+  "声音生成中…": ["聲音生成中…", "Generating voice…"],
+  "声音：打开详情设置": ["聲音：開啟詳情設定", "Set the voice in details"],
+  "处": ["處", "places"],
+  "处理": ["處理", "Process"],
+  "处理中": ["處理中", "Processing"],
+  "处理中…": ["處理中…", "Processing…"],
+  "处理协作冲突": ["處理協作衝突", "Resolve conflicts"],
+  "处理失败": ["處理失敗", "Processing failed"],
+  "处理失败，请重试。": ["處理失敗，請重試。", "Action failed. Retry."],
+  "处理问题": ["處理問題", "Resolve issues"],
+  "备案": ["備案", "Register"],
+  "备案中": ["備案中", "Registering"],
+  "备案号": ["備案號", "ICP registration"],
+  "备案渠道": ["備案渠道", "Provider"],
+  "备案状态": ["備案狀態", "Registration status"],
+  "备案状态检查中": ["備案狀態檢查中", "Checking registration"],
+  "备案虚拟人像": ["備案虛擬人像", "Register virtual face"],
+  "备案记录": ["備案記錄", "Registration history"],
+  "备案这张图": ["備案這張圖", "Register image"],
+  "备注": ["備註", "Notes"],
+  "复制": ["複製", "Copy"],
+  "复制命令给 Agent": ["複製命令給 Agent", "Copy command for agent"],
+  "复制图片": ["複製圖片", "Copy image"],
+  "复制失败": ["複製失敗", "Copy failed"],
+  "复制失败，请手动选中复制": [
+    "複製失敗，請手動選中複製",
+    "Copy failed. Select and copy manually."
+  ],
+  "复制失败，请改用下载": ["複製失敗，請改用下載", "Copy failed. Download instead."],
+  "复制批次编号": ["複製批次編號", "Copy batch ID"],
+  "复制提示词": ["複製提示詞", "Copy prompt"],
+  "复制文本": ["複製文字", "Copy text"],
+  "复制记录": ["複製記錄", "Copy log"],
+  "复制诊断": ["複製診斷", "Copy diagnostics"],
+  "复制诊断 · {0}": ["複製診斷 · {0}", "Copy diagnostics · {0}"],
+  "复制诊断编号": ["複製診斷編號", "Copy diagnostic ID"],
+  "复制选中节点": ["複製選中節點", "Duplicate selected nodes"],
+  "复制镜头": ["複製鏡頭", "Duplicate shot"],
+  "复杂操作交给画布 Agent": [
+    "複雜操作交給畫布 Agent",
+    "Delegate complex edits to the canvas agent"
+  ],
+  "外": ["外", "EXT."],
+  "外观": ["外觀", "Appearance"],
+  "外观与界面上的常驻提示。": ["外觀與介面上的常駐提示。", "Appearance and hints"],
+  "外观锚点": ["外觀錨點", "Visual cues"],
+  "外观锚点（每行一条）": ["外觀錨點（每行一條）", "Visual cues (one per line)"],
+  "多": ["多", "More"],
+  "多轨剪辑工作台": ["多軌剪輯工作臺", "Multitrack editor"],
+  "大纲": ["大綱", "Outline"],
+  "天": ["天", "days"],
+  "失败": ["失敗", "Failed"],
+  "失败 ·": ["失敗 ·", "Failed ·"],
+  "失败节点 {0} 个": ["失敗節點 {0} 個", "{0} failed nodes"],
+  "头像": ["頭像", "Avatar"],
+  "头像已更新": ["頭像已更新", "Avatar updated"],
+  "头像已移除": ["頭像已移除", "Avatar removed"],
+  "头像文件过大": ["頭像檔案過大", "Avatar file too large"],
+  "头像服务暂不可用，请稍后重试": [
+    "頭像服務暫不可用，請稍後重試",
+    "Avatar service unavailable. Try again later."
+  ],
+  "头像格式不支持，请上传 PNG / JPEG / WebP / GIF": [
+    "頭像格式不支援，請上傳 PNG / JPEG / WebP / GIF",
+    "Choose PNG, JPEG, WebP or GIF."
+  ],
+  "奔跑": ["奔跑", "Running"],
+  "套用": ["套用", "Apply"],
+  "女孩": ["女孩", "Girl"],
+  "女性": ["女性", "Female"],
+  "女生": ["女生", "Female"],
+  "好的": ["好的", "OK"],
+  "如果不是你本人刚在终端里发起的，请点「拒绝」。授权后命令行会拿到和网页登录同等的权限。": [
+    "如果不是你本人剛在終端裡發起的，請點「拒絕」。授權後命令列會拿到和網頁登入同等的許可權。",
+    "Deny this request unless you just started it in your terminal. Approval gives the CLI the same privileges as your web session."
+  ],
+  "如果你已经付款，积分会在渠道确认后自动到账；否则请回到商城重新下单。": [
+    "如果你已經付款，積分會在渠道確認後自動到賬；否則請回到商城重新下單。",
+    "Payments will be credited after confirmation. If unpaid, return to the store to place a new order."
+  ],
+  "如果已经付款，会在确认后自动到账。": [
+    "如果已經付款，會在確認後自動到賬。",
+    "If you paid, credits will arrive after confirmation."
+  ],
+  "姿势": ["姿勢", "Pose"],
+  "姿势在一段镜头内固定，不进时间轴。": [
+    "姿勢在一段鏡頭內固定，不進時間軸。",
+    "The pose stays fixed for the entire shot."
+  ],
+  "媒体与所有候选版本": ["媒體與所有候選版本", "Media and all versions"],
+  "媒体预览": ["媒體預覽", "Preview"],
+  "字": ["字", "characters"],
+  "字号": ["字號", "Font size"],
+  "字幕": ["字幕", "Subtitles"],
+  "字幕内容": ["字幕內容", "Subtitle text"],
+  "字幕轨": ["字幕軌", "Subtitle track"],
+  "存在冲突": ["存在衝突", "Conflict"],
+  "它可能已被删除，或网络异常": [
+    "它可能已被刪除，或網路異常",
+    "It may have been deleted, or your connection failed."
+  ],
+  "安全": ["安全", "Security"],
+  "安装": ["安裝", "Install"],
+  "安装、5 分钟上手、输出契约与退出码、排障。装之前先看": [
+    "安裝、5 分鐘上手、輸出契約與退出碼、排障。裝之前先看",
+    "Installation, quick start, output, exit codes and troubleshooting. Before installing, review"
+  ],
+  "安静": ["安靜", "Quiet"],
+  "完成": ["完成", "Done"],
+  "完整承接预览": ["完整承接預覽", "Full import preview"],
+  "定位": ["定位", "Locate"],
+  "定位 {0} 的图片": ["定位 {0} 的圖片", "Find image for {0}"],
+  "定位{0}": ["定位{0}", "Locate {0}"],
+  "定位{0} {1}": ["定位{0} {1}", "Locate {0} {1}"],
+  "定位到节点": ["定位到節點", "Locate node"],
+  "定位失败的节点": ["定位失敗的節點", "Locate failed nodes"],
+  "定位节点": ["定位節點", "Locate node"],
+  "实付金额": ["實付金額", "Amount paid"],
+  "实时观看": ["實時觀看", "Watch live"],
+  "实时进度已断开": ["實時進度已斷開", "Live updates disconnected"],
+  "实时进度已断开，正在重连": [
+    "實時進度已斷開，正在重連",
+    "Live updates disconnected. Reconnecting…"
+  ],
+  "实时进度已连接": ["實時進度已連線", "Live updates connected"],
+  "实时进度未连接": ["實時進度未連線", "Live updates offline"],
+  "实际": ["實際", "Actual"],
+  "实际扣费，失败已退回": ["實際扣費，失敗已退回", "Actual charge. Failures refunded."],
+  "客服联系方式": ["客服聯絡方式", "Support contact"],
+  "宫格切分": ["宮格切分", "Split grid"],
+  "宽": ["寬", "Width"],
+  "密码": ["密碼", "Password"],
+  "密码不能与用户名相同": ["密碼不能與使用者名稱相同", "Password cannot match username"],
+  "密码已修改，其他设备已退出登录": [
+    "密碼已修改，其他裝置已退出登入",
+    "Password changed. Other devices signed out."
+  ],
+  "密码已重置，请用新密码登录": [
+    "密碼已重置，請用新密碼登入",
+    "Password reset. Sign in with your new password."
+  ],
+  "密码最多 72 字节（约 24 个汉字或 72 个英文字符）": [
+    "密碼最多 72 位元組（約 24 個漢字或 72 個英文字元）",
+    "Use up to 72 bytes (about 24 Chinese or 72 English characters)"
+  ],
+  "密码至少 8 位": ["密碼至少 8 位", "Use at least 8 characters"],
+  "密码，至少 8 位": ["密碼，至少 8 位", "Password, at least 8 characters"],
+  "密钥保存失败": ["金鑰儲存失敗", "Failed to save key"],
+  "密钥已保存，确认失败": ["金鑰已儲存，確認失敗", "Key saved, verification failed"],
+  "对应原文": ["對應原文", "Source text"],
+  "对方可在「我的作品 → 个人画布」继续编辑。": [
+    "對方可在「我的作品 → 個人畫布」繼續編輯。",
+    "The recipient can edit it in My projects → My canvases."
+  ],
+  "对方未保存的改动会丢": ["對方未儲存的改動會丟", "Unsaved edits in the other tab will be lost."],
+  "对方没存上的改动会丢掉，点这里确认接管": [
+    "對方沒存上的改動會丟掉，點這裡確認接管",
+    "Confirm takeover and discard unsaved edits in the other tab."
+  ],
+  "对方没有响应（页签可能被冻结或停在断点）。点一下会先请你确认。": [
+    "對方沒有響應（頁籤可能被凍結或停在斷點）。點一下會先請你確認。",
+    "The other tab is unresponsive. Click to confirm takeover."
+  ],
+  "对白": ["對白", "Dialogue"],
+  "对话": ["對話", "Chats"],
+  "对话加载失败": ["對話載入失敗", "Chat could not be loaded"],
+  "对话操作": ["對話操作", "Chat actions"],
+  "对话标题": ["對話標題", "Chat title"],
+  "对话里的记录会一起删除；进行中的生成会继续跑完，生成的素材仍保留在资产里。": [
+    "對話裡的記錄會一起刪除；進行中的生成會繼續跑完，生成的素材仍保留在資產裡。",
+    "This deletes the chat history. Active tasks will finish and their outputs will stay in Assets."
+  ],
+  "导入": ["匯入", "Import"],
+  "导入完成，有": ["匯入完成，有", "Import complete · "],
+  "导入期间请勿离开页面": ["匯入期間請勿離開頁面", "Stay on this page until import finishes."],
+  "导入画布": ["匯入畫布", "Import canvas"],
+  "导入范围": ["匯入範圍", "Import range"],
+  "导入详情": ["匯入詳情", "Import details"],
+  "导出": ["匯出", "Export"],
+  "导出中，先取消导出再关闭": ["匯出中，先取消匯出再關閉", "Cancel export before closing."],
+  "导出中，请保持页面在前台": ["匯出中，請保持頁面在前臺", "Keep this tab active during export."],
+  "导出到画布": ["匯出到畫布", "Export to canvas"],
+  "导出失败": ["匯出失敗", "Export failed"],
+  "导出失败清单": ["匯出失敗清單", "Export failures"],
+  "导出失败，可以重试失败的机位": [
+    "匯出失敗，可以重試失敗的機位",
+    "Export failed. Retry failed cameras."
+  ],
+  "导出完成": ["匯出完成", "Export complete"],
+  "导出成片": ["匯出成片", "Export video"],
+  "导出期间请勿离开页面，也无法编辑画布": [
+    "匯出期間請勿離開頁面，也無法編輯畫布",
+    "Stay on this page. Editing is paused during export."
+  ],
+  "导出画布": ["匯出畫布", "Export canvas"],
+  "导出结果已不可用，请重试导出": ["匯出結果已不可用，請重試匯出", "Export expired. Export again."],
+  "导出视频": ["匯出影片", "Export video"],
+  "导出设置": ["匯出設定", "Export settings"],
+  "导出运镜预览视频": ["匯出運鏡預覽影片", "Export camera motion preview"],
+  "导出进度": ["匯出進度", "Export progress"],
+  "导演台": ["導演臺", "Director"],
+  "导演台加载失败，请检查网络后重试": [
+    "導演臺載入失敗，請檢查網路後重試",
+    "Could not load director. Check your connection and retry."
+  ],
+  "导演台节点已不存在，导出结果没有放回画布": [
+    "導演臺節點已不存在，匯出結果沒有放回畫布",
+    "Director node removed. Unable to add export to canvas."
+  ],
+  "导演台：{0}": ["導演臺：{0}", "Director · {0}"],
+  "导演视角": ["導演視角", "Director view"],
+  "封面": ["封面", "Cover"],
+  "封面不可用": ["封面不可用", "Cover unavailable"],
+  "将《{0}》转移给 {1}。你的账号将移除{2}，{3}的权限将被收回。": [
+    "將《{0}》轉移給 {1}。你的帳號將移除{2}，{3}的許可權將被收回。",
+    "Transfer “{0}” to {1}. Your account will lose {2}, and permissions for {3} will be revoked."
+  ],
+  "将从个人资产库移除；画布里已使用的素材不受影响。": [
+    "將從個人資產庫移除；畫布裡已使用的素材不受影響。",
+    "Remove from your library. Existing canvas references are unaffected."
+  ],
+  "将在画布上新建": ["將在畫布上新建", "Create "],
+  "将文件拖至此处添加": ["將檔案拖至此處新增", "Drop files here to add them"],
+  "将画布上的视频、图片或音频连到剪辑节点": [
+    "將畫布上的影片、圖片或音訊連到剪輯節點",
+    "Connect videos, images or audio to the editing node."
+  ],
+  "将移除文件夹及其中": ["將移除資料夾及其中", "This removes the folder and "],
+  "将草稿恢复为默认值？保存后生效。": [
+    "將草稿恢復為預設值？儲存後生效。",
+    "Reset draft to defaults? Changes take effect when saved."
+  ],
+  "将选中的剧本拆成镜头": ["將選中的劇本拆成鏡頭", "Turn the selected script into shots"],
+  "小地图": ["小地圖", "Minimap"],
+  "小说": ["小說", "Novel"],
+  "小镜助手": ["小鏡助手", "Assistant"],
+  "小镜协作建议": ["小鏡協作建議", "Assistant suggestions"],
+  "小镜建议": ["小鏡建議", "Suggestions"],
+  "少": ["少", "Less"],
+  "少年": ["少年", "Teen"],
+  "尚未查到这次交付，可用相同邮箱和方式重试": [
+    "尚未查到這次交付，可用相同郵箱和方式重試",
+    "Delivery not found. Retry with the same email and method."
+  ],
+  "尝试记录和诊断": ["嘗試記錄和診斷", "Attempts and diagnostics"],
+  "尝试过于频繁，请 15 分钟后再试": [
+    "嘗試過於頻繁，請 15 分鐘後再試",
+    "Too many attempts. Try again in 15 minutes."
+  ],
+  "尾帧": ["尾幀", "Last frame"],
+  "局部导入预览": ["區域性匯入預覽", "Partial import preview"],
+  "居中": ["居中", "Center"],
+  "展开": ["展開", "Expand"],
+  "展开为节点": ["展開為節點", "Expand into nodes"],
+  "展开计划": ["展開計劃", "Show plan"],
+  "展开资产面板（添加人物、物体、机位）": [
+    "展開資產面板（新增人物、物體、機位）",
+    "Open assets to add characters, objects or cameras"
+  ],
+  "展示卡片": ["展示卡片", "Show card"],
+  "属性": ["屬性", "Properties"],
+  "属性栏宽度": ["屬性欄寬度", "Properties panel width"],
+  "工作台": ["工作臺", "Workspace"],
+  "工具": ["工具", "Tools"],
+  "左上角（等比）": ["左上角（等比）", "Top left (fixed ratio)"],
+  "左下小窗": ["左下小窗", "Bottom left"],
+  "左下角（等比）": ["左下角（等比）", "Bottom left (fixed ratio)"],
+  "左右分栏": ["左右分欄", "Split view"],
+  "左摇": ["左搖", "Pan left"],
+  "左移": ["左移", "Move left"],
+  "左边": ["左邊", "Left"],
+  "已下线": ["已下線", "Discontinued"],
+  "已中止": ["已中止", "Aborted"],
+  "已从当前视角新建机位": ["已從當前視角新建機位", "Camera added from current view"],
+  "已保存": ["已儲存", "Saved"],
+  "已保存到节点": ["已儲存到節點", "Saved to node"],
+  "已保存的剪辑时间线": ["已儲存的剪輯時間線", "Saved timeline"],
+  "已保存的场景": ["已儲存的場景", "Saved scene"],
+  "已保存，之后出片按新的商品信息": [
+    "已儲存，之後出片按新的商品資訊",
+    "Saved. Future videos will use the new product info."
+  ],
+  "已保存，之后的任务使用新设置": [
+    "已儲存，之後的任務使用新設定",
+    "Saved. New tasks will use these settings."
+  ],
+  "已保留 ·": ["已保留 ·", "Kept ·"],
+  "已修改": ["已修改", "Modified"],
+  "已停止": ["已停止", "Stopped"],
+  "已允许将画布素材保存为个人副本": [
+    "已允許將畫布素材儲存為個人副本",
+    "Allowed personal copies of canvas assets"
+  ],
+  "已冻结，完成后按实际结算": ["已凍結，完成後按實際結算", "Credits held until final settlement"],
+  "已出片": ["已出片", "Ready"],
+  "已出视频": ["已出影片", "Video ready"],
+  "已分类": ["已分類", "Categorized"],
+  "已切换为{0}": ["已切換為{0}", "Switched to {0}"],
+  "已删除": ["已刪除", "Deleted"],
+  "已删除 {0} 个节点": ["已刪除 {0} 個節點", "Deleted {0} nodes"],
+  "已删除文件夹，移出 {0} 个素材": [
+    "已刪除資料夾，移出 {0} 個素材",
+    "Folder deleted. Moved {0} assets out."
+  ],
+  "已删除的画布": ["已刪除的畫布", "Deleted canvas"],
+  "已删除的节点": ["已刪除的節點", "Deleted node"],
+  "已删除第 {0} 集": ["已刪除第 {0} 集", "Deleted episode {0}"],
+  "已删除，已建的短剧不受影响": [
+    "已刪除，已建的短劇不受影響",
+    "Deleted. Existing series are unaffected."
+  ],
+  "已到 3 倍上限": ["已到 3 倍上限", "Reached 3× limit"],
+  "已到账": ["已到賬", "Credited"],
+  "已到账 +": ["已到賬 +", "Received +"],
+  "已加入「{0}」，正在备案": ["已加入「{0}」，正在備案", "Added to “{0}”. Registering…"],
+  "已加入参考，但{0}": ["已加入參考，但{0}", "Added as reference, but {0}"],
+  "已加入资产库": ["已加入資產庫", "Added to library"],
+  "已加入输入卡片的参考": ["已加入輸入卡片的參考", "Added to prompt references"],
+  "已发送副本": ["已傳送副本", "Copy sent"],
+  "已取消": ["已取消", "Canceled"],
+  "已取消 ·": ["已取消 ·", "Canceled ·"],
+  "已取消导入": ["已取消匯入", "Import canceled"],
+  "已取消导出": ["已取消匯出", "Export canceled"],
+  "已取消导出，已编码的内容已丢弃": [
+    "已取消匯出，已編碼的內容已丟棄",
+    "Export canceled. Encoded data discarded."
+  ],
+  "已取消本次授权，账号和余额均未变更。": [
+    "已取消本次授權，帳號和餘額均未變更。",
+    "Authorization canceled. Your account and balance are unchanged."
+  ],
+  "已取消，积分已退回": ["已取消，積分已退回", "Canceled. Credits refunded."],
+  "已同步": ["已同步", "Synced"],
+  "已同步版本": ["已同步版本", "Synced version"],
+  "已在短剧画布上新建节点，列表同步出现": [
+    "已在短劇畫布上新建節點，列表同步出現",
+    "Node added to the series canvas and list"
+  ],
+  "已在资产库": ["已在資產庫", "In library"],
+  "已处理": ["已處理", "Processed"],
+  "已备案": ["已備案", "Registered"],
+  "已复制": ["已複製", "Copied"],
+  "已复制任务 ID": ["已複製任務 ID", "Task ID copied"],
+  "已复制关系记录": ["已複製關係記錄", "Connection log copied"],
+  "已复制图片": ["已複製圖片", "Image copied"],
+  "已复制备案诊断": ["已複製備案診斷", "Registration diagnostics copied"],
+  "已复制提示词": ["已複製提示詞", "Prompt copied"],
+  "已复制文本": ["已複製文字", "Text copied"],
+  "已失效": ["已失效", "Expired"],
+  "已套用「{0}」，按空格播放": ["已套用「{0}」，按空格播放", "Applied “{0}”. Press Space to play."],
+  "已完成": ["已完成", "Completed"],
+  "已导入": ["已匯入", "Imported"],
+  "已导入「{0}」": ["已匯入「{0}」", "Imported “{0}”"],
+  "已导出 {0} 段视频到画布{1}": ["已匯出 {0} 段影片到畫布{1}", "Exported {0} clips to canvas{1}"],
+  "已就绪": ["已就緒", "Ready"],
+  "已开启，每次 {0} {1}，每日最多 {2} {1}": [
+    "已開啟，每次 {0} {1}，每日最多 {2} {1}",
+    "On · {0} {1} each, up to {2} {1} per day"
+  ],
+  "已开始 {0} 条": ["已開始 {0} 條", "Started {0}"],
+  "已开始 {0} 条；{1} 条被跳过（{2}）": [
+    "已開始 {0} 條；{1} 條被跳過（{2}）",
+    "Started {0}. Skipped {1} ({2})."
+  ],
+  "已开始下载 {0} 个文件": ["已開始下載 {0} 個檔案", "Downloading {0} files"],
+  "已引入 {0} 个素材": ["已引入 {0} 個素材", "Added {0} assets"],
+  "已引用": ["已引用", "Referenced"],
+  "已思考": ["已思考", "Thought"],
+  "已恢复原稿": ["已恢復原稿", "Original restored"],
+  "已恢复跟随片场的采用": ["已恢復跟隨片場的採用", "Following studio selection again"],
+  "已拆解": ["已拆解", "Analyzed"],
+  "已拆解资产，比例已固定": [
+    "已拆解資產，比例已固定",
+    "Asset breakdown has locked the aspect ratio."
+  ],
+  "已拒绝": ["已拒絕", "Denied"],
+  "已按片场自动同步": ["已按片場自動同步", "Synced with studio"],
+  "已换版本，这一段不再跟随片场的采用": [
+    "已換版本，這一段不再跟隨片場的採用",
+    "Changed version. This clip no longer follows the studio selection."
+  ],
+  "已授予查看权限": ["已授予檢視許可權", "View access granted"],
+  "已授予生成权限，使用该成员自己的积分": [
+    "已授予生成許可權，使用該成員自己的積分",
+    "Generation enabled using the member’s own credits"
+  ],
+  "已授予编辑权限": ["已授予編輯許可權", "Edit access granted"],
+  "已授权": ["已授權", "Authorized"],
+  "已提交 {0} 个形象，其中 {1} 个出图后生成音色": [
+    "已提交 {0} 個形象，其中 {1} 個出圖後生成音色",
+    "Submitted {0} looks. {1} will get voices after image generation."
+  ],
+  "已提交 {0} 个生成任务": ["已提交 {0} 個生成任務", "Submitted {0} tasks"],
+  "已提交 {0} 集分镜脚本": ["已提交 {0} 集分鏡指令碼", "Submitted {0} episodes for storyboarding"],
+  "已提交 {0}/{1} 个视频：{2}": ["已提交 {0}/{1} 個影片：{2}", "Submitted {0}/{1} videos. {2}"],
+  "已插入 {0} 行{1}": ["已插入 {0} 行{1}", "Inserted {0} lines{1}"],
+  "已撤销": ["已撤銷", "Undone"],
+  "已撤销 {0} 项": ["已撤銷 {0} 項", "Undid {0} changes"],
+  "已撤销 {0} 项，{1} 项你之后改过，保持不动": [
+    "已撤銷 {0} 項，{1} 項你之後改過，保持不動",
+    "Reverted {0} changes. Kept {1} later edits."
+  ],
+  "已撤销本轮": ["已撤銷本輪", "Turn undone"],
+  "已收回收藏权限，已保存的副本仍可使用": [
+    "已收回收藏許可權，已儲存的副本仍可使用",
+    "Saving disabled. Existing copies stay available."
+  ],
+  "已收回查看权限": ["已收回檢視許可權", "View access revoked"],
+  "已收回生成权限": ["已收回生成許可權", "Generation permission revoked"],
+  "已收回访问权限": ["已收回訪問許可權", "Access revoked"],
+  "已改为仅可查看": ["已改為僅可檢視", "Changed to view only"],
+  "已整理较早的对话": ["已整理較早的對話", "Earlier messages summarized"],
+  "已整理较早的对话 · 上下文": [
+    "已整理較早的對話 · 上下文",
+    "Earlier messages summarized · Context"
+  ],
+  "已新增第 {0} 集，可以直接手写剧本": [
+    "已新增第 {0} 集，可以直接手寫劇本",
+    "Added episode {0}. Start writing now."
+  ],
+  "已暂停": ["已暫停", "Paused"],
+  "已有 {0} 个关键帧：在这里改是临时姿态，按 K 写到 {1}s": [
+    "已有 {0} 個關鍵幀：在這裡改是臨時姿態，按 K 寫到 {1}s",
+    "{0} keyframes. Press K to save this pose at {1}s."
+  ],
+  "已有 {0} 张图片": ["已有 {0} 張圖片", "{0} images"],
+  "已有剧本": ["已有劇本", "Existing script"],
+  "已有参考素材，{0}不可用": [
+    "已有參考素材，{0}不可用",
+    "{0} unavailable with existing references"
+  ],
+  "已有打包任务进行中，完成后会自动下载": [
+    "已有打包任務進行中，完成後會自動下載",
+    "Packaging in progress. Download starts automatically."
+  ],
+  "已有新版本，项目仍沿用保存的正文": [
+    "已有新版本，專案仍沿用儲存的正文",
+    "New version available. This project uses the saved text."
+  ],
+  "已有画布账号？请先用原账号登录，再到个人中心的积分页绑定，避免新建账号。": [
+    "已有畫布帳號？請先用原帳號登入，再到個人中心的積分頁繫結，避免新建帳號。",
+    "Already have an account? Sign in first, then link 7Code under Profile → Credits to avoid creating another account."
+  ],
+  "已有真人": ["已有真人", "Existing person"],
+  "已有资产按当前比例生成": ["已有資產按當前比例生成", "Existing assets use this ratio."],
+  "已核实积分。历史归属可能不完整。": [
+    "已核實積分。歷史歸屬可能不完整。",
+    "Verified credits. Historical attribution may be incomplete."
+  ],
+  "已检查你最近撤销的编辑。": ["已檢查你最近撤銷的編輯。", "Checked your last undo."],
+  "已检查你最近确认的一笔编辑。": [
+    "已檢查你最近確認的一筆編輯。",
+    "Checked your last confirmed edit."
+  ],
+  "已添加 {0} 个节点到画布": ["已新增 {0} 個節點到畫布", "Added {0} nodes to the canvas"],
+  "已生成": ["已生成", "Generated"],
+  "已用": ["已用", "Used"],
+  "已移动": ["已移動", "Moved"],
+  "已移除「{0}」": ["已移除「{0}」", "Removed “{0}”"],
+  "已经在参考里了": ["已經在參考裡了", "Already referenced"],
+  "已经生成的素材仍保留在资产里。": [
+    "已經生成的素材仍保留在資產裡。",
+    "Completed assets remain in Assets."
+  ],
+  "已被命令行取走": ["已被命令列取走", "Collected by CLI"],
+  "已覆盖为 {0} 个镜头": ["已覆蓋為 {0} 個鏡頭", "Replaced with {0} shots"],
+  "已设定音色": ["已設定音色", "Voice set"],
+  "已请对方先存盘，稍等一下": ["已請對方先存檔，稍等一下", "Waiting for the other tab to save."],
+  "已超时": ["已超時", "Timed out"],
+  "已转移所有权": ["已轉移所有權", "Ownership transferred"],
+  "已过期": ["已過期", "Expired"],
+  "已连接素材": ["已連線素材", "Connected assets"],
+  "已选": ["已選", "Selected"],
+  "已选中": ["已選中", "Selected"],
+  "已选择 {0} 个素材": ["已選擇 {0} 個素材", "{0} assets selected"],
+  "已选时段": ["已選時段", "Selected period"],
+  "已选满，「{0}」已上传但没有勾选": [
+    "已選滿，「{0}」已上傳但沒有勾選",
+    "Selection full. Uploaded “{0}” without selecting it."
+  ],
+  "已选素材": ["已選素材", "Selected assets"],
+  "已通知管理员处理，请保留付款凭证并联系管理员。": [
+    "已通知管理員處理，請保留付款憑證並聯系管理員。",
+    "An administrator has been notified. Keep your receipt and contact support."
+  ],
+  "已通知管理员处理，请保留付款凭证并联系管理员。订单号 {0}": [
+    "已通知管理員處理，請保留付款憑證並聯系管理員。訂單號 {0}",
+    "Admin notified. Keep your receipt and contact support. Order {0}"
+  ],
+  "已通过": ["已透過", "Approved"],
+  "已配置密钥": ["已配置金鑰", "Key configured"],
+  "已重做": ["已重做", "Redone"],
+  "已重命名": ["已重新命名", "Renamed"],
+  "已锁定": ["已鎖定", "Locked"],
+  "带": ["帶", "with"],
+  "带上": ["帶上", "Include"],
+  "带走的内容": ["帶走的內容", "Included content"],
+  "帧": ["幀", "Frame"],
+  "帧图上传失败，可以在节点上重试": [
+    "幀圖上傳失敗，可以在節點上重試",
+    "Frame upload failed. Retry on the node."
+  ],
+  "帧率": ["幀率", "Frame rate"],
+  "帧），画面不带标签、网格和控件。 完成后在画布上导演台右侧新建节点并上传。": [
+    "幀），畫面不帶標籤、網格和控制元件。 完成後在畫布上導演臺右側新建節點並上傳。",
+    "frames). No labels, grids or controls. Files appear as new nodes to the right of the director."
+  ],
+  "常用命令": ["常用命令", "Common commands"],
+  "平移画布": ["平移畫布", "Pan"],
+  "平铺": ["平鋪", "Grid"],
+  "平面": ["平面", "Plane"],
+  "年代": ["年代", "Period"],
+  "年龄、身份、性格、和谁是什么关系": [
+    "年齡、身份、性格、和誰是什麼關係",
+    "Age, role, personality and relationships"
+  ],
+  "床": ["床", "Bed"],
+  "应用 {0} 项变更": ["應用 {0} 項變更", "Apply {0} changes"],
+  "应用建议": ["應用建議", "Apply"],
+  "应用我的草稿": ["應用我的草稿", "Apply my draft"],
+  "应用草稿属性": ["應用草稿屬性", "Apply draft properties"],
+  "底部": ["底部", "Bottom"],
+  "建议已失效或当前账号无权处理。": [
+    "建議已失效或當前帳號無權處理。",
+    "Suggestion expired or access denied."
+  ],
+  "建议涉及的节点已删除或已恢复到新版本。": [
+    "建議涉及的節點已刪除或已恢復到新版本。",
+    "The suggested node was deleted or restored to a newer version."
+  ],
+  "开启后立即按总余额检查，含任务冻结积分。低于阈值时从 7Code 钱包扣款，按北京时间每日零点重置限额。扣款被拒或余额不足时自动关闭。兑换后不支持转回。": [
+    "開啟後立即按總餘額檢查，含任務凍結積分。低於閾值時從 7Code 錢包扣款，按北京時間每日零點重置限額。扣款被拒或餘額不足時自動關閉。兌換後不支援轉回。",
+    "Checks your total balance immediately, including held credits. Below the threshold, your 7Code wallet is charged. Limits reset daily at midnight Beijing time. A declined charge or insufficient funds disables auto exchange. Exchanges are final."
+  ],
+  "开启实时协作": ["開啟實時協作", "Enable live collaboration"],
+  "开启实时协作？": ["開啟實時協作？", "Enable live collaboration?"],
+  "开始": ["開始", "Start"],
+  "开始创作": ["開始創作", "Start creating"],
+  "开始创作（Enter，Shift+Enter 换行）": [
+    "開始創作（Enter，Shift+Enter 換行）",
+    "Create (Enter to send, Shift+Enter for a new line)"
+  ],
+  "开始导出（": ["開始匯出（", "Start export ("],
+  "开始扩图": ["開始擴圖", "Outpaint"],
+  "开始拆解": ["開始拆解", "Start breakdown"],
+  "开始生成": ["開始生成", "Generate"],
+  "开始生成这个片段的视频（⌘↵）": [
+    "開始生成這個片段的影片（⌘↵）",
+    "Generate video for this clip (⌘↵)"
+  ],
+  "开始规划": ["開始規劃", "Start planning"],
+  "开拍设置": ["開拍設定", "Production setup"],
+  "开拍风格": ["開拍風格", "Visual style"],
+  "开拍风格（只读）": ["開拍風格（只讀）", "Visual style (read only)"],
+  "异常": ["異常", "Error"],
+  "引入": ["引入", "Import"],
+  "引入角色卡": ["引入角色卡", "Import character card"],
+  "引导下单": ["引導下單", "Call to action"],
+  "引用": ["引用", "Quote"],
+  "引用「{0}」": ["引用「{0}」", "Reference “{0}”"],
+  "引用了 {0} 个节点": ["引用了 {0} 個節點", "{0} nodes referenced"],
+  "引用刷新失败": ["引用重新整理失敗", "Failed to refresh references"],
+  "引用已断开：重新连线，或删掉这个引用": [
+    "引用已斷開：重新連線，或刪掉這個引用",
+    "Broken reference. Reconnect or remove it."
+  ],
+  "引用查询失败": ["引用查詢失敗", "Could not check references"],
+  "引用画布里的素材": ["引用畫布裡的素材", "Use canvas assets"],
+  "引用画布里的素材（会自动连线）": [
+    "引用畫布裡的素材（會自動連線）",
+    "Reference canvas assets and connect automatically"
+  ],
+  "引用节点": ["引用節點", "Reference node"],
+  "引用该节点生成": ["引用該節點生成", "Generate using this node"],
+  "引用资产，即将上线": ["引用資產，即將上線", "Asset references coming soon"],
+  "引用选中的 {0} 个节点生成": ["引用選中的 {0} 個節點生成", "Generate using {0} selected nodes"],
+  "引用选中的节点生成": ["引用選中的節點生成", "Generate from selected nodes"],
+  "引用：{0}，点击定位到节点": ["引用：{0}，點選定位到節點", "Reference {0} · Locate node"],
+  "张": ["張", "images"],
+  "张分镜图？": ["張分鏡圖？", "storyboard images?"],
+  "张图": ["張圖", "images"],
+  "张待备案": ["張待備案", "pending registration"],
+  "张）。": ["張）。", "images)."],
+  "张，请减少选择（至少": ["張，請減少選擇（至少", "images. Reduce the selection (at least "],
+  "归档失败，请重试。": ["歸檔失敗，請重試。", "Archive failed. Try again."],
+  "归档画布": ["歸檔畫布", "Archive canvas"],
+  "归档这张画布？": ["歸檔這張畫布？", "Archive this canvas?"],
+  "当前": ["當前", "Current"],
+  "当前 {0} 转写稿是按旧原稿转的{1}。": [
+    "當前 {0} 轉寫稿是按舊原稿轉的{1}。",
+    "The {0} version uses an older source{1}."
+  ],
+  "当前为只读模式，仅超级管理员可修改站点设置。": [
+    "當前為只讀模式，僅超級管理員可修改網站設定。",
+    "Read only. Only super admins can edit site settings."
+  ],
+  "当前位置": ["當前位置", "Location"],
+  "当前内容": ["當前內容", "Current content"],
+  "当前内容：": ["當前內容：", "Current content"],
+  "当前到变更后": ["當前到變更後", "Current and proposed"],
+  "当前可用 {0}": ["當前可用 {0}", "{0} available"],
+  "当前图片": ["當前圖片", "Current image"],
+  "当前密码": ["當前密碼", "Current password"],
+  "当前密码连续输错 5 次，锁定 15 分钟。": [
+    "當前密碼連續輸錯 5 次，鎖定 15 分鐘。",
+    "Five incorrect attempts lock password changes for 15 minutes."
+  ],
+  "当前密码错误": ["當前密碼錯誤", "Incorrect current password"],
+  "当前形象暂不可查看，请返回本剧备案进度。": [
+    "當前形象暫不可檢視，請返回本劇備案進度。",
+    "Look unavailable. Return to registration progress."
+  ],
+  "当前形象详情": ["當前形象詳情", "Current look"],
+  "当前文本模型不能看图，换一个能看图的模型": [
+    "當前文字模型不能看圖，換一個能看圖的模型",
+    "Choose a model that supports images."
+  ],
+  "当前方式只用文字，不使用参考素材": [
+    "當前方式只用文字，不使用參考素材",
+    "Text only. References are disabled."
+  ],
+  "当前时间线无法应用这份草稿，你仍可查看草稿。": [
+    "當前時間線無法應用這份草稿，你仍可檢視草稿。",
+    "Cannot apply this draft to the current timeline. You can still view it."
+  ],
+  "当前是": ["當前是", "Current"],
+  "当前模型不支持{0}": ["當前模型不支援{0}", "Model does not support {0}"],
+  "当前模型不支持{0}参考": ["當前模型不支援{0}參考", "This model does not support {0} references"],
+  "当前模型不支持{0}参考，请移除或换个模型": [
+    "當前模型不支援{0}參考，請移除或換個模型",
+    "This model does not support {0} references. Remove them or switch models."
+  ],
+  "当前模型不支持参考素材": ["當前模型不支援參考素材", "Model does not support references"],
+  "当前模型不支持参考音频，角色卡声音未生效": [
+    "當前模型不支援參考音訊，角色卡聲音未生效",
+    "This model does not support reference audio. Character voice omitted."
+  ],
+  "当前模型渠道不支持备案引用": [
+    "當前模型渠道不支援備案引用",
+    "Current provider does not support registered references"
+  ],
+  "当前模型看不到图片，换一个能看图的模型或移除图片": [
+    "當前模型看不到圖片，換一個能看圖的模型或移除圖片",
+    "Choose a vision model or remove the images."
+  ],
+  "当前没有可撤销的编辑。": ["當前沒有可撤銷的編輯。", "Nothing to undo."],
+  "当前没有可重做的编辑。": ["當前沒有可重做的編輯。", "Nothing to redo."],
+  "当前没有已备案图片": ["當前沒有已備案圖片", "No registered images"],
+  "当前没有进行中的备案": ["當前沒有進行中的備案", "No registrations in progress"],
+  "当前没有需要处理的图片": ["當前沒有需要處理的圖片", "No images need attention"],
+  "当前浏览器不支持 3D（WebGL2），无法播放场景。": [
+    "當前瀏覽器不支援 3D（WebGL2），無法播放場景。",
+    "This browser lacks WebGL2 support and cannot play this scene."
+  ],
+  "当前渠道不支持备案": ["當前渠道不支援備案", "Provider does not support registration"],
+  "当前渠道已备案": ["當前渠道已備案", "Registered with current provider"],
+  "当前画布的人像备案状态": ["當前畫布的人像備案狀態", "Face registration on this canvas"],
+  "当前筛选下没有角色。": ["當前篩選下沒有角色。", "No matching characters."],
+  "当前选择": ["當前選擇", "Selection"],
+  "当前音频": ["當前音訊", "Current audio"],
+  "形状": ["形狀", "Shape"],
+  "形象 {0} 积分，音色约 {1} 积分": [
+    "形象 {0} 積分，音色約 {1} 積分",
+    "{0} credits for the look, about {1} for the voice"
+  ],
+  "形象名称": ["形象名稱", "Look name"],
+  "待写剧本": ["待寫劇本", "Awaiting script"],
+  "待出片": ["待出片", "Pending"],
+  "待刷新": ["待重新整理", "Refresh needed"],
+  "待备案": ["待備案", "Unregistered"],
+  "待拆解": ["待拆解", "Needs breakdown"],
+  "待提交": ["待提交", "Pending"],
+  "待生成": ["待生成", "Pending"],
+  "待生成形象": ["待生成形象", "Awaiting image"],
+  "待确认": ["待確認", "Pending"],
+  "循环播放": ["迴圈播放", "Loop"],
+  "微信": ["微信", "WeChat Pay"],
+  "微信支付": ["微信支付", "WeChat Pay"],
+  "必填": ["必填", "Required"],
+  "忘记密码？": ["忘記密碼？", "Forgot password?"],
+  "快捷键": ["快捷鍵", "Shortcuts"],
+  "快满时会自动压缩较早的对话，不影响继续使用": [
+    "快滿時會自動壓縮較早的對話，不影響繼續使用",
+    "Older messages are compressed automatically when context is nearly full."
+  ],
+  "快照时仍在运行": ["快照時仍在執行", "Running at snapshot"],
+  "思考中": ["思考中", "Thinking"],
+  "总余额": ["總餘額", "Balance"],
+  "总览": ["總覽", "Overview"],
+  "恢复内置": ["恢復內建", "Reset to built-in"],
+  "恢复创建结果": ["恢復建立結果", "Recover result"],
+  "恢复原稿": ["恢復原稿", "Restore original"],
+  "恢复原长": ["恢復原長", "Reset length"],
+  "恢复默认": ["恢復預設", "Restore defaults"],
+  "恢复默认 3 秒": ["恢復預設 3 秒", "Reset to 3 seconds"],
+  "情绪强化": ["情緒強化", "Mood"],
+  "成功 {0} · 失败 {1}": ["成功 {0} · 失敗 {1}", "{0} succeeded · {1} failed"],
+  "成功率": ["成功率", "Success rate"],
+  "成片": ["成片", "Final cut"],
+  "成片 1": ["成片 1", "Video 1"],
+  "成片 · 还没合成": ["成片 · 還沒合成", "Final cut · Not rendered"],
+  "成片合成失败，请重试导出": [
+    "成片合成失敗，請重試匯出",
+    "Video composition failed. Retry export."
+  ],
+  "成片已导出到画布": ["成片已匯出到畫布", "Video exported to canvas"],
+  "成片比例": ["成片比例", "Output ratio"],
+  "成片输出": ["成片輸出", "Final video"],
+  "我": ["我", "Me"],
+  "我已完成支付": ["我已完成支付", "I’ve paid"],
+  "我已查看缺口，仍要创建并标记为有缺口": [
+    "我已檢視缺口，仍要建立並標記為有缺口",
+    "I have reviewed the gaps. Create and mark as incomplete."
+  ],
+  "我的作品": ["我的作品", "My projects"],
+  "我的图片模型": ["我的圖片模型", "My image model"],
+  "我的提示词": ["我的提示詞", "My prompts"],
+  "我的短剧": ["我的短劇", "My series"],
+  "我的积分": ["我的積分", "My credits"],
+  "我的草稿": ["我的草稿", "My draft"],
+  "我的营销片": ["我的營銷片", "My marketing videos"],
+  "我的账户": ["我的帳戶", "My account"],
+  "或选中后在下方直接生成": ["或選中後在下方直接生成", "Or select and generate below"],
+  "截取失败，请稍后重试": ["擷取失敗，請稍後重試", "Capture failed. Try again later."],
+  "截取帧": ["擷取幀", "Capture frame"],
+  "截取当前画面": ["擷取當前畫面", "Capture current frame"],
+  "截取视频帧": ["擷取影片幀", "Capture video frame"],
+  "所有者正在尝试转移画布": ["所有者正在嘗試轉移畫布", "The owner is transferring this canvas."],
+  "所选图片": ["所選圖片", "Selected images"],
+  "所选素材不存在或已失效，请重新选择": [
+    "所選素材不存在或已失效，請重新選擇",
+    "Asset unavailable or expired. Choose another."
+  ],
+  "所选视频模型只支持 {0}": ["所選影片模型只支援 {0}", "This video model only supports {0}"],
+  "手动": ["手動", "Manual"],
+  "手动安装 / 升级": ["手動安裝 / 升級", "Manual install or upgrade"],
+  "打包为 ZIP": ["打包為 ZIP", "Create ZIP"],
+  "打包失败": ["打包失敗", "Packaging failed"],
+  "打包进度": ["打包進度", "Packaging progress"],
+  "打开": ["開啟", "Open"],
+  "打开{0}": ["開啟{0}", "Open {0}"],
+  "打开个人副本": ["開啟個人副本", "Open personal copy"],
+  "打开多轨剪辑工作台": ["開啟多軌剪輯工作臺", "Open multitrack editor"],
+  "打开文件夹 {0}": ["開啟資料夾 {0}", "Open folder {0}"],
+  "打开文件：{0}": ["開啟檔案：{0}", "Open file {0}"],
+  "打开最近创建的「": ["開啟最近建立的「", "Open recently created “"],
+  "打开画布": ["開啟畫布", "Open canvas"],
+  "打开画布 {0}": ["開啟畫布 {0}", "Open canvas {0}"],
+  "打开短剧 {0}": ["開啟短劇 {0}", "Open series {0}"],
+  "打开营销片 {0}": ["開啟營銷片 {0}", "Open marketing video {0}"],
+  "打开详情查看可用操作": ["開啟詳情檢視可用操作", "Open details for available actions"],
+  "打组": ["打組", "Group"],
+  "扩图": ["擴圖", "Outpaint"],
+  "扩图比例": ["擴圖比例", "Aspect ratio"],
+  "扩图的重试材料已经失效，请回到原图重新扩图": [
+    "擴圖的重試材料已經失效，請回到原圖重新擴圖",
+    "Outpaint source expired. Start again from the original image."
+  ],
+  "扩大倍数": ["擴大倍數", "Scale"],
+  "扫码支付": ["掃碼支付", "Scan to pay"],
+  "批准修改": ["批准修改", "Approve changes"],
+  "批准生成": ["批准生成", "Approve generation"],
+  "批次记录": ["批次記錄", "Batch history"],
+  "批量备案": ["批次備案", "Batch register"],
+  "批量备案 {0} 张": ["批次備案 {0} 張", "Register {0} images"],
+  "批量提交与任务核对，查积分余额": [
+    "批次提交與任務核對，查積分餘額",
+    "Submit batches, check tasks and view credits"
+  ],
+  "批量操作": ["批次操作", "Bulk actions"],
+  "批量生成分镜图": ["批次生成分鏡圖", "Generate storyboards in bulk"],
+  "批量生成分镜脚本": ["批次生成分鏡指令碼", "Generate storyboards in bulk"],
+  "批量生成分镜视频": ["批次生成分鏡影片", "Generate shot videos in bulk"],
+  "批量生成故事板": ["批次生成故事板", "Generate storyboards in bulk"],
+  "批量生成脚本": ["批次生成指令碼", "Generate scripts in bulk"],
+  "找不到这个任务": ["找不到這個任務", "Task not found"],
+  "找回密码": ["找回密碼", "Reset password"],
+  "技能": ["技能", "Skills"],
+  "技能加载失败，": ["技能載入失敗，", "Failed to load skills, "],
+  "把 {0} 的形象加入真人库": ["把 {0} 的形象加入真人庫", "Add {0} to the people library"],
+  "把剧本交给": ["把劇本交給", "Bring your script to"],
+  "把剧本拆成角色组和镜头组，连好参考关系": [
+    "把劇本拆成角色組和鏡頭組，連好參考關係",
+    "Break scripts into character and shot groups and connect their references."
+  ],
+  "把剧本拆成镜头，逐镜出图出视频": [
+    "把劇本拆成鏡頭，逐鏡出圖出影片",
+    "Turn a script into shots, images and videos"
+  ],
+  "把商品交给": ["把商品交給", "Create product videos with"],
+  "把当前导演视角变成一台机位": [
+    "把當前導演視角變成一臺機位",
+    "Create a camera from the director view"
+  ],
+  "把技能交给你的助手": ["把技能交給你的助手", "Give your assistant the skill"],
+  "把改动过的节点框进视口": ["把改動過的節點框進視口", "Fit changed nodes in view"],
+  "把画布按场景整理整齐": ["把畫布按場景整理整齊", "Organize my canvas by scene"],
+  "把第 1 集的结尾改得更有悬念": [
+    "把第 1 集的結尾改得更有懸念",
+    "Make episode 1 end on a cliffhanger"
+  ],
+  "把这张图片作为真人形象提交方舟备案": [
+    "把這張圖片作為真人形象提交方舟備案",
+    "Register this image as a person with Ark"
+  ],
+  "把选中对象此刻的样子记成关键帧（K）": [
+    "把選中物件此刻的樣子記成關鍵幀（K）",
+    "Record selection as keyframe (K)"
+  ],
+  "把选中的剧本拆成分镜": ["把選中的劇本拆成分鏡", "Storyboard the selected script"],
+  "抓手": ["抓手", "Pan"],
+  "投放平台，当前 {0}": ["投放平臺，當前 {0}", "Platform · {0}"],
+  "折叠资产面板": ["摺疊資產面板", "Collapse assets"],
+  "拆分": ["拆分", "Split"],
+  "拆分中": ["拆分中", "Splitting"],
+  "拆分失败": ["拆分失敗", "Split failed"],
+  "拆分镜失败：": ["拆分鏡失敗：", "Storyboarding failed"],
+  "拆分镜失败：{0}": ["拆分鏡失敗：{0}", "Storyboarding failed. {0}"],
+  "拆解": ["拆解", "Breakdown"],
+  "拆解中": ["拆解中", "Analyzing"],
+  "拆解后这": ["拆解後這", "After breakdown"],
+  "拆解失败": ["拆解失敗", "Analysis failed"],
+  "拆解已恢复原稿": ["拆解已恢復原稿", "Original breakdown restored"],
+  "拆解有改动": ["拆解有改動", "Breakdown changed"],
+  "拆解资产后才能生成分镜；拆解后剧本会锁定": [
+    "拆解資產後才能生成分鏡；拆解後劇本會鎖定",
+    "Asset breakdown is required for storyboarding and will lock the script."
+  ],
+  "拉远": ["拉遠", "Pull out"],
+  "拒绝": ["拒絕", "Deny"],
+  "拒绝，并告诉 Agent 怎么改…": ["拒絕，並告訴 Agent 怎麼改…", "Reject and suggest changes…"],
+  "拒绝，并告诉助手怎么改…": ["拒絕，並告訴助手怎麼改…", "Reject and suggest changes…"],
+  "拖入剧本文件，或": ["拖入劇本檔案，或", "Drop a script here or"],
+  "拖出去或点击，引用选中的节点生成": [
+    "拖出去或點選，引用選中的節點生成",
+    "Drag or click to generate from selected nodes"
+  ],
+  "拖到主轨": ["拖到主軌", "Drag to main track"],
+  "拖到提示词里": ["拖到提示詞裡", "Drag into prompt"],
+  "拖动空白处平移 · 点节点设置出现集数": [
+    "拖動空白處平移 · 點節點設定出現集數",
+    "Drag to pan · Select a node to assign episodes"
+  ],
+  "拖动第 {0} 镜排序": ["拖動第 {0} 鏡排序", "Drag shot {0} to reorder"],
+  "拖动调宽 · 双击恢复": ["拖動調寬 · 雙擊恢復", "Drag to resize · Double-click to reset"],
+  "拖动调整位置，滚轮或滑块缩放；聚焦图片后可用方向键微调。": [
+    "拖動調整位置，滾輪或滑塊縮放；聚焦圖片後可用方向鍵微調。",
+    "Drag to move and scroll or use the slider to zoom. Focus the image to adjust with arrow keys."
+  ],
+  "括号": ["括號", "Parenthetical"],
+  "括号后面没有台词": ["括號後面沒有臺詞", "Missing dialogue after parenthetical"],
+  "拼装中": ["拼裝中", "Assembling"],
+  "拼装，与技能无关": ["拼裝，與技能無關", "Assembled independently of skills"],
+  "指向别的站点会被拒绝，换站点就重新": [
+    "指向別的網站會被拒絕，換網站就重新",
+    "Other sites reject them. To switch sites, run "
+  ],
+  "指定画布": ["指定畫布", "Specific canvas"],
+  "按你的想法搭建、修改、整理画布，需要时申请生成": [
+    "按你的想法搭建、修改、整理畫布，需要時申請生成",
+    "Build, edit and organize your canvas. Ask before generating."
+  ],
+  "按原分集 · {0} 集": ["按原分集 · {0} 集", "Original episodes · {0} total"],
+  "按台词生成": ["按臺詞生成", "From dialogue"],
+  "按台词生成字幕": ["按臺詞生成字幕", "Generate subtitles from dialogue"],
+  "按商品图重新识别": ["按商品圖重新識別", "Analyze product photos again"],
+  "按商品挑": ["按商品挑", "Match product"],
+  "按场景整理画布": ["按場景整理畫布", "Organize by scene"],
+  "按备案状态筛选": ["按備案狀態篩選", "Filter by registration status"],
+  "按当前原稿重新转写为 {0}": ["按當前原稿重新轉寫為 {0}", "Convert current original to {0} again"],
+  "按当前脚本再出一条": ["按當前指令碼再出一條", "Render another from script"],
+  "按当前脚本出片": ["按當前指令碼出片", "Render script"],
+  "按拆解重写跟拍版": ["按拆解重寫跟拍版", "Rewrite recreation from breakdown"],
+  "按时间线合成并下载 mp4，不扣积分": [
+    "按時間線合成並下載 mp4，不扣積分",
+    "Render timeline and download MP4 at no credit cost"
+  ],
+  "按消费类型筛选模型": ["按消費型別篩選模型", "Filter models by usage type"],
+  "按状态筛选": ["按狀態篩選", "Filter by status"],
+  "按脚本重新生成": ["按指令碼重新生成", "Regenerate from script"],
+  "按范围选：第": ["按範圍選：第", "Select range from "],
+  "挥手": ["揮手", "Waving"],
+  "换{0}": ["換{0}", "Change {0}"],
+  "换个关键词试试": ["換個關鍵詞試試", "Try a different keyword."],
+  "换个关键词，或换成「全部」再看看": [
+    "換個關鍵詞，或換成「全部」再看看",
+    "Try a different keyword or select All."
+  ],
+  "换个分类或清空搜索词再试": [
+    "換個分類或清空搜尋詞再試",
+    "Try another category or clear your search."
+  ],
+  "换个说法、补充卖点，再写一轮": [
+    "換個說法、補充賣點，再寫一輪",
+    "Rephrase or add selling points and try another round"
+  ],
+  "换图": ["換圖", "Replace image"],
+  "换图并备案": ["換圖並備案", "Replace and register"],
+  "换画幅或时长，再写一轮": ["換畫幅或時長，再寫一輪", "Change ratio or duration and rewrite"],
+  "授权命令行登录": ["授權命令列登入", "Authorize CLI sign-in"],
+  "授权给账号": ["授權給帳號", "Authorize account"],
+  "排序": ["排序", "Sort"],
+  "排队中": ["排隊中", "Queued"],
+  "排队任务已达上限，请等前面的任务完成后再试": [
+    "排隊任務已達上限，請等前面的任務完成後再試",
+    "Queue full. Wait for active tasks to finish."
+  ],
+  "探索": ["探索", "Explore"],
+  "接入自己的服务，接好后出现在节点的模型下拉里。": [
+    "接入自己的服務，接好後出現在節點的模型下拉里。",
+    "Connect a service to add it to the model menu."
+  ],
+  "接口地址": ["介面地址", "Endpoint"],
+  "接收方": ["接收方", "Recipient"],
+  "接收方邮箱": ["接收方郵箱", "Recipient email"],
+  "推荐": ["推薦", "Recommended"],
+  "推近": ["推近", "Push in"],
+  "描述你想如何修改图片（可以留空）": [
+    "描述你想如何修改圖片（可以留空）",
+    "Describe the edit (optional)"
+  ],
+  "描述你想生成的画面、镜头或声音，也可以上传、粘贴参考图": [
+    "描述你想生成的畫面、鏡頭或聲音，也可以上傳、貼上參考圖",
+    "Describe an image, shot or sound. Upload or paste reference images."
+  ],
+  "描述你想要的画风，如：黏土定格，暖色，微缩景观感": [
+    "描述你想要的畫風，如：黏土定格，暖色，微縮景觀感",
+    "Describe a style, e.g. warm clay animation with miniature scenery."
+  ],
+  "描述你的想法，@ 引用节点，/ 插入技能": [
+    "描述你的想法，@ 引用節點，/ 插入技能",
+    "Describe your idea, @ to reference nodes, / for skills"
+  ],
+  "描述要生成的画面，或对已有画面下修改指令。例如：把背景改为雪夜。": [
+    "描述要生成的畫面，或對已有畫面下修改指令。例如：把背景改為雪夜。",
+    "Describe an image or an edit. Try changing the background to a snowy night."
+  ],
+  "描述这个片段的画面，输入 @ 引用角色、场景、道具，或从左侧拖入": [
+    "描述這個片段的畫面，輸入 @ 引用角色、場景、道具，或從左側拖入",
+    "Describe the scene. Type @ to reference characters, scenes or props, or drag them from the left."
+  ],
+  "描述镜头怎么动、画面里发生什么。例如：镜头缓缓推近，海浪拍上礁石。": [
+    "描述鏡頭怎麼動、畫面裡發生什麼。例如：鏡頭緩緩推近，海浪拍上礁石。",
+    "Describe motion and action. Try a slow push in as waves crash on rocks."
+  ],
+  "提交": ["提交", "Submit"],
+  "提交 {0}": ["提交 {0}", "Submit {0}"],
+  "提交 {0} 张": ["提交 {0} 張", "Submit {0} images"],
+  "提交中": ["提交中", "Submitting"],
+  "提交中…": ["提交中…", "Submitting…"],
+  "提交于 {0}": ["提交於 {0}", "Submitted {0}"],
+  "提交任务": ["提交任務", "Submit task"],
+  "提交备案": ["提交備案", "Register"],
+  "提交失败": ["提交失敗", "Submission failed"],
+  "提交失败，请稍后重试": ["提交失敗，請稍後重試", "Submission failed. Please try again."],
+  "提交失败：": ["提交失敗：", "Submission failed"],
+  "提交结果尚未确认。再次确认会沿用本次提交编号。": [
+    "提交結果尚未確認。再次確認會沿用本次提交編號。",
+    "Submission unconfirmed. Checking again will reuse the same submission ID."
+  ],
+  "提及{0}": ["提及{0}", "Mention {0}"],
+  "提示": ["提示", "Tip"],
+  "提示词": ["提示詞", "Prompt"],
+  "提示词不能超过 {0} 个字": ["提示詞不能超過 {0} 個字", "Prompts are limited to {0} characters"],
+  "提示词与生成设置": ["提示詞與生成設定", "Prompt and generation settings"],
+  "提示词优化": ["提示詞最佳化", "Prompt editing"],
+  "提示词加载失败": ["提示詞載入失敗", "Cannot load prompt"],
+  "提示词格式": ["提示詞格式", "Prompt format"],
+  "提示词正文": ["提示詞正文", "Prompt text"],
+  "提示词页": ["提示詞頁", "Prompts"],
+  "插件代码差异": ["外掛程式碼差異", "Plugin diff"],
+  "插入占位符 {0}": ["插入佔位符 {0}", "Insert placeholder {0}"],
+  "插入工具": ["插入工具", "Insert tool"],
+  "插入技能": ["插入技能", "Insert skill"],
+  "插入模型": ["插入模型", "Insert model"],
+  "插话": ["插話", "Interrupt"],
+  "揭示转场": ["揭示轉場", "Reveal transition"],
+  "搜索": ["搜尋", "Search"],
+  "搜索{0}或别名": ["搜尋{0}或別名", "Search {0} or alias"],
+  "搜索与分享": ["搜尋與分享", "Search & sharing"],
+  "搜索技能": ["搜尋技能", "Search skills"],
+  "搜索描述": ["搜尋描述", "Meta description"],
+  "搜索提示词": ["搜尋提示詞", "Search prompts"],
+  "搜索文件名": ["搜尋檔名", "Search filenames"],
+  "搜索标题": ["搜尋標題", "SEO title"],
+  "搜索真人名称": ["搜尋真人名稱", "Search people"],
+  "搜索素材": ["搜尋素材", "Search assets"],
+  "搜索素材名称": ["搜尋素材名稱", "Search assets"],
+  "搜索结果": ["搜尋結果", "Search results"],
+  "搜索网页": ["搜尋網頁", "Search web"],
+  "搜索资产": ["搜尋資產", "Search assets"],
+  "搜索音色名称": ["搜尋音色名稱", "Search voices"],
+  "撤销": ["撤銷", "Undo"],
+  "撤销中": ["撤銷中", "Undoing"],
+  "撤销修改": ["撤銷修改", "Discard changes"],
+  "撤销同步": ["撤銷同步", "Undo sync"],
+  "撤销本轮": ["撤銷本輪", "Undo this turn"],
+  "撤销（Ctrl+Z）": ["撤銷（Ctrl+Z）", "Undo (Ctrl+Z)"],
+  "播放": ["播放", "Play"],
+  "播放 / 暂停": ["播放 / 暫停", "Play / Pause"],
+  "播放位置": ["播放位置", "Playback position"],
+  "播放成片": ["播放成片", "Play video"],
+  "播放版本 {0}{1}": ["播放版本 {0}{1}", "Play version {0}{1}"],
+  "播放背景视频": ["播放背景影片", "Play background video"],
+  "播放视频": ["播放影片", "Play video"],
+  "播放进度": ["播放進度", "Playback progress"],
+  "播放音频": ["播放音訊", "Play audio"],
+  "播放（空格）": ["播放（空格）", "Play (Space)"],
+  "操作提示": ["操作提示", "Hints"],
+  "操作未完成": ["操作未完成", "Action incomplete"],
+  "支付宝": ["支付寶", "Alipay"],
+  "支付成功，已到账 {0} 积分": [
+    "支付成功，已到賬 {0} 積分",
+    "Payment successful. Received {0} credits."
+  ],
+  "支付成功，积分已入账。": ["支付成功，積分已入賬。", "Payment successful. Credits added."],
+  "支付方式": ["支付方式", "Payment method"],
+  "支付金额异常": ["支付金額異常", "Payment amount mismatch"],
+  "支持 PNG / JPEG / WebP / GIF，原图不超过 10MB。上传前先裁剪成圆形；动图会保存为静态图。": [
+    "支援 PNG / JPEG / WebP / GIF，原圖不超過 10MB。上傳前先裁剪成圓形；動圖會儲存為靜態圖。",
+    "PNG, JPEG, WebP or GIF, up to 10 MB. Crop before uploading. Animations are saved as still images."
+  ],
+  "支持 PNG、JPG 和 WebP，最大 5 MB。清空地址即可恢复默认图标。": [
+    "支援 PNG、JPG 和 WebP，最大 5 MB。清空地址即可恢復預設圖示。",
+    "PNG, JPG or WebP, up to 5 MB. Clear the URL to restore the default icon."
+  ],
+  "支持日常创作、批量生产，适用主流终端 Agent": [
+    "支援日常創作、批次生產，適用主流終端 Agent",
+    "Create individually or in batches using popular terminal agents"
+  ],
+  "收回收藏权限": ["收回收藏許可權", "Revoke saving access"],
+  "收回生成权限": ["收回生成許可權", "Revoke generation access"],
+  "收成浮窗": ["收成浮窗", "Float"],
+  "收起": ["收起", "Collapse"],
+  "收起 Agent": ["收起 Agent", "Collapse agent"],
+  "收起{0}": ["收起{0}", "Collapse {0}"],
+  "收起计划": ["收起計劃", "Hide plan"],
+  "收起（Esc）": ["收起（Esc）", "Collapse (Esc)"],
+  "改为仅查看": ["改為僅檢視", "Make view only"],
+  "改前到改后": ["改前到改後", "Before and after"],
+  "改名失败，点击重试": ["改名失敗，點選重試", "Rename failed. Click to retry."],
+  "改用原内置重试": ["改用原內建重試", "Retry with original preset"],
+  "改编": ["改編", "Adapt"],
+  "改编份数": ["改編份數", "Adaptations"],
+  "改编版": ["改編版", "Adaptation"],
+  "改编角度": ["改編角度", "Approach"],
+  "放大": ["放大", "Zoom in"],
+  "放大编辑": ["放大編輯", "Expand editor"],
+  "放大编辑提示词": ["放大編輯提示詞", "Expand prompt editor"],
+  "放大预览": ["放大預覽", "Expand preview"],
+  "放大预览形象图": ["放大預覽形象圖", "Enlarge character image"],
+  "放大预览补充图 {0}": ["放大預覽補充圖 {0}", "Enlarge extra image {0}"],
+  "放弃建议": ["放棄建議", "Discard"],
+  "放弃未保存的修改并离开？": ["放棄未儲存的修改並離開？", "Discard unsaved changes and leave?"],
+  "放进节点": ["放進節點", "Add to node"],
+  "故事大纲": ["故事大綱", "Story outline"],
+  "故事大纲与人物": ["故事大綱與人物", "Outline and characters"],
+  "故事板": ["故事板", "Storyboard"],
+  "故事板 · 第 {0} 集 · {1}": ["故事板 · 第 {0} 集 · {1}", "Storyboard · Episode {0} · {1}"],
+  "故事板{0} · 视频{1}": ["故事板{0} · 影片{1}", "Storyboard {0} · Video {1}"],
+  "故事板提示词": ["故事板提示詞", "Storyboard prompt"],
+  "故事板版本 {0}": ["故事板版本 {0}", "Storyboard version {0}"],
+  "故事板版本 {0} / {1}": ["故事板版本 {0} / {1}", "Storyboard version {0} / {1}"],
+  "故事板说明": ["故事板說明", "Storyboard notes"],
+  "整个周期": ["整個週期", "All time"],
+  "整体完成度": ["整體完成度", "Overall progress"],
+  "整体完成度 {0}%": ["整體完成度 {0}%", "{0}% complete"],
+  "整理人物，做一份资产清单": ["整理人物，做一份資產清單", "List characters and assets"],
+  "整理布局": ["整理佈局", "Tidy layout"],
+  "整理短剧节点": ["整理短劇節點", "Arrange series nodes"],
+  "整理短剧节点失败，可再次整理": [
+    "整理短劇節點失敗，可再次整理",
+    "Could not arrange nodes. Try again."
+  ],
+  "整轨静音": ["整軌靜音", "Mute track"],
+  "整部短剧 · 默认": ["整部短劇 · 預設", "Entire series · Default"],
+  "文件": ["檔案", "File"],
+  "文件 {0}MB，超过 10MB": ["檔案 {0}MB，超過 10MB", "File exceeds 10 MB ({0} MB)"],
+  "文件太大了，请控制在 20 万字节以内": [
+    "檔案太大了，請控制在 20 萬位元組以內",
+    "Use a file smaller than 200,000 bytes."
+  ],
+  "文件夹加载失败": ["資料夾載入失敗", "Failed to load folders"],
+  "文件夹名称": ["資料夾名稱", "Folder name"],
+  "文件更大": ["檔案更大", "Larger file"],
+  "文件更小": ["檔案更小", "Smaller file"],
+  "文件来自更新版本，请升级后再导入": [
+    "檔案來自更新版本，請升級後再匯入",
+    "Upgrade before importing files from a newer version."
+  ],
+  "文字": ["文字", "Text"],
+  "文字内容": ["文字內容", "Text"],
+  "文字太长，只保存了前 {0} 个字": [
+    "文字太長，只儲存了前 {0} 個字",
+    "Only the first {0} characters were saved."
+  ],
+  "文字或参考图出图": ["文字或參考圖出圖", "Generate from text or images"],
+  "文本": ["文字", "Text"],
+  "文本模型": ["文字模型", "Text model"],
+  "文本节点": ["文字節點", "Text node"],
+  "文生、参考、编辑、延长": ["文生、參考、編輯、延長", "Text, reference, edit or extend"],
+  "文生图": ["文生圖", "Text to image"],
+  "文生视频": ["文生影片", "Text to video"],
+  "文生视频 / 图生视频": ["文生影片 / 圖生影片", "Text or image to video"],
+  "斜体": ["斜體", "Italic"],
+  "断开「{0}」的引用": ["斷開「{0}」的引用", "Unlink “{0}”"],
+  "断开连接": ["斷開連線", "Disconnect"],
+  "断开连接 · Delete": ["斷開連線 · Delete", "Disconnect · Delete"],
+  "新{0}的名字": ["新{0}的名字", "New {0} name"],
+  "新别名": ["新別名", "New alias"],
+  "新图已提交备案。确认后会更新所选角色的当前形象，并保留旧图版本。": [
+    "新圖已提交備案。確認後會更新所選角色的當前形象，並保留舊圖版本。",
+    "New image submitted. Confirm to update selected characters and keep the previous version."
+  ],
+  "新增": ["新增", "Add"],
+  "新增一集": ["新增一集", "Add episode"],
+  "新增片段": ["新增片段", "Add clip"],
+  "新增轨道": ["新增軌道", "Add track"],
+  "新密码": ["新密碼", "New password"],
+  "新密码 8–72 字节，不要求大小写、数字、符号的组合。": [
+    "新密碼 8–72 位元組，不要求大小寫、數字、符號的組合。",
+    "Use 8–72 bytes. There is no required combination of letters, numbers or symbols."
+  ],
+  "新密码不能与当前密码相同": ["新密碼不能與當前密碼相同", "Choose a different password"],
+  "新密码长度不合法": ["新密碼長度不合法", "Invalid password length"],
+  "新密码（至少 8 位）": ["新密碼（至少 8 位）", "New password (at least 8 characters)"],
+  "新对话": ["新對話", "New chat"],
+  "新建": ["新建", "New"],
+  "新建图片": ["新建圖片", "New image"],
+  "新建场景": ["新建場景", "New scene"],
+  "新建并打开": ["新建並開啟", "Create and open"],
+  "新建文件夹": ["新建資料夾", "New folder"],
+  "新建文本": ["新建文字", "New text"],
+  "新建时默认用 {0} 积分的模型": [
+    "新建時預設用 {0} 積分的模型",
+    "Use a {0}-credit model by default"
+  ],
+  "新建机位": ["新建機位", "Add camera"],
+  "新建画布": ["新建畫布", "New canvas"],
+  "新建画布「": ["新建畫布「", "Create canvas “"],
+  "新建真人": ["新建真人", "Add person"],
+  "新建短剧": ["新建短劇", "New series"],
+  "新建节点时默认选中的模型。": ["新建節點時預設選中的模型。", "Default models for new nodes"],
+  "新建营销片": ["新建營銷片", "New marketing video"],
+  "新建视频": ["新建影片", "New video"],
+  "新建道具": ["新建道具", "New prop"],
+  "新建音频": ["新建音訊", "New audio"],
+  "新手引导": ["新手引導", "Quick tour"],
+  "新插件 · {0} 行": ["新外掛 · {0} 行", "New plugin · {0} lines"],
+  "新文件夹名称": ["新資料夾名稱", "New folder name"],
+  "新文件夹名称（最多 {0} 字）": [
+    "新資料夾名稱（最多 {0} 字）",
+    "New folder name (up to {0} characters)"
+  ],
+  "新模型没有这些参数，切换后会被丢弃：": [
+    "新模型沒有這些引數，切換後會被丟棄：",
+    "Switching drops unsupported parameters "
+  ],
+  "新画布已创建，下面这些地方可能需要你补一补。": [
+    "新畫布已建立，下面這些地方可能需要你補一補。",
+    "Canvas created. Review these items."
+  ],
+  "新的一集": ["新的一集", "New episode"],
+  "方法：": ["方法：", "Method"],
+  "方舟 · 当前模型渠道": ["方舟 · 當前模型渠道", "Ark · Current provider"],
+  "方舟处理中": ["方舟處理中", "Processing on Ark"],
+  "旁白语言": ["旁白語言", "Narration language"],
+  "旁白需修改": ["旁白需修改", "Revise narration"],
+  "旋转": ["旋轉", "Rotate"],
+  "旋转（2）": ["旋轉（2）", "Rotate (2)"],
+  "无": ["無", "None"],
+  "无可见画面": ["無可見畫面", "No visible image"],
+  "无图": ["無圖", "No image"],
+  "无对象变更": ["無物件變更", "No objects changed"],
+  "无序列表": ["無序列表", "Bullet list"],
+  "无旁白": ["無旁白", "No narration"],
+  "无法打开这部共享短剧，请检查查看权限。": [
+    "無法開啟這部共享短劇，請檢查檢視許可權。",
+    "Cannot open shared series. Check view permissions."
+  ],
+  "无法检查备案状态": ["無法檢查備案狀態", "Cannot check registration"],
+  "无法访问剪贴板": ["無法訪問剪貼簿", "Clipboard unavailable"],
+  "无法访问剪贴板，请选中并复制诊断信息": [
+    "無法訪問剪貼簿，請選中並複製診斷資訊",
+    "Clipboard unavailable. Select and copy the diagnostics manually."
+  ],
+  "无法读取小镜建议，请刷新后重试。": [
+    "無法讀取小鏡建議，請重新整理後重試。",
+    "Could not load suggestions. Refresh and try again."
+  ],
+  "无法读取归档影响范围。": ["無法讀取歸檔影響範圍。", "Could not check archive impact."],
+  "无法读取影响范围。": ["無法讀取影響範圍。", "Cannot check impact."],
+  "无法读取画布版本。": ["無法讀取畫布版本。", "Cannot read canvas version."],
+  "无背景": ["無背景", "None"],
+  "无音频": ["無音訊", "No audio"],
+  "日期未知": ["日期未知", "Unknown date"],
+  "早上好": ["早上好", "Good morning"],
+  "时按乐观锁提交： 画布在别处被改过会直接失败，不会覆盖别人的修改。 完整命令见": [
+    "時按樂觀鎖提交： 畫布在別處被改過會直接失敗，不會覆蓋別人的修改。 完整命令見",
+    " uses optimistic locking. Concurrent changes fail safely without overwriting other edits. See "
+  ],
+  "时长": ["時長", "Duration"],
+  "时长范围 1–60 秒": ["時長範圍 1–60 秒", "Duration from 1 to 60 seconds"],
+  "时长（秒）": ["時長（秒）", "Duration (seconds)"],
+  "时间": ["時間", "Time"],
+  "时间线": ["時間線", "Timeline"],
+  "时间线为空": ["時間線為空", "Empty timeline"],
+  "时间线保存失败 · 重试": ["時間線儲存失敗 · 重試", "Save failed · Retry"],
+  "时间线在别处被修改，已载入最新版本": [
+    "時間線在別處被修改，已載入最新版本",
+    "Timeline changed elsewhere. Latest version loaded."
+  ],
+  "时间线快捷键": ["時間線快捷鍵", "Timeline shortcuts"],
+  "时间线没保存成功，请重试": ["時間線沒儲存成功，請重試", "Failed to save timeline. Retry."],
+  "时间轴高度": ["時間軸高度", "Timeline height"],
+  "昵称": ["暱稱", "Display name"],
+  "昵称已更新": ["暱稱已更新", "Display name updated"],
+  "显示": ["顯示", "Show"],
+  "显示 by 7Code 署名": ["顯示 by 7Code 署名", "Show “by 7Code”"],
+  "显示{0}": ["顯示{0}", "Show {0}"],
+  "显示人物和机位名称": ["顯示人物和機位名稱", "Show character and camera names"],
+  "显示协作者光标和选区": ["顯示協作者游標和選區", "Show collaborators’ cursors and selections"],
+  "显示密码": ["顯示密碼", "Show password"],
+  "显示思考过程": ["顯示思考過程", "Show reasoning"],
+  "显示方式": ["顯示方式", "Display"],
+  "晚上好": ["晚上好", "Good evening"],
+  "景别": ["景別", "Shot size"],
+  "智能对齐与吸附": ["智慧對齊與吸附", "Smart alignment and snapping"],
+  "暂不可用": ["暫不可用", "Unavailable"],
+  "暂不更换": ["暫不更換", "Keep current"],
+  "暂不能提交备案，请联系管理员。": [
+    "暫不能提交備案，請聯絡管理員。",
+    "Registration unavailable. Contact an administrator."
+  ],
+  "暂停": ["暫停", "Pause"],
+  "暂停待提交项": ["暫停待提交項", "Pause pending items"],
+  "暂停背景视频": ["暫停背景影片", "Pause background video"],
+  "暂停试听": ["暫停試聽", "Pause preview"],
+  "暂停试听{0}": ["暫停試聽{0}", "Pause {0}"],
+  "暂停连播": ["暫停連播", "Pause autoplay"],
+  "暂停（空格）": ["暫停（空格）", "Pause (Space)"],
+  "暂无{0}": ["暫無{0}", "No {0} yet"],
+  "暂无可备案形象": ["暫無可備案形象", "No eligible looks"],
+  "暂无可核实的已结算积分": ["暫無可核實的已結算積分", "No verified settled credits"],
+  "暂无可用模型": ["暫無可用模型", "No models available"],
+  "暂无可用的视频模型": ["暫無可用的影片模型", "No video models available"],
+  "暂无可用的 Agent 模型": ["暫無可用的 Agent 模型", "No agent models available"],
+  "暂无可用的{0}模型": ["暫無可用的{0}模型", "No {0} models available"],
+  "暂无可用的备案渠道。": ["暫無可用的備案渠道。", "No registration provider available."],
+  "暂无可用素材": ["暫無可用素材", "No assets available"],
+  "暂无可购买的积分商品": ["暫無可購買的積分商品", "No credit packages available"],
+  "暂无备案记录": ["暫無備案記錄", "No registrations yet"],
+  "暂无已保存的内容": ["暫無已儲存的內容", "Nothing saved yet"],
+  "暂无已结算的积分消耗": ["暫無已結算的積分消耗", "No settled credit usage yet"],
+  "暂无形象": ["暫無形象", "No looks yet"],
+  "暂无成员": ["暫無成員", "No members yet"],
+  "暂无支持图生图的模型": ["暫無支援圖生圖的模型", "No image-to-image models available"],
+  "暂无查看成员": ["暫無檢視成員", "No viewers yet"],
+  "暂无正文": ["暫無正文", "No text yet"],
+  "暂无法估算": ["暫無法估算", "Estimate unavailable"],
+  "暂无相关资产": ["暫無相關資產", "No related assets"],
+  "暂无适用技能": ["暫無適用技能", "No applicable skills"],
+  "暂无采用版本": ["暫無採用版本", "No selected version"],
+  "暂无音色": ["暫無音色", "No voices yet"],
+  "暂时无法刷新进度，正在重试。": [
+    "暫時無法重新整理進度，正在重試。",
+    "Failed to refresh progress. Retrying…"
+  ],
+  "暂时无法打开画布。": ["暫時無法開啟畫布。", "Cannot open canvas."],
+  "暂时无法核对，请稍后重试": ["暫時無法核對，請稍後重試", "Cannot verify now. Try again later."],
+  "暂时无法检查参考图备案，点击重试": [
+    "暫時無法檢查參考圖備案，點選重試",
+    "Could not check references. Click to retry."
+  ],
+  "暂时无法检查备案状态": ["暫時無法檢查備案狀態", "Registration status unavailable"],
+  "暂时没有可用的 Agent 模型": ["暫時沒有可用的 Agent 模型", "No agent model available"],
+  "暂时没有待办": ["暫時沒有待辦", "Nothing pending"],
+  "暂未开放支付": ["暫未開放支付", "Payments unavailable"],
+  "暂未开放注册": ["暫未開放註冊", "Registration is closed"],
+  "更多": ["更多", "More"],
+  "更多操作": ["更多操作", "More actions"],
+  "更多：复制、下载、发到画布、删除": ["更多：複製、下載、發到畫布、刪除", "More actions"],
+  "更换": ["更換", "Change"],
+  "更新于": ["更新於", "Updated"],
+  "更新至当前版本": ["更新至當前版本", "Update to current version"],
+  "更新规则": ["更新規則", "Update rule"],
+  "更新计划": ["更新計劃", "Update plan"],
+  "更早创建的画布": ["更早建立的畫布", "Earlier canvases"],
+  "更早的版本暂时无法加载。": ["更早的版本暫時無法載入。", "Cannot load earlier versions."],
+  "更早的评论暂时无法加载。": ["更早的評論暫時無法載入。", "Cannot load earlier comments."],
+  "替换": ["替換", "Replace"],
+  "替换主图": ["替換主圖", "Replace main image"],
+  "最多 {0} 个": ["最多 {0} 個", "Up to {0}"],
+  "最多 {0} 个字，当前 {1}": ["最多 {0} 個字，當前 {1}", "{1} of {0} characters"],
+  "最多暂存 {0} 帧": ["最多暫存 {0} 幀", "Store up to {0} frames"],
+  "最新": ["最新", "Latest"],
+  "最新优先": ["最新優先", "Newest first"],
+  "最新内容": ["最新內容", "Latest"],
+  "最早优先": ["最早優先", "Oldest first"],
+  "最短": ["最短", "Min"],
+  "最近 24 小时": ["最近 24 小時", "Last 24 hours"],
+  "最近一年": ["最近一年", "Past year"],
+  "最近兑换": ["最近兌換", "Recent exchanges"],
+  "最长": ["最長", "Max"],
+  "最长连续": ["最長連續", "Longest streak"],
+  "有 1 个宫格处理失败，可以在节点上重试": [
+    "有 1 個宮格處理失敗，可以在節點上重試",
+    "One grid failed. Retry on the node."
+  ],
+  "有 {0} 个宫格处理失败，可以在节点上重试": [
+    "有 {0} 個宮格處理失敗，可以在節點上重試",
+    "{0} grids failed. Retry on the node."
+  ],
+  "有 {0} 个没有提交成功：{1}": ["有 {0} 個沒有提交成功：{1}", "{0} submissions failed. {1}"],
+  "有 {0} 个片段引用了它": ["有 {0} 個片段引用了它", "Referenced by {0} clips"],
+  "有 {0} 张没能提交：{1}": ["有 {0} 張沒能提交：{1}", "Failed to submit {0} images. {1}"],
+  "有 {0} 集没能提交：{1}": ["有 {0} 集沒能提交：{1}", "Failed to submit {0} episodes. {1}"],
+  "有 {0} 项没能提交：{1}": ["有 {0} 項沒能提交：{1}", "Failed to submit {0} items. {1}"],
+  "有一笔待支付的充值订单": ["有一筆待支付的充值訂單", "You have a pending top-up."],
+  "有任务没能取消，请稍后再试": [
+    "有任務沒能取消，請稍後再試",
+    "Some tasks could not be canceled. Try again later."
+  ],
+  "有冲突待处理": ["有衝突待處理", "Unresolved conflicts"],
+  "有冲突，已停止保存": ["有衝突，已停止儲存", "Conflict. Saving paused."],
+  "有参考上传失败，重试或移除后再发送": [
+    "有參考上傳失敗，重試或移除後再傳送",
+    "Retry or remove failed uploads before sending"
+  ],
+  "有同名真人": ["有同名真人", "Duplicate name"],
+  "有帮助": ["有幫助", "Helpful"],
+  "有序列表": ["有序列表", "Numbered list"],
+  "有引用已失效": ["有引用已失效", "Expired references"],
+  "有未保存的修改": ["有未儲存的修改", "Unsaved changes"],
+  "有生成进行中": ["有生成進行中", "Generation in progress"],
+  "有素材上传失败，移除后重新上传": [
+    "有素材上傳失敗，移除後重新上傳",
+    "Remove and re-upload failed assets."
+  ],
+  "有跟随片段缺少可用的采用版本，请补齐素材后再导出": [
+    "有跟隨片段缺少可用的採用版本，請補齊素材後再匯出",
+    "Choose valid versions for linked clips before exporting."
+  ],
+  "有进行中的任务：{0}": ["有進行中的任務：{0}", "Active task · {0}"],
+  "服务信息": ["服務資訊", "Service info"],
+  "服务端未接受这笔草稿，": ["服務端未接受這筆草稿，", "Server rejected this draft. "],
+  "服务重启或运行进程退出了，可以从断点继续": [
+    "服務重啟或執行程序退出了，可以從斷點繼續",
+    "The service restarted or stopped. Resume from the last checkpoint."
+  ],
+  "朝向": ["朝向", "Direction"],
+  "未分类": ["未分類", "Uncategorized"],
+  "未删除的画布数": ["未刪除的畫布數", "Active canvases"],
+  "未发现引用": ["未發現引用", "No references found"],
+  "未合成": ["未合成", "Not rendered"],
+  "未命名": ["未命名", "Untitled"],
+  "未命名画布": ["未命名畫布", "Untitled canvas"],
+  "未命名站点": ["未命名網站", "Untitled site"],
+  "未备案": ["未備案", "Unregistered"],
+  "未完成": ["未完成", "Incomplete"],
+  "未带入": ["未帶入", "Not included"],
+  "未应用": ["未應用", "Not applied"],
+  "未应用的条目": ["未應用的條目", "Unapplied items"],
+  "未开启": ["未開啟", "Off"],
+  "未引用故事板": ["未引用故事板", "No storyboard reference"],
+  "未扣款": ["未扣款", "Not charged"],
+  "未找到可用的虚拟人像备案渠道": [
+    "未找到可用的虛擬人像備案渠道",
+    "No provider available for virtual face registration"
+  ],
+  "未映射关系": ["未對映關係", "Unmapped links"],
+  "未生成": ["未生成", "Not generated"],
+  "未生成 ·": ["未生成 ·", "Pending ·"],
+  "未知状态": ["未知狀態", "Unknown"],
+  "未知节点": ["未知節點", "Unknown node"],
+  "未记录 · 按 K 记录关键帧": ["未記錄 · 按 K 記錄關鍵幀", "Press K to record a keyframe"],
+  "未记录，按 K 写入": ["未記錄，按 K 寫入", "Press K to record"],
+  "未记录：按 K 把改动写到 {0}s 的关键帧": [
+    "未記錄：按 K 把改動寫到 {0}s 的關鍵幀",
+    "Press K to save changes to the keyframe at {0}s"
+  ],
+  "未转写": ["未轉寫", "Not transcribed"],
+  "未选": ["未選", "None"],
+  "未选中片段": ["未選中片段", "No clip selected"],
+  "未选地点": ["未選地點", "No location"],
+  "未配置密钥": ["未配置金鑰", "No key configured"],
+  "本剧备案进度": ["本劇備案進度", "Series registration progress"],
+  "本剧暂无角色。": ["本劇暫無角色。", "No characters yet."],
+  "本周": ["本週", "This week"],
+  "本月": ["本月", "This month"],
+  "本机画布偏好，改动即时生效。": [
+    "本機畫布偏好，改動即時生效。",
+    "Canvas preferences apply immediately on this device."
+  ],
+  "本次不带故事板": ["本次不帶故事板", "Exclude storyboard"],
+  "本次交付失败，可从原画布重试": [
+    "本次交付失敗，可從原畫布重試",
+    "Delivery failed. Retry from the original canvas."
+  ],
+  "本次提交": ["本次提交", "This submission"],
+  "本次没有图片入队": ["本次沒有圖片入隊", "No images queued"],
+  "本画布使用集数": ["本畫布使用集數", "Episodes used on this canvas"],
+  "本轮额度用完了": ["本輪額度用完了", "Budget used up for this turn"],
+  "本集场次": ["本集場次", "Scenes"],
+  "本集暂无剧本正文": ["本集暫無劇本正文", "No script for this episode"],
+  "机位": ["機位", "Camera"],
+  "机位不动，原地低头": ["機位不動，原地低頭", "Tilt down in place"],
+  "机位不动，原地向右转": ["機位不動，原地向右轉", "Pan right in place"],
+  "机位不动，原地向左转": ["機位不動，原地向左轉", "Pan left in place"],
+  "机位不动，原地抬头": ["機位不動，原地抬頭", "Tilt up in place"],
+  "机位向右平移，朝向不变": ["機位向右平移，朝向不變", "Track right without turning"],
+  "机位向左平移，朝向不变": ["機位向左平移，朝向不變", "Track left without turning"],
+  "机位画面宽度": ["機位畫面寬度", "Camera view width"],
+  "机位视角 · {0}": ["機位視角 · {0}", "Camera view · {0}"],
+  "条": ["條", "items"],
+  "条/页": ["條/頁", "per page"],
+  "条连线 ·": ["條連線 ·", "connections ·"],
+  "来源": ["來源", "Source"],
+  "来源已被删除或停用，已建的任务照常使用快照": [
+    "來源已被刪除或停用，已建的任務照常使用快照",
+    "Source removed or disabled. Existing tasks use their saved copy."
+  ],
+  "来源短剧 ·": ["來源短劇 ·", "Source series ·"],
+  "来自：": ["來自：", "From "],
+  "来自：{0}": ["來自：{0}", "From {0}"],
+  "松开上传到": ["鬆開上傳到", "Drop to upload to "],
+  "松手上传": ["鬆手上傳", "Drop to upload"],
+  "极高": ["極高", "Ultra"],
+  "柜子": ["櫃子", "Cabinet"],
+  "查看": ["檢視", "View"],
+  "查看 CLI 文档": ["檢視 CLI 文件", "View CLI docs"],
+  "查看 trace": ["檢視 trace", "View trace"],
+  "查看 {0} 的历史版本": ["檢視 {0} 的歷史版本", "View history for {0}"],
+  "查看 {0} 的详情": ["檢視 {0} 的詳情", "View {0} details"],
+  "查看产物": ["檢視產物", "View outputs"],
+  "查看人像备案": ["檢視人像備案", "View face registration"],
+  "查看人像备案，{0}": ["檢視人像備案，{0}", "View face registration, {0}"],
+  "查看全剧角色的当前形象，同一张图片只计一次。": [
+    "檢視全劇角色的當前形象，同一張圖片只計一次。",
+    "Current looks for all characters. Each image is counted once."
+  ],
+  "查看分镜": ["檢視分鏡", "View storyboard"],
+  "查看可用模型": ["檢視可用模型", "List available models"],
+  "查看图片": ["檢視圖片", "Inspect image"],
+  "查看备案": ["檢視備案", "View registration"],
+  "查看备案操作": ["檢視備案操作", "View registration actions"],
+  "查看备案渠道": ["檢視備案渠道", "View providers"],
+  "查看备案记录": ["檢視備案記錄", "View registrations"],
+  "查看备案进度": ["檢視備案進度", "View registration progress"],
+  "查看大图": ["檢視大圖", "View full image"],
+  "查看大图：{0}": ["檢視大圖：{0}", "Enlarge {0}"],
+  "查看导入预览": ["檢視匯入預覽", "Preview import"],
+  "查看导出进度": ["檢視匯出進度", "View export progress"],
+  "查看已提交的批次和需要处理的图片。": [
+    "檢視已提交的批次和需要處理的圖片。",
+    "Review submitted batches and images requiring action."
+  ],
+  "查看当前模型渠道的备案状态": [
+    "檢視當前模型渠道的備案狀態",
+    "Check registration with current provider"
+  ],
+  "查看待备案图片": ["檢視待備案圖片", "View pending images"],
+  "查看待备案图片 {0} 张": ["檢視待備案圖片 {0} 張", "View {0} unregistered images"],
+  "查看所选节点的评论": ["檢視所選節點的評論", "View comments on selection"],
+  "查看提及提醒": ["檢視提及提醒", "View mentions"],
+  "查看提及提醒（{0}）": ["檢視提及提醒（{0}）", "View mentions ({0})"],
+  "查看故事板": ["檢視故事板", "View storyboard"],
+  "查看整个画布": ["檢視整個畫布", "View entire canvas"],
+  "查看文稿": ["檢視文稿", "View script"],
+  "查看本场": ["檢視本場", "View scene"],
+  "查看机位": ["檢視機位", "View camera"],
+  "查看版本活动": ["檢視版本活動", "View version activity"],
+  "查看真人": ["檢視真人", "View person"],
+  "查看视频": ["檢視影片", "Inspect video"],
+  "查看角色": ["檢視角色", "View character"],
+  "查看记录": ["檢視記錄", "View history"],
+  "查看详情": ["檢視詳情", "View details"],
+  "查看进度": ["檢視進度", "View progress"],
+  "查询任务": ["查詢任務", "Check task"],
+  "标准": ["標準", "Standard"],
+  "标注": ["標註", "Annotate"],
+  "标签": ["標籤", "Tags"],
+  "标签颜色": ["標籤顏色", "Label color"],
+  "标题": ["標題", "Title"],
+  "树": ["樹", "Tree"],
+  "校验未通过": ["校驗未透過", "Validation failed"],
+  "样式": ["樣式", "Style"],
+  "核对交付结果": ["核對交付結果", "Check delivery"],
+  "根目录": ["根目錄", "Root"],
+  "格": ["格", "cells"],
+  "框选": ["框選", "Marquee"],
+  "桌子": ["桌子", "Table"],
+  "梗概": ["梗概", "Synopsis"],
+  "检查各集的分镜片段，看提示词有没有遗漏": [
+    "檢查各集的分鏡片段，看提示詞有沒有遺漏",
+    "Check each storyboard for missing prompts"
+  ],
+  "检查并预览": ["檢查並預覽", "Review and preview"],
+  "椅子": ["椅子", "Chair"],
+  "楼梯": ["樓梯", "Stairs"],
+  "概览": ["概覽", "Overview"],
+  "模型": ["模型", "Model"],
+  "模型加载失败": ["模型載入失敗", "Failed to load models"],
+  "模型明细正在刷新": ["模型明細正在重新整理", "Refreshing model details"],
+  "模型未记录": ["模型未記錄", "Model not recorded"],
+  "模型标识": ["模型標識", "Model ID"],
+  "模型种类": ["模型種類", "Model type"],
+  "模型积分消耗": ["模型積分消耗", "Credits by model"],
+  "模型设置": ["模型設定", "Models"],
+  "模板已有新版本，请重新选择": [
+    "模板已有新版本，請重新選擇",
+    "Template updated. Select it again."
+  ],
+  "模特": ["模特", "Model"],
+  "模特图只支持图片": ["模特圖只支援圖片", "Use an image for the model"],
+  "横向位置": ["橫向位置", "Horizontal position"],
+  "横向排列": ["橫向排列", "Arrange horizontally"],
+  "次": ["次", "times"],
+  "次 / 共 3 次 · 剩余": ["次 / 共 3 次 · 剩餘", "of 3 tries · Remaining"],
+  "次生成": ["次生成", "generations"],
+  "欢迎来到{0}": ["歡迎來到{0}", "Welcome to {0}"],
+  "欢迎，{0}": ["歡迎，{0}", "Welcome, {0}"],
+  "正在下单…": ["正在下單…", "Creating order…"],
+  "正在下载…": ["正在下載…", "Downloading…"],
+  "正在下载成片": ["正在下載成片", "Downloading video"],
+  "正在保存": ["正在儲存", "Saving"],
+  "正在保存图片": ["正在儲存圖片", "Saving image"],
+  "正在保存并读取归档影响范围…": [
+    "正在儲存並讀取歸檔影響範圍…",
+    "Saving and checking archive impact…"
+  ],
+  "正在保存时间线": ["正在儲存時間線", "Saving timeline"],
+  "正在保存视频": ["正在儲存影片", "Saving video"],
+  "正在保存音频": ["正在儲存音訊", "Saving audio"],
+  "正在写资产提示词…": ["正在寫資產提示詞…", "Writing asset prompts…"],
+  "正在分析设定": ["正在分析設定", "Analyzing setting"],
+  "正在切分，请稍候": ["正在切分，請稍候", "Splitting…"],
+  "正在创建…": ["正在建立…", "Creating…"],
+  "正在创建画布": ["正在建立畫布", "Creating canvas"],
+  "正在删除音色…": ["正在刪除音色…", "Deleting voice…"],
+  "正在刷新引用": ["正在重新整理引用", "Refreshing references"],
+  "正在加载 3D 引擎…": ["正在載入 3D 引擎…", "Loading 3D engine…"],
+  "正在加载…": ["正在載入…", "Loading…"],
+  "正在加载人物模型…": ["正在載入人物模型…", "Loading character models…"],
+  "正在加载任务": ["正在載入任務", "Loading tasks"],
+  "正在加载内置提示词…": ["正在載入內建提示詞…", "Loading built-in prompts…"],
+  "正在加载场景…": ["正在載入場景…", "Loading scene…"],
+  "正在加载备案状态": ["正在載入備案狀態", "Loading registration status"],
+  "正在加载对话…": ["正在載入對話…", "Loading chat…"],
+  "正在加载导演台…": ["正在載入導演臺…", "Loading director…"],
+  "正在加载技能": ["正在載入技能", "Loading skills"],
+  "正在加载模型清单，稍后再试": [
+    "正在載入模型清單，稍後再試",
+    "Loading models. Try again shortly."
+  ],
+  "正在加载版本…": ["正在載入版本…", "Loading versions…"],
+  "正在加载画布…": ["正在載入畫布…", "Loading canvas…"],
+  "正在加载积分消耗": ["正在載入積分消耗", "Loading credit usage"],
+  "正在加载记录…": ["正在載入記錄…", "Loading history…"],
+  "正在加载评论…": ["正在載入評論…", "Loading comments…"],
+  "正在加载默认正文…": ["正在載入預設正文…", "Loading default text…"],
+  "正在取消…": ["正在取消…", "Canceling…"],
+  "正在另存…": ["正在另存…", "Saving a copy…"],
+  "正在合成整集…": ["正在合成整集…", "Rendering episode…"],
+  "正在合成视频": ["正在合成影片", "Rendering video"],
+  "正在处理…": ["正在處理…", "Processing…"],
+  "正在导入画布": ["正在匯入畫布", "Importing canvas"],
+  "正在导出": ["正在匯出", "Exporting"],
+  "正在导出…": ["正在匯出…", "Exporting…"],
+  "正在导出画布": ["正在匯出畫布", "Exporting canvas"],
+  "正在归档…": ["正在歸檔…", "Archiving…"],
+  "正在截取，请稍候": ["正在擷取，請稍候", "Capturing…"],
+  "正在打包 {0} 个文件，完成后自动下载": [
+    "正在打包 {0} 個檔案，完成後自動下載",
+    "Packaging {0} files. Download will start automatically."
+  ],
+  "正在打开「{0}」": ["正在開啟「{0}」", "Opening “{0}”"],
+  "正在打开剪辑台…": ["正在開啟剪輯臺…", "Opening editor…"],
+  "正在打开导演台": ["正在開啟導演臺", "Opening director"],
+  "正在打开画布": ["正在開啟畫布", "Opening canvas"],
+  "正在打开画布「{0}」": ["正在開啟畫布「{0}」", "Opening canvas “{0}”"],
+  "正在打开短剧": ["正在開啟短劇", "Opening series"],
+  "正在打开短剧…": ["正在開啟短劇…", "Opening series…"],
+  "正在打开短剧「{0}」": ["正在開啟短劇「{0}」", "Opening series “{0}”"],
+  "正在打开营销片": ["正在開啟營銷片", "Opening marketing video"],
+  "正在打开营销片「{0}」": ["正在開啟營銷片「{0}」", "Opening marketing video “{0}”"],
+  "正在拆分镜": ["正在拆分鏡", "Building storyboard"],
+  "正在拆解剧本资产…": ["正在拆解劇本資產…", "Analyzing assets…"],
+  "正在拆解参考片": ["正在拆解參考片", "Analyzing reference"],
+  "正在按商品图重新识别外观锚点": [
+    "正在按商品圖重新識別外觀錨點",
+    "Analyzing visual cues from product photos"
+  ],
+  "正在提交，请稍候": ["正在提交，請稍候", "Submitting…"],
+  "正在整理故事大纲与人物…": ["正在整理故事大綱與人物…", "Organizing outline and characters…"],
+  "正在查询引用": ["正在查詢引用", "Looking up references"],
+  "正在检查备案状态…": ["正在檢查備案狀態…", "Checking registration…"],
+  "正在生成分镜脚本…": ["正在生成分鏡指令碼…", "Writing shot list…"],
+  "正在生成分集剧本…": ["正在生成分集劇本…", "Writing episode scripts…"],
+  "正在生成商品事实卡": ["正在生成商品事實卡", "Creating product brief"],
+  "正在生成第 {0} 集的分镜脚本…": [
+    "正在生成第 {0} 集的分鏡指令碼…",
+    "Generating storyboard for episode {0}…"
+  ],
+  "正在生成这一集的剧本…": ["正在生成這一集的劇本…", "Writing this episode…"],
+  "正在研读剧本…": ["正在研讀劇本…", "Reading script…"],
+  "正在确认付款结果": ["正在確認付款結果", "Confirming payment"],
+  "正在粗读全书": ["正在粗讀全書", "Reading full text"],
+  "正在规划分集…": ["正在規劃分集…", "Planning episodes…"],
+  "正在规划，完成或暂停后再操作": [
+    "正在規劃，完成或暫停後再操作",
+    "Wait for planning to finish or pause it first."
+  ],
+  "正在读取…": ["正在讀取…", "Loading…"],
+  "正在读取备案状态…": ["正在讀取備案狀態…", "Checking registration…"],
+  "正在读取建议…": ["正在讀取建議…", "Loading suggestions…"],
+  "正在读取当前影响范围…": ["正在讀取當前影響範圍…", "Checking impact…"],
+  "正在跟随": ["正在跟隨", "Following"],
+  "正在转写": ["正在轉寫", "Transcribing"],
+  "正在转写为 H3": ["正在轉寫為 H3", "Converting to H3"],
+  "正在转写为 {0}": ["正在轉寫為 {0}", "Converting to {0}"],
+  "正在进入导演台…": ["正在進入導演臺…", "Opening director…"],
+  "正在连接实时进度": ["正在連線實時進度", "Connecting to live updates"],
+  "正在验证登录状态…": ["正在驗證登入狀態…", "Checking sign-in status…"],
+  "正常": ["正常", "Normal"],
+  "正文": ["正文", "Content"],
+  "此模型支持 {0}，可从画布选择或上传": [
+    "此模型支援 {0}，可從畫布選擇或上傳",
+    "This model supports {0}. Select from canvas or upload."
+  ],
+  "此版本会成为「我的作品」里可继续编辑的个人画布。当前协作画布及成员权限保持不变。": [
+    "此版本會成為「我的作品」裡可繼續編輯的個人畫布。當前協作畫布及成員許可權保持不變。",
+    "This version becomes an editable personal canvas in My projects. The shared canvas and permissions stay unchanged."
+  ],
+  "此版本暂时无法预览，可能已超出历史保留范围。": [
+    "此版本暫時無法預覽，可能已超出歷史保留範圍。",
+    "Preview unavailable. This version may have expired."
+  ],
+  "此节点的讨论已不可访问。": ["此節點的討論已不可訪問。", "Discussion unavailable."],
+  "步骤太多或太慢": ["步驟太多或太慢", "Too many steps or too slow"],
+  "步）": ["步）", "steps)"],
+  "段": ["段", "clips"],
+  "每一镜都有分镜图了": ["每一鏡都有分鏡圖了", "All shots have images"],
+  "每个机位导出一段 MP4（H.264，24fps，": [
+    "每個機位匯出一段 MP4（H.264，24fps，",
+    "One MP4 per camera (H.264, 24 fps, "
+  ],
+  "每张图新建一个真人": ["每張圖新建一個真人", "Create one person per image"],
+  "每批最多 {0} 张": ["每批最多 {0} 張", "Up to {0} images per batch"],
+  "每日上限（{0}）": ["每日上限（{0}）", "Daily limit ({0})"],
+  "每次扣款（{0}）": ["每次扣款（{0}）", "Charge per exchange ({0})"],
+  "每页条数": ["每頁條數", "Rows per page"],
+  "比例未定": ["比例未定", "Ratio pending"],
+  "比较当前内容，再选择应用或放弃建议。": [
+    "比較當前內容，再選擇應用或放棄建議。",
+    "Compare changes and choose to apply or discard."
+  ],
+  "比较编辑起点、最新内容和你的草稿，再选择如何处理。": [
+    "比較編輯起點、最新內容和你的草稿，再選擇如何處理。",
+    "Compare the original, latest and draft before choosing."
+  ],
+  "永久删除音色": ["永久刪除音色", "Permanently delete voice"],
+  "永久删除音频": ["永久刪除音訊", "Permanently delete audio"],
+  "汇总角色和所需素材": ["彙總角色和所需素材", "List characters and required assets"],
+  "汽车": ["汽車", "Car"],
+  "沙发": ["沙發", "Sofa"],
+  "没做完的计划还留着，可以接着让它做": [
+    "沒做完的計劃還留著，可以接著讓它做",
+    "Your unfinished plan is ready to resume."
+  ],
+  "没写出来": ["沒寫出來", "Writing failed"],
+  "没回答": ["沒回答", "Unanswered"],
+  "没帮上忙": ["沒幫上忙", "Not helpful"],
+  "没有关键帧：这里改的是静态站位": [
+    "沒有關鍵幀：這裡改的是靜態站位",
+    "No keyframes. Edits affect the static position."
+  ],
+  "没有剧本的": ["沒有劇本的", "Without scripts"],
+  "没有匹配「{0}」的素材": ["沒有匹配「{0}」的素材", "No assets match “{0}”"],
+  "没有匹配的素材": ["沒有匹配的素材", "No matching assets"],
+  "没有可以直接生成的片段": ["沒有可以直接生成的片段", "No clips ready to generate"],
+  "没有可备案图片": ["沒有可備案圖片", "No eligible images"],
+  "没有可用的看图文本模型，请联系管理员": [
+    "沒有可用的看圖文字模型，請聯絡管理員",
+    "No vision-enabled text model. Contact an administrator."
+  ],
+  "没有可用的视频模型": ["沒有可用的影片模型", "No video models available"],
+  "没有失败的节点": ["沒有失敗的節點", "No failed nodes"],
+  "没有实际改动": ["沒有實際改動", "No changes"],
+  "没有待处理的参考图": ["沒有待處理的參考圖", "No pending references"],
+  "没有待处理的建议。": ["沒有待處理的建議。", "No pending suggestions."],
+  "没有待生成的片段": ["沒有待生成的片段", "No pending clips"],
+  "没有找到“": ["沒有找到“", "No results for “"],
+  "没有找到“{0}”": ["沒有找到“{0}”", "No results for “{0}”"],
+  "没有找到匹配的{0}": ["沒有找到匹配的{0}", "No matching {0}"],
+  "没有找到匹配的内容": ["沒有找到匹配的內容", "No matches found"],
+  "没有找到匹配的技能": ["沒有找到匹配的技能", "No matching skills"],
+  "没有找到这笔订单": ["沒有找到這筆訂單", "Order not found"],
+  "没有生成出结果": ["沒有生成出結果", "No result generated"],
+  "没有符合条件的图片。": ["沒有符合條件的圖片。", "No matching images."],
+  "没有符合条件的真人": ["沒有符合條件的真人", "No matching people"],
+  "没有符合条件的素材": ["沒有符合條件的素材", "No matching assets"],
+  "没有符合条件的记录。": ["沒有符合條件的記錄。", "No matching records."],
+  "没有符合此状态的形象。": ["沒有符合此狀態的形象。", "No matching looks."],
+  "没有符合的素材": ["沒有符合的素材", "No matching assets"],
+  "没有能看图的文本模型": ["沒有能看圖的文字模型", "No vision-enabled text models"],
+  "没有角色卡、音频节点或镜头使用这段音色": [
+    "沒有角色卡、音訊節點或鏡頭使用這段音色",
+    "No character cards, audio nodes or shots use this voice."
+  ],
+  "没有音频模型": ["沒有音訊模型", "No audio model"],
+  "没理解我的需求": ["沒理解我的需求", "Misunderstood my request"],
+  "没能开始生成：{0}": ["沒能開始生成：{0}", "Could not start generation. {0}"],
+  "沿用": ["沿用", "Keep"],
+  "沿视线后退，距离 = 到目标距离 × 强度": [
+    "沿視線後退，距離 = 到目標距離 × 強度",
+    "Move away from target by distance × strength"
+  ],
+  "沿视线向目标前进，距离 = 到目标距离 × 强度": [
+    "沿視線向目標前進，距離 = 到目標距離 × 強度",
+    "Move toward target by distance × strength"
+  ],
+  "注册": ["註冊", "Sign up"],
+  "注册中...": ["註冊中...", "Signing up…"],
+  "注册并登录": ["註冊並登入", "Sign up and sign in"],
+  "注册时使用的邮箱": ["註冊時使用的郵箱", "Email used to register"],
+  "注册时用的是同一套规则。": ["註冊時用的是同一套規則。", "The same rules apply at sign-up."],
+  "注意": ["注意", "Note"],
+  "活泼": ["活潑", "Lively"],
+  "流水类型": ["流水型別", "Transaction type"],
+  "浅色": ["淺色", "Light"],
+  "浅色 Logo": ["淺色 Logo", "Light mode logo"],
+  "浏览器图标": ["瀏覽器圖示", "Favicon"],
+  "浏览器确认一次即可登录，不交出密码": [
+    "瀏覽器確認一次即可登入，不交出密碼",
+    "Sign in with one browser confirmation and keep your password private"
+  ],
+  "涂鸦图上传失败，可以在节点上重试": [
+    "塗鴉圖上傳失敗，可以在節點上重試",
+    "Drawing upload failed. Retry on the node."
+  ],
+  "涂鸦画布加载中": ["塗鴉畫布載入中", "Loading drawing canvas"],
+  "消耗积分": ["消耗積分", "Credit cost"],
+  "淡入淡出": ["淡入淡出", "Fades"],
+  "深": ["深", "Depth"],
+  "深色": ["深色", "Dark"],
+  "深色 Logo": ["深色 Logo", "Dark mode logo"],
+  "添加": ["新增", "Add"],
+  "添加{0}": ["新增{0}", "Add {0}"],
+  "添加一台机位": ["新增一臺機位", "Add camera"],
+  "添加人物或机位开始摆位": ["新增人物或機位開始擺位", "Add a character or camera to start."],
+  "添加到画布": ["新增到畫布", "Add to canvas"],
+  "添加参考图": ["新增參考圖", "Add reference image"],
+  "添加参考素材": ["新增參考素材", "Add references"],
+  "添加图片": ["新增圖片", "Add image"],
+  "添加模型": ["新增模型", "Add model"],
+  "添加节点": ["新增節點", "Add node"],
+  "添加补充图": ["新增補充圖", "Add extra image"],
+  "添加补充图（{0}/{1}）": ["新增補充圖（{0}/{1}）", "Add extra image ({0}/{1})"],
+  "添加镜头": ["新增鏡頭", "Add shot"],
+  "添加附件": ["新增附件", "Add attachment"],
+  "清空": ["清空", "Clear"],
+  "清空关键帧，机位全程不动": ["清空關鍵幀，機位全程不動", "Clear keyframes and hold camera still"],
+  "清空并重新生成": ["清空並重新生成", "Clear and regenerate"],
+  "清空搜索": ["清空搜尋", "Clear search"],
+  "清除筛选": ["清除篩選", "Clear filters"],
+  "渠道 API Key": ["渠道 API Key", "Channel API key"],
+  "渠道显示还没付款，付款后会自动到账": [
+    "渠道顯示還沒付款，付款後會自動到賬",
+    "Payment pending. Credits will be added automatically."
+  ],
+  "渠道：命令名与参数会尽量稳定，但相当一段时间内仍属测试状态， 输出格式和提示语可能调整；有变化会写在升级提示旁边。": [
+    "渠道：命令名與引數會盡量穩定，但相當一段時間內仍屬測試狀態， 輸出格式和提示語可能調整；有變化會寫在升級提示旁邊。",
+    "channel. Commands and arguments should stay stable, but output and prompts may change during testing. Check upgrade notes for changes."
+  ],
+  "渲染 {0}/{1} 帧": ["渲染 {0}/{1} 幀", "Rendering frame {0}/{1}"],
+  "滚轮直接平移，还是直接缩放": ["滾輪直接平移，還是直接縮放", "Pan or zoom with the mouse wheel"],
+  "滚轮行为": ["滾輪行為", "Scroll wheel"],
+  "点一下试听音色": ["點一下試聽音色", "Click to hear voice"],
+  "点下面的卡片，或者双击画布空白处": [
+    "點下面的卡片，或者雙擊畫布空白處",
+    "Pick a card below or double-click the canvas."
+  ],
+  "点任一格跳到对应工序": ["點任一格跳到對應工序", "Click any cell to open that step."],
+  "点击复制任务 ID": ["點選複製任務 ID", "Click to copy task ID"],
+  "点击试听 / 暂停": ["點選試聽 / 暫停", "Play or pause"],
+  "点右上角「上传」添加素材": [
+    "點右上角「上傳」新增素材",
+    "Use Upload at the top right to add assets."
+  ],
+  "点右上角「上传」，或先在资产页把生成历史加入资产库": [
+    "點右上角「上傳」，或先在資產頁把生成歷史加入資產庫",
+    "Upload files or add past results to your library from Assets."
+  ],
+  "点右上角「新建」上传资产，或从生成历史加入": [
+    "點右上角「新建」上傳資產，或從生成歷史加入",
+    "Use New to upload or add from history."
+  ],
+  "点右上角「新建」上传，或在生成历史里加入资产库": [
+    "點右上角「新建」上傳，或在生成歷史裡加入資產庫",
+    "Use New to upload or add to the library from history."
+  ],
+  "点阵": ["點陣", "Dots"],
+  "点阵背景": ["點陣背景", "Dot grid"],
+  "热力图加载失败": ["熱力圖載入失敗", "Failed to load activity"],
+  "热力图待刷新": ["熱力圖待重新整理", "Activity needs refreshing"],
+  "焦距": ["焦距", "Focal length"],
+  "片场": ["片場", "Studio"],
+  "片场 · 还有片段没有视频": ["片場 · 還有片段沒有影片", "Studio · Clips missing video"],
+  "片场更新": ["片場更新", "Studio updates"],
+  "片段": ["片段", "Clip"],
+  "片段 {0} 的故事板": ["片段 {0} 的故事板", "Storyboard for clip {0}"],
+  "片段 {0}{1}": ["片段 {0}{1}", "Clip {0}{1}"],
+  "片段 {0}，{1} 秒": ["片段 {0}，{1} 秒", "Clip {0}, {1}s"],
+  "片段信息": ["片段資訊", "Clip info"],
+  "片段时长 · 模型上限 {0}s": ["片段時長 · 模型上限 {0}s", "Clip length · Model limit {0}s"],
+  "片段读取失败，请刷新页面重试": [
+    "片段讀取失敗，請重新整理頁面重試",
+    "Could not load clips. Refresh and retry."
+  ],
+  "版": ["版", "version"],
+  "版本": ["版本", "Version"],
+  "版本 {0}": ["版本 {0}", "Version {0}"],
+  "版本 {0} / {1}": ["版本 {0} / {1}", "Version {0} / {1}"],
+  "版本 {0}{1}": ["版本 {0}{1}", "Version {0}{1}"],
+  "版本活动": ["版本活動", "Version activity"],
+  "版本活动列表": ["版本活動列表", "Version activity"],
+  "版本记录暂时无法加载。": ["版本記錄暫時無法載入。", "Cannot load version history."],
+  "版权信息": ["版權資訊", "Copyright"],
+  "物体": ["物體", "Object"],
+  "状态未知": ["狀態未知", "Unknown status"],
+  "状态未知，重试查询": ["狀態未知，重試查詢", "Unknown status. Check again."],
+  "环绕": ["環繞", "Orbit"],
+  "现在可以回到原来的页面继续创作了。": [
+    "現在可以回到原來的頁面繼續創作了。",
+    "Return to the original page to continue creating."
+  ],
+  "现有剧本": ["現有劇本", "Existing script"],
+  "球体": ["球體", "Sphere"],
+  "琥珀": ["琥珀", "Amber"],
+  "生成": ["生成", "Generate"],
+  "生成 {0} 张故事板？": ["生成 {0} 張故事板？", "Generate {0} storyboards?"],
+  "生成 {0} 集剧本": ["生成 {0} 集劇本", "Write {0} episodes"],
+  "生成 {0} 集脚本": ["生成 {0} 集指令碼", "Generate {0} scripts"],
+  "生成中": ["生成中", "Generating"],
+  "生成中 {0}%": ["生成中 {0}%", "Generating {0}%"],
+  "生成中…": ["生成中…", "Generating…"],
+  "生成中冻结": ["生成中凍結", "Held for generation"],
+  "生成中，暂时不能改预设": [
+    "生成中，暫時不能改預設",
+    "Wait until generation finishes to change the preset."
+  ],
+  "生成任务": ["生成任務", "Generation tasks"],
+  "生成分镜图": ["生成分鏡圖", "Generate storyboard"],
+  "生成分集剧本": ["生成分集劇本", "Generate episode scripts"],
+  "生成前确认": ["生成前確認", "Confirm before generating"],
+  "生成剧本": ["生成劇本", "Generate script"],
+  "生成历史": ["生成歷史", "Generation history"],
+  "生成参数": ["生成引數", "Generation settings"],
+  "生成声音": ["生成聲音", "Generate voice"],
+  "生成失败": ["生成失敗", "Generation failed"],
+  "生成失败：{0}": ["生成失敗：{0}", "Generation failed. {0}"],
+  "生成完成": ["生成完成", "Generated"],
+  "生成方式": ["生成方式", "Mode"],
+  "生成活跃度": ["生成活躍度", "Generation activity"],
+  "生成活跃热力图，方向键移动": [
+    "生成活躍熱力圖，方向鍵移動",
+    "Generation activity. Navigate with arrow keys."
+  ],
+  "生成片段视频用的模型": ["生成片段影片用的模型", "Video model for clips"],
+  "生成独立的人声和伴奏音轨，原音频保留在节点历史中。": [
+    "生成獨立的人聲和伴奏音軌，原音訊保留在節點歷史中。",
+    "Separate vocals and backing track. The original stays in node history."
+  ],
+  "生成结果": ["生成結果", "Results"],
+  "生成结果不好": ["生成結果不好", "Poor output"],
+  "生成结算": ["生成結算", "Generation charge"],
+  "生成缺的、失败的和已过期的故事板（已可用 {0}/{1}）": [
+    "生成缺的、失敗的和已過期的故事板（已可用 {0}/{1}）",
+    "Generate missing, failed and outdated storyboards ({0}/{1} ready)"
+  ],
+  "生成脚本": ["生成指令碼", "Generate script"],
+  "生成视频": ["生成影片", "Generate video"],
+  "生成角色图": ["生成角色圖", "Generate character art"],
+  "生成角色形象图，并按音色描述生成声音": [
+    "生成角色形象圖，並按音色描述生成聲音",
+    "Generate character art and a voice from the description"
+  ],
+  "生成超时": ["生成超時", "Generation timed out"],
+  "生成（含音色）": ["生成（含音色）", "Generate with voice"],
+  "生活": ["生活", "Slice of life"],
+  "用于规范链接和分享，不改变 7Code 登录的可信站点。": [
+    "用於規範連結和分享，不改變 7Code 登入的可信網站。",
+    "Used for canonical and share links. This does not change trusted sites for 7Code sign-in."
+  ],
+  "用作参考": ["用作參考", "Use as reference"],
+  "用作参考（图片、视频、音频都可以）": [
+    "用作參考（圖片、影片、音訊都可以）",
+    "Use as reference (image, video or audio)"
+  ],
+  "用同样的设置再生成一次，作为新记录追加": [
+    "用同樣的設定再生成一次，作為新記錄追加",
+    "Generate another result with the same settings"
+  ],
+  "用户名": ["使用者名稱", "Username"],
+  "用户名已被占用": ["使用者名稱已被佔用", "Username taken"],
+  "用户名或密码错误": ["使用者名稱或密碼錯誤", "Incorrect username or password"],
+  "用户名或邮箱": ["使用者名稱或郵箱", "Username or email"],
+  "用户名是登录凭据，不能修改": [
+    "使用者名稱是登入憑據，不能修改",
+    "Your username is used to sign in and cannot be changed."
+  ],
+  "用户名最多 64 个字符": ["使用者名稱最多 64 個字元", "Use up to 64 characters"],
+  "用户名至少 3 个字符": ["使用者名稱至少 3 個字元", "Use at least 3 characters"],
+  "用户名，3 到 64 个字符": ["使用者名稱，3 到 64 個字元", "Username, 3–64 characters"],
+  "用户已有的明暗偏好优先。": [
+    "使用者已有的明暗偏好優先。",
+    "Personal theme preferences take priority."
+  ],
+  "用户码不对或已过期，请在命令行重新执行登录。": [
+    "使用者碼不對或已過期，請在命令列重新執行登入。",
+    "Invalid or expired code. Sign in again from the terminal."
+  ],
+  "用接收方的注册邮箱共享这张画布。": [
+    "用接收方的註冊郵箱共享這張畫布。",
+    "Share this canvas using the recipient’s registered email."
+  ],
+  "用接收方的注册邮箱共享这部短剧。": [
+    "用接收方的註冊郵箱共享這部短劇。",
+    "Share this series using the recipient’s registered email."
+  ],
+  "用逗号分隔": ["用逗號分隔", "Separate with commas"],
+  "申请删除": ["申請刪除", "Request deletion"],
+  "申请已失效": ["申請已失效", "Request expired"],
+  "申请生成": ["申請生成", "Request generation"],
+  "男孩": ["男孩", "Boy"],
+  "男性": ["男性", "Male"],
+  "男生": ["男生", "Male"],
+  "画外音 / 内心独白": ["畫外音 / 內心獨白", "Voice-over or internal monologue"],
+  "画布": ["畫布", "Canvas"],
+  "画布 CLI": ["畫布 CLI", "Canvas CLI"],
+  "画布上还没有素材": ["畫布上還沒有素材", "No assets on canvas"],
+  "画布不可访问，请确认共享权限。": [
+    "畫布不可訪問，請確認共享許可權。",
+    "Check canvas sharing permissions."
+  ],
+  "画布不存在或无法加载": ["畫布不存在或無法載入", "Canvas missing or unavailable"],
+  "画布中 · 选中后自动连线": ["畫布中 · 選中後自動連線", "Canvas · Select to connect"],
+  "画布中可引用 · 选中后自动连线": [
+    "畫布中可引用 · 選中後自動連線",
+    "Available on canvas · Select to connect"
+  ],
+  "画布信息缺失，请刷新页面重试": [
+    "畫布資訊缺失，請重新整理頁面重試",
+    "Missing canvas info. Refresh and try again."
+  ],
+  "画布列表加载失败": ["畫布列表載入失敗", "Failed to load canvases"],
+  "画布名称": ["畫布名稱", "Canvas name"],
+  "画布密码": ["畫布密碼", "Canvas password"],
+  "画布工具": ["畫布工具", "Canvas tools"],
+  "画布已在别处修改": ["畫布已在別處修改", "Canvas changed elsewhere"],
+  "画布已更新，请重新比较草稿": [
+    "畫布已更新，請重新比較草稿",
+    "Canvas updated. Compare the draft again."
+  ],
+  "画布布局已变化，可再次整理": [
+    "畫布佈局已變化，可再次整理",
+    "Layout changed. Tidy again if needed."
+  ],
+  "画布底纹的样式": ["畫布底紋的樣式", "Canvas pattern"],
+  "画布改动": ["畫布改動", "Canvas changes"],
+  "画布改错了": ["畫布改錯了", "Incorrect canvas changes"],
+  "画布版本或成员范围已变化，请核对更新后的影响并重新确认。": [
+    "畫布版本或成員範圍已變化，請核對更新後的影響並重新確認。",
+    "Canvas version or members changed. Review and confirm again."
+  ],
+  "画布素材": ["畫布素材", "Canvas assets"],
+  "画布背景": ["畫布背景", "Background"],
+  "画布菜单": ["畫布選單", "Canvas menu"],
+  "画布设置": ["畫布設定", "Canvas settings"],
+  "画布读写与节点编辑，带版本保护": [
+    "畫布讀寫與節點編輯，帶版本保護",
+    "Read and edit canvases and nodes with version checks"
+  ],
+  "画布里没有未分类的{0}": ["畫布裡沒有未分類的{0}", "No uncategorized {0} on canvas"],
+  "画布里没有能接进来的素材": ["畫布裡沒有能接進來的素材", "No compatible assets on canvas"],
+  "画布里的节点和连线会一起删除，删除后无法恢复。": [
+    "畫布裡的節點和連線會一起刪除，刪除後無法恢復。",
+    "The canvas, nodes and connections will be permanently deleted."
+  ],
+  "画布里还没有可用的": ["畫布裡還沒有可用的", "No compatible assets on canvas"],
+  "画布里还没有能引用的素材": ["畫布裡還沒有能引用的素材", "No assets to reference yet"],
+  "画幅": ["畫幅", "Aspect ratio"],
+  "画笔": ["畫筆", "Brush"],
+  "画质": ["畫質", "Quality"],
+  "画面": ["畫面", "Visuals"],
+  "留空时显示为 {0}": ["留空時顯示為 {0}", "Defaults to {0}"],
+  "登录": ["登入", "Sign in"],
+  "登录中...": ["登入中...", "Signing in…"],
+  "登录宣传语": ["登入宣傳語", "Sign-in tagline"],
+  "登录已失效，请重新登录": ["登入已失效，請重新登入", "Session expired. Sign in again."],
+  "登录态保存在": ["登入態儲存在", "Session stored in "],
+  "登录或注册": ["登入或註冊", "Sign in or sign up"],
+  "登录页": ["登入頁", "Sign-in page"],
+  "登录（当前站点": ["登入（當前網站", "Sign in (current site"],
+  "相关内容已经变化，请重新比较后确认。": [
+    "相關內容已經變化，請重新比較後確認。",
+    "Content changed. Compare again before confirming."
+  ],
+  "看原片这一镜": ["看原片這一鏡", "View original shot"],
+  "看向": ["看向", "Look at"],
+  "真人": ["真人", "Live action"],
+  "真人名称": ["真人名稱", "Name"],
+  "真人库": ["真人庫", "People"],
+  "真人库是空的": ["真人庫是空的", "No people yet"],
+  "真人的图片与备案状态": ["真人的圖片與備案狀態", "Photos and registration"],
+  "真实质感特写": ["真實質感特寫", "Realistic close-up"],
+  "知道了": ["知道了", "Got it"],
+  "短剧": ["短劇", "Drama"],
+  "短剧列表加载失败": ["短劇列表載入失敗", "Could not load series"],
+  "短剧加载失败": ["短劇載入失敗", "Could not load series"],
+  "短剧助手": ["短劇助手", "Drama assistant"],
+  "短剧工作室": ["短劇工作室", "Drama studio"],
+  "短剧改动保存后即可创建画布。": [
+    "短劇改動儲存後即可建立畫布。",
+    "Save series changes before creating a canvas."
+  ],
+  "研读与规划约": ["研讀與規劃約", "Reading and planning cost about "],
+  "研读剧本": ["研讀劇本", "Read script"],
+  "确定": ["確定", "OK"],
+  "确认": ["確認", "Confirm"],
+  "确认中": ["確認中", "Confirming"],
+  "确认修剪": ["確認修剪", "Trim"],
+  "确认关闭协作": ["確認關閉協作", "Disable collaboration"],
+  "确认分离": ["確認分離", "Separate"],
+  "确认分离 · 预计 {0} 积分": ["確認分離 · 預計 {0} 積分", "Separate · About {0} credits"],
+  "确认切分 ·": ["確認切分 ·", "Split ·"],
+  "确认删除": ["確認刪除", "Delete"],
+  "确认删除「{0}」": ["確認刪除「{0}」", "Confirm deletion of “{0}”"],
+  "确认删除并使引用失效": ["確認刪除並使引用失效", "Delete and invalidate references"],
+  "确认删除音色并查看受影响的引用位置": [
+    "確認刪除音色並檢視受影響的引用位置",
+    "Review references and confirm deletion"
+  ],
+  "确认另存": ["確認另存", "Save as"],
+  "确认后，命令行会以你的身份访问画布与生成任务": [
+    "確認後，命令列會以你的身份訪問畫布與生成任務",
+    "Approval lets the CLI access canvases and generation tasks on your behalf."
+  ],
+  "确认密码": ["確認密碼", "Confirm password"],
+  "确认开启协作": ["確認開啟協作", "Enable collaboration"],
+  "确认开启自动兑换": ["確認開啟自動兌換", "Enable auto exchange"],
+  "确认归档": ["確認歸檔", "Archive"],
+  "确认扣除 {0} {1}": ["確認扣除 {0} {1}", "Confirm charge of {0} {1}"],
+  "确认批量备案": ["確認批次備案", "Confirm batch registration"],
+  "确认接管": ["確認接管", "Confirm takeover"],
+  "确认提交结果": ["確認提交結果", "Confirm result"],
+  "确认新密码": ["確認新密碼", "Confirm new password"],
+  "确认移除": ["確認移除", "Remove"],
+  "确认绑定": ["確認綁定", "Link account"],
+  "确认绑定当前画布账号。请在一分钟内输入画布密码，绑定后可使用 7Code 登录。": [
+    "確認繫結當前畫布帳號。請在一分鐘內輸入畫布密碼，繫結後可使用 7Code 登入。",
+    "Enter your canvas password within one minute to link this account and sign in with 7Code."
+  ],
+  "确认转移": ["確認轉移", "Confirm transfer"],
+  "确认转移所有权": ["確認轉移所有權", "Confirm ownership transfer"],
+  "确认重置": ["確認重置", "Reset password"],
+  "神话": ["神話", "Mythology"],
+  "禁用说法": ["禁用說法", "Banned claims"],
+  "禁用说法（每行一条）": ["禁用說法（每行一條）", "Banned claims (one per line)"],
+  "科幻": ["科幻", "Sci-fi"],
+  "秒": ["秒", "s"],
+  "秒 / 集": ["秒 / 集", "s / episode"],
+  "积分": ["積分", "Credits"],
+  "积分 ·": ["積分 ·", "credits ·"],
+  "积分不足，无法生成": ["積分不足，無法生成", "Insufficient credits for generation"],
+  "积分不足：本次约需 {0}，当前可用 {1}": [
+    "積分不足：本次約需 {0}，當前可用 {1}",
+    "Insufficient credits. About {0} needed, {1} available."
+  ],
+  "积分不退回": ["積分不退回", "No credit refund"],
+  "积分即时到账、长期有效": ["積分即時到賬、長期有效", "Instant credits with no expiration"],
+  "积分商城": ["積分商城", "Credit store"],
+  "积分已退回": ["積分已退回", "Credits refunded"],
+  "积分流水": ["積分流水", "Credit history"],
+  "积分流水加载失败": ["積分流水載入失敗", "Could not load credit history"],
+  "积分消耗": ["積分消耗", "Credits used"],
+  "积分起": ["積分起", "credits and up"],
+  "积分长期有效 · 支付成功即时到账 · 不支持退款": [
+    "積分長期有效 · 支付成功即時到賬 · 不支援退款",
+    "Credits never expire · Instant after payment · Non-refundable"
+  ],
+  "移动": ["移動", "Move"],
+  "移动到": ["移動到", "Move to"],
+  "移动到…": ["移動到…", "Move to…"],
+  "移动框（方向键微调，框始终包住原图）": [
+    "移動框（方向鍵微調，框始終包住原圖）",
+    "Move frame with arrow keys. Keep the original inside."
+  ],
+  "移动（1）": ["移動（1）", "Move (1)"],
+  "移除": ["移除", "Remove"],
+  "移除 {0}": ["移除 {0}", "Remove {0}"],
+  "移除{0}": ["移除{0}", "Remove {0}"],
+  "移除别名": ["移除別名", "Remove alias"],
+  "移除后显示首字母头像，可以随时重新上传。": [
+    "移除後顯示首字母頭像，可以隨時重新上傳。",
+    "Your initials will appear until you upload a new avatar."
+  ],
+  "移除头像": ["移除頭像", "Remove avatar"],
+  "移除头像？": ["移除頭像？", "Remove avatar?"],
+  "移除成员": ["移除成員", "Remove member"],
+  "移除真人": ["移除真人", "Remove person"],
+  "移除第 {0} 张商品图": ["移除第 {0} 張商品圖", "Remove product image {0}"],
+  "移除素材": ["移除素材", "Remove asset"],
+  "移除补充图": ["移除補充圖", "Remove extra image"],
+  "移除这份素材": ["移除這份素材", "Remove asset"],
+  "空画布时顶部那条快捷键提示": ["空畫布時頂部那條快捷鍵提示", "Show shortcuts on an empty canvas"],
+  "空镜": ["空鏡", "Cutaway"],
+  "空间航拍": ["空間航拍", "Aerial shots"],
+  "立即支付": ["立即支付", "Pay now"],
+  "立即生成": ["立即生成", "Generate now"],
+  "立方体": ["立方體", "Cube"],
+  "竖直升高，同时保持看向目标": ["豎直升高，同時保持看向目標", "Rise while tracking target"],
+  "竖直降低（不低于 0.2 米），保持看向目标": [
+    "豎直降低（不低於 0.2 米），保持看向目標",
+    "Lower to at least 0.2 m while tracking target"
+  ],
+  "站点名称": ["網站名稱", "Site name"],
+  "站点地址": ["網站網址", "Site URL"],
+  "站点简介": ["網站簡介", "Site description"],
+  "站点设置": ["網站設定", "Site settings"],
+  "站点设置已保存": ["網站設定已儲存", "Site settings saved"],
+  "站立": ["站立", "Standing"],
+  "第": ["第", "Ep. "],
+  "第 {0} {1}": ["第 {0} {1}", "{0} {1}"],
+  "第 {0} 张图的真人名称": ["第 {0} 張圖的真人名稱", "Person in image {0}"],
+  "第 {0} 条横线": ["第 {0} 條橫線", "Horizontal line {0}"],
+  "第 {0} 条竖线": ["第 {0} 條豎線", "Vertical line {0}"],
+  "第 {0} 条，共 {1} 条": ["第 {0} 條，共 {1} 條", "{0} of {1}"],
+  "第 {0} 版": ["第 {0} 版", "Version {0}"],
+  "第 {0} 等 {1} 集": ["第 {0} 等 {1} 集", "{1} episodes starting at {0}"],
+  "第 {0} 轮 · 素材与成片": ["第 {0} 輪 · 素材與成片", "Round {0} · Assets and videos"],
+  "第 {0} 镜分镜图": ["第 {0} 鏡分鏡圖", "Storyboard for shot {0}"],
+  "第 {0} 镜没能开始生成：{1}": ["第 {0} 鏡沒能開始生成：{1}", "Could not start shot {0}. {1}"],
+  "第 {0} 镜的动作和走位": ["第 {0} 鏡的動作和走位", "Shot {0} action and blocking"],
+  "第 {0} 镜的对白": ["第 {0} 鏡的對白", "Shot {0} dialogue"],
+  "第 {0} 镜的操作": ["第 {0} 鏡的操作", "Shot {0} actions"],
+  "第 {0} 镜的画面描述": ["第 {0} 鏡的畫面描述", "Shot {0} description"],
+  "第 {0} 集": ["第 {0} 集", "Episode {0}"],
+  "第 {0} 集 {1}": ["第 {0} 集 {1}", "Episode {0} {1}"],
+  "第 {0} 集 · {1}": ["第 {0} 集 · {1}", "Episode {0} · {1}"],
+  "第 {0} 集 片段 {1}": ["第 {0} 集 片段 {1}", "Episode {0} · Clip {1}"],
+  "第 {0} 集在别处被修改过，已加载最新内容，你的改动没有保存": [
+    "第 {0} 集在別處被修改過，已載入最新內容，你的改動沒有儲存",
+    "Episode {0} changed elsewhere. Latest version loaded. Your changes were not saved."
+  ],
+  "第 {0} 集的资产还在拆解": ["第 {0} 集的資產還在拆解", "Analyzing assets for episode {0}"],
+  "第 {0} 集还没有分镜": ["第 {0} 集還沒有分鏡", "No storyboard for episode {0} yet"],
+  "第 {0} 页": ["第 {0} 頁", "Page {0}"],
+  "第 {0}–{1} {2}": ["第 {0}–{1} {2}", "{0}–{1} {2}"],
+  "第 {0}–{1} 集": ["第 {0}–{1} 集", "Episodes {0}–{1}"],
+  "第一秒，就让人入戏。": ["第一秒，就讓人入戲。", "Hook them from the first second."],
+  "第三方品牌": ["第三方品牌", "Third-party brands"],
+  "第几条成片": ["第幾條成片", "Video number"],
+  "等待": ["等待", "Waiting"],
+  "等待上传": ["等待上傳", "Waiting to upload"],
+  "等待中": ["等待中", "Waiting"],
+  "等待参考上传完成": ["等待參考上傳完成", "Wait for references to finish uploading"],
+  "等待超时": ["等待超時", "Wait timed out"],
+  "筛选": ["篩選", "Filter"],
+  "筛选图片": ["篩選圖片", "Filter images"],
+  "管理{0}的权限": ["管理{0}的許可權", "Manage permissions for {0}"],
+  "管理后台": ["管理後台", "Admin"],
+  "管理员": ["管理員", "Administrator"],
+  "管理员尚未配置 Agent 模型": ["管理員尚未配置 Agent 模型", "No agent model configured"],
+  "管理员尚未配置虚拟人像库": ["管理員尚未配置虛擬人像庫", "No virtual face library configured"],
+  "管理员调整": ["管理員調整", "Admin adjustment"],
+  "类型": ["型別", "Type"],
+  "粗细": ["粗細", "Width"],
+  "粘贴剧本或小说正文": ["貼上劇本或小說正文", "Paste your script or novel"],
+  "粘贴正文": ["貼上正文", "Paste script"],
+  "系统设置": ["系統設定", "System settings"],
+  "系统错误": ["系統錯誤", "System error"],
+  "素材": ["素材", "Assets"],
+  "素材 #{0}": ["素材 #{0}", "Asset #{0}"],
+  "素材不可用": ["素材不可用", "Asset unavailable"],
+  "素材与属性": ["素材與屬性", "Assets and properties"],
+  "素材与成片": ["素材與成片", "Assets and videos"],
+  "素材名称": ["素材名稱", "Asset name"],
+  "素材名称（可选）": ["素材名稱（可選）", "Asset name (optional)"],
+  "素材已失效": ["素材已失效", "Asset expired"],
+  "素材库": ["素材庫", "Library"],
+  "素材库替换": ["素材庫替換", "Replace from library"],
+  "素材模型": ["素材模型", "Asset model"],
+  "素材读取失败，可能已被删除": ["素材讀取失敗，可能已被刪除", "Asset unavailable or deleted"],
+  "素材读取失败，请重试": ["素材讀取失敗，請重試", "Failed to load assets. Try again."],
+  "素材还在上传": ["素材還在上傳", "Assets are still uploading"],
+  "累计消耗积分": ["累計消耗積分", "Total credits spent"],
+  "累计生成": ["累計生成", "Generations"],
+  "约": ["約", "About"],
+  "纯音频": ["純音訊", "Audio only"],
+  "纵向位置": ["縱向位置", "Vertical position"],
+  "纵向排列": ["縱向排列", "Arrange vertically"],
+  "线条": ["線條", "Lines"],
+  "组 ·": ["組 ·", "groups ·"],
+  "组名": ["組名", "Group name"],
+  "绑定 7Code 账号，使用余额兑换积分": [
+    "繫結 7Code 帳號，使用餘額兌換積分",
+    "Link your 7Code account to exchange your balance for credits"
+  ],
+  "绑定已有": ["繫結已有", "Link existing"],
+  "结束": ["結束", "End"],
+  "结束跟随": ["結束跟隨", "Stop following"],
+  "结束集": ["結束集", "Last episode"],
+  "结构、节奏、钩子照参考片，只换成你的商品和卖点": [
+    "結構、節奏、鉤子照參考片，只換成你的商品和賣點",
+    "Follow the reference structure, pacing and hook with your product and selling points."
+  ],
+  "结构化输出与退出码": ["結構化輸出與退出碼", "Structured output and exit codes"],
+  "结构化输出，脚本与 Agent 直接解析": [
+    "結構化輸出，指令碼與 Agent 直接解析",
+    "Structured output for scripts and agents"
+  ],
+  "结构变更": ["結構變更", "Structure changes"],
+  "结果待确认": ["結果待確認", "Awaiting confirmation"],
+  "绕目标水平旋转，每 0.5 秒烘焙一帧": [
+    "繞目標水平旋轉，每 0.5 秒烘焙一幀",
+    "Orbit horizontally with a keyframe every 0.5 s"
+  ],
+  "绘画": ["繪畫", "Painting"],
+  "给": ["給", "for"],
+  "给还没有分镜图的镜头生成，已有图和正在生成的不动，会消耗积分。": [
+    "給還沒有分鏡圖的鏡頭生成，已有圖和正在生成的不動，會消耗積分。",
+    "Spend credits on missing images only. Existing and active shots are skipped."
+  ],
+  "给这段对话起个好认的名字，最多": [
+    "給這段對話起個好認的名字，最多",
+    "Enter a memorable name, up to "
+  ],
+  "统计加载失败": ["統計載入失敗", "Could not load statistics"],
+  "统计周期": ["統計週期", "Period"],
+  "继续": ["繼續", "Continue"],
+  "继续充值": ["繼續充值", "Top up again"],
+  "继续切换": ["繼續切換", "Continue"],
+  "继续制作第": ["繼續製作第", "Continue episode "],
+  "继续提交": ["繼續提交", "Continue"],
+  "继续查看画布": ["繼續檢視畫布", "Continue viewing"],
+  "继续生成": ["繼續生成", "Continue"],
+  "继续的话会再给一轮步数": ["繼續的話會再給一輪步數", "Continue to allow another set of steps."],
+  "继续编辑": ["繼續編輯", "Continue editing"],
+  "继续规划": ["繼續規劃", "Continue planning"],
+  "继续规划后面的章节": ["繼續規劃後面的章節", "Plan further chapters"],
+  "继续连播": ["繼續連播", "Resume autoplay"],
+  "编码中": ["編碼中", "Encoding"],
+  "编辑": ["編輯", "Edit"],
+  "编辑 {0}": ["編輯 {0}", "Edit {0}"],
+  "编辑 {0} 的提示词": ["編輯 {0} 的提示詞", "Edit prompt for {0}"],
+  "编辑 {0} 的角色详情与音色": ["編輯 {0} 的角色詳情與音色", "Edit character and voice for {0}"],
+  "编辑{0}": ["編輯{0}", "Edit {0}"],
+  "编辑分镜": ["編輯分鏡", "Edit storyboard"],
+  "编辑商品事实卡": ["編輯商品事實卡", "Edit product brief"],
+  "编辑商品信息": ["編輯商品資訊", "Edit product info"],
+  "编辑商品图与模特": ["編輯商品圖與模特", "Edit product and model photos"],
+  "编辑头像": ["編輯頭像", "Edit avatar"],
+  "编辑提示词": ["編輯提示詞", "Edit prompt"],
+  "编辑文稿": ["編輯文稿", "Edit script"],
+  "编辑角色卡": ["編輯角色卡", "Edit character card"],
+  "编辑角色卡（双击节点也可以）": [
+    "編輯角色卡（雙擊節點也可以）",
+    "Edit character card or double-click the node"
+  ],
+  "编辑资料": ["編輯資料", "Edit profile"],
+  "缩小": ["縮小", "Zoom out"],
+  "缩放": ["縮放", "Zoom"],
+  "缩放到 100%": ["縮放到 100%", "Zoom to 100%"],
+  "缩放时间线": ["縮放時間線", "Zoom timeline"],
+  "缩放画布": ["縮放畫布", "Zoom"],
+  "网格排列": ["網格排列", "Grid layout"],
+  "网络异常，提交没有成功，请重试": [
+    "網路異常，提交沒有成功，請重試",
+    "Network error. Retry submission."
+  ],
+  "网络异常，请检查后端服务": ["網路異常，請檢查後端服務", "Connection failed. Check the server."],
+  "老年": ["老年", "Older adult"],
+  "聊天记录没有变：上面的消息都还在。只是 Agent 读到的上下文里，较早的部分换成了一份摘要（要点、已完成的事、节点和任务信息都保留）。": [
+    "聊天記錄沒有變：上面的訊息都還在。只是 Agent 讀到的上下文裡，較早的部分換成了一份摘要（要點、已完成的事、節點和任務資訊都保留）。",
+    "Your chat history is intact. The agent sees a summary of earlier messages, including key points, completed work, nodes and tasks."
+  ],
+  "聚焦选中（F）": ["聚焦選中（F）", "Focus selection (F)"],
+  "背书无依据": ["背書無依據", "Unsubstantiated claim"],
+  "背景网格": ["背景網格", "Grid"],
+  "背景颜色": ["背景顏色", "Background"],
+  "能看图 · 能看视频": ["能看圖 · 能看影片", "Understands images and video"],
+  "能看图；拆参考片时改用能看视频的模型": [
+    "能看圖；拆參考片時改用能看影片的模型",
+    "Understands images. Video analysis uses a separate model."
+  ],
+  "脚本": ["指令碼", "Script"],
+  "脚本、分镜描述": ["指令碼、分鏡描述", "Scripts and shot descriptions"],
+  "脚本与 Agent 调用": ["指令碼與 Agent 呼叫", "Scripts and agents"],
+  "脚本和轮次会删除，已出的成片保留在资产里。": [
+    "指令碼和輪次會刪除，已出的成片保留在資產裡。",
+    "Scripts and rounds will be deleted. Finished videos stay in Assets."
+  ],
+  "脚本已修改，提示词未同步": ["指令碼已修改，提示詞未同步", "Script changed. Prompt out of sync."],
+  "自动": ["自動", "Auto"],
+  "自动份数": ["自動份數", "Auto count"],
+  "自动兑换 ·": ["自動兌換 ·", "Auto exchange ·"],
+  "自动兑换已关闭": ["自動兌換已關閉", "Auto exchange disabled"],
+  "自动兑换已开启": ["自動兌換已開啟", "Auto exchange enabled"],
+  "自动刷新": ["自動重新整理", "Auto refresh"],
+  "自动刷新 · {0} 秒": ["自動重新整理 · {0} 秒", "Auto refresh · {0}s"],
+  "自动刷新设置": ["自動重新整理設定", "Auto refresh settings"],
+  "自动刷新间隔（秒）": ["自動重新整理間隔（秒）", "Refresh interval (seconds)"],
+  "自动选择": ["自動選擇", "Auto-select"],
+  "自定义": ["自定義", "Custom"],
+  "自定义单集时长（秒）": ["自定義單集時長（秒）", "Episode length in seconds"],
+  "自定义时长": ["自定義時長", "Custom duration"],
+  "自定义模型": ["自定義模型", "Custom models"],
+  "自定义颜色": ["自定義顏色", "Custom color"],
+  "自己写": ["自己寫", "Write your own"],
+  "至少 8 位": ["至少 8 位", "At least 8 characters"],
+  "至少选一集": ["至少選一集", "Choose at least one episode"],
+  "至少选中 2 个节点才能打组": ["至少選中 2 個節點才能打組", "Select at least two nodes to group."],
+  "节点": ["節點", "Node"],
+  "节点 ·": ["節點 ·", "nodes ·"],
+  "节点名称": ["節點名稱", "Node name"],
+  "节点或连线": ["節點或連線", "Nodes or links"],
+  "节点组": ["節點組", "Node group"],
+  "节点评论": ["節點評論", "Node comments"],
+  "节点评论列表": ["節點評論列表", "Node comments"],
+  "营销": ["營銷", "Marketing"],
+  "营销工作室": ["營銷工作室", "Marketing studio"],
+  "营销片不存在或加载失败": ["營銷片不存在或載入失敗", "Marketing video missing or unavailable"],
+  "营销片列表加载失败": ["營銷片列表載入失敗", "Could not load marketing videos"],
+  "蓝紫": ["藍紫", "Violet"],
+  "薄荷绿": ["薄荷綠", "Mint"],
+  "行内代码": ["行內程式碼", "Inline code"],
+  "行走": ["行走", "Walking"],
+  "行，": ["行，", "line,"],
+  "补充图": ["補充圖", "Extra image"],
+  "补充图 {0}": ["補充圖 {0}", "Extra image {0}"],
+  "补充图最多 {0} 张": ["補充圖最多 {0} 張", "Up to {0} extra images"],
+  "补充要求，Agent 会在下一步看到": [
+    "補充要求，Agent 會在下一步看到",
+    "Add instructions for the next step"
+  ],
+  "补充说明": ["補充說明", "Details"],
+  "裁剪头像": ["裁剪頭像", "Crop avatar"],
+  "裁掉播放头右侧": ["裁掉播放頭右側", "Trim after playhead"],
+  "裁掉播放头左侧": ["裁掉播放頭左側", "Trim before playhead"],
+  "装好后有两个等价的命令名：": [
+    "裝好後有兩個等價的命令名：",
+    "Both command names work after installation."
+  ],
+  "覆盖": ["覆蓋", "Overwrite"],
+  "覆盖手改的转写稿？": ["覆蓋手改的轉寫稿？", "Overwrite your edited version?"],
+  "规划到第": ["規劃到第", "Plan through ep. "],
+  "规划到第 {0} {1}": ["規劃到第 {0} {1}", "Plan through {0} {1}"],
+  "规划到第几{0}": ["規劃到第幾{0}", "Plan through which {0}?"],
+  "规划范围": ["規劃範圍", "Planning range"],
+  "规则说明": ["規則說明", "Rules"],
+  "视图": ["檢視", "View"],
+  "视角": ["視角", "View"],
+  "视频": ["影片", "Video"],
+  "视频修剪": ["影片修剪", "Trim video"],
+  "视频加载中": ["影片載入中", "Loading video"],
+  "视频已经不在画布上，帧没有保存": [
+    "影片已經不在畫布上，幀沒有儲存",
+    "Video removed from canvas. Frame was not saved."
+  ],
+  "视频提示词": ["影片提示詞", "Video prompt"],
+  "视频无法播放": ["影片無法播放", "Cannot play video"],
+  "视频时长和这一行的时长不一样": [
+    "影片時長和這一行的時長不一樣",
+    "Video length differs from this row."
+  ],
+  "视频模型": ["影片模型", "Video model"],
+  "视频生成": ["影片生成", "Video generation"],
+  "视频节点": ["影片節點", "Video node"],
+  "角度": ["角度", "Angle"],
+  "角色": ["角色", "Characters"],
+  "角色、场景与道具": ["角色、場景與道具", "Characters, scenes and props"],
+  "角色动作、走位、朝向": ["角色動作、走位、朝向", "Character action, blocking and direction"],
+  "角色卡": ["角色卡", "Character card"],
+  "角色卡声音未生效": ["角色卡聲音未生效", "Character voice inactive"],
+  "角色卡节点": ["角色卡節點", "Character card"],
+  "角色卡详情": ["角色卡詳情", "Character details"],
+  "角色名称": ["角色名稱", "Character name"],
+  "角色图、关键帧、参考图": ["角色圖、關鍵幀、參考圖", "Character art, keyframes and references"],
+  "角色图待生成": ["角色圖待生成", "Character art pending"],
+  "角色当前形象已变化或正在更新，请回到角色卡核对。": [
+    "角色當前形象已變化或正在更新，請回到角色卡核對。",
+    "Current look changed or is updating. Check the character card."
+  ],
+  "角色行后面没有台词": ["角色行後面沒有臺詞", "Missing dialogue after character"],
+  "角色行没有选人物": ["角色行沒有選人物", "Select a character for this line"],
+  "角色详情与音色": ["角色詳情與音色", "Character and voice"],
+  "角色音色": ["角色音色", "Character voices"],
+  "解冻退回": ["解凍退回", "Released hold"],
+  "解散这个组，节点原地保留": ["解散這個組，節點原地保留", "Ungroup and keep nodes in place"],
+  "解析范围": ["解析範圍", "Analysis range"],
+  "解组": ["解組", "Ungroup"],
+  "解锁": ["解鎖", "Unlock"],
+  "计划已完成（": ["計劃已完成（", "Plan complete ("],
+  "计算依据": ["計算依據", "Calculation"],
+  "订单号": ["訂單號", "Order number"],
+  "订单已关闭": ["訂單已關閉", "Order closed"],
+  "订单确认中": ["訂單確認中", "Confirming order"],
+  "让助手帮你改剧本、资产和分镜": [
+    "讓助手幫你改劇本、資產和分鏡",
+    "Get help with scripts, assets and shots"
+  ],
+  "记录关键帧": ["記錄關鍵幀", "Record keyframe"],
+  "设为主图": ["設為主圖", "Set as main image"],
+  "设为封面": ["設為封面", "Set as cover"],
+  "设为当前形象": ["設為當前形象", "Set as current look"],
+  "设为当前音频": ["設為當前音訊", "Use as current audio"],
+  "设为角色当前形象": ["設為角色當前形象", "Use as current look"],
+  "设为音色": ["設為音色", "Set as voice"],
+  "设备（自报）": ["裝置（自報）", "Device (self-reported)"],
+  "设置": ["設定", "Settings"],
+  "设置分类": ["設定分類", "Categories"],
+  "设置模型可用于哪些节点": ["設定模型可用於哪些節點", "Choose compatible nodes"],
+  "评论内容": ["評論內容", "Comment"],
+  "评论暂时无法加载。": ["評論暫時無法載入。", "Cannot load comments."],
+  "评论未发送。": ["評論未傳送。", "Comment not sent."],
+  "试听": ["試聽", "Listen"],
+  "试听{0}": ["試聽{0}", "Listen to {0}"],
+  "试听声音{0}": ["試聽聲音{0}", "Listen to {0}"],
+  "该内容已不存在": ["該內容已不存在", "This content no longer exists."],
+  "该对象当前已不在画布上。": ["該物件當前已不在畫布上。", "Object no longer on canvas."],
+  "该模型暂不可用，换一个模型试试": [
+    "該模型暫不可用，換一個模型試試",
+    "Model unavailable. Try another."
+  ],
+  "该片段的属性已在别处修改，预览仍显示你的草稿。": [
+    "該片段的屬性已在別處修改，預覽仍顯示你的草稿。",
+    "Clip changed elsewhere. Your draft is still in preview."
+  ],
+  "该短剧还没有分集。": ["該短劇還沒有分集。", "No episodes yet."],
+  "该类型暂无消耗": ["該型別暫無消耗", "No usage for this type"],
+  "该视频没有声音": ["該影片沒有聲音", "This video has no sound."],
+  "该邮箱已注册": ["該郵箱已註冊", "Email already registered"],
+  "详情": ["詳情", "Details"],
+  "语言": ["語言", "Language"],
+  "请 {0} 后再试": ["請 {0} 後再試", "Try again in {0}"],
+  "请使用": ["請使用", "Use"],
+  "请先保存修改并处理冲突。": [
+    "請先儲存修改並處理衝突。",
+    "Save changes and resolve conflicts first."
+  ],
+  "请先同步修改并处理冲突。": [
+    "請先同步修改並處理衝突。",
+    "Sync changes and resolve conflicts first."
+  ],
+  "请先处理未同步的编辑，再发起生成": [
+    "請先處理未同步的編輯，再發起生成",
+    "Resolve unsynced edits before generating."
+  ],
+  "请先登录": ["請先登入", "Sign in first"],
+  "请先选择一档积分": ["請先選擇一檔積分", "Select a credit package"],
+  "请再次输入密码": ["請再次輸入密碼", "Re-enter password"],
+  "请另一个标签页存盘并让出编辑权": [
+    "請另一個標籤頁存檔並讓出編輯權",
+    "Ask the other tab to save and release editing"
+  ],
+  "请回到原来的页面查看充值结果；如果已经付款，积分会在确认后自动到账。": [
+    "請回到原來的頁面檢視充值結果；如果已經付款，積分會在確認後自動到賬。",
+    "Return to the original page to check your top-up. If you paid, credits will be added after confirmation."
+  ],
+  "请在命令行重新执行登录。": ["請在命令列重新執行登入。", "Run the login command again."],
+  "请填写 HTTPS 站点地址，不包含路径": [
+    "請填寫 HTTPS 網站地址，不包含路徑",
+    "Enter the HTTPS site URL without a path"
+  ],
+  "请填写提示词": ["請填寫提示詞", "Enter a prompt"],
+  "请填写站点名称": ["請填寫網站名稱", "Enter a site name"],
+  "请求失败": ["請求失敗", "Request failed"],
+  "请求头：": ["請求頭：", "Headers"],
+  "请求超时": ["請求逾時", "Request timed out"],
+  "请稍候…": ["請稍候…", "Please wait…"],
+  "请联系管理员发布 Agent 模型后再来。": [
+    "請聯絡管理員釋出 Agent 模型後再來。",
+    "Ask an admin to publish an agent model."
+  ],
+  "请输入 30–180 的整数": ["請輸入 30–180 的整數", "Enter a whole number from 30 to 180"],
+  "请输入 6 位数字验证码": ["請輸入 6 位數字驗證碼", "Enter the 6-digit code"],
+  "请输入{0}": ["請輸入{0}", "Enter {0}"],
+  "请输入可用金额": ["請輸入可用金額", "Enter an available amount"],
+  "请输入名称": ["請輸入名稱", "Enter a name"],
+  "请输入密码": ["請輸入密碼", "Enter password"],
+  "请输入正确的邮箱": ["請輸入正確的電子郵件地址", "Enter a valid email address"],
+  "请输入用户名": ["請輸入使用者名稱", "Enter username"],
+  "请输入邮箱": ["請輸入郵箱", "Enter email"],
+  "请选择": ["請選擇", "Select"],
+  "请选择 5 MB 以内的 PNG、JPG 或 WebP 图片": [
+    "請選擇 5 MB 以內的 PNG、JPG 或 WebP 圖片",
+    "Choose a PNG, JPG or WebP up to 5 MB"
+  ],
+  "请选择图片": ["請選擇圖片", "Select an image"],
+  "请重新下单": ["請重新下單", "Place a new order"],
+  "请重试加载热力图": ["請重試載入熱力圖", "Retry loading activity"],
+  "读一遍大纲，告诉我哪里可以更紧凑": [
+    "讀一遍大綱，告訴我哪裡可以更緊湊",
+    "Find ways to tighten my outline"
+  ],
+  "读不出视频画面": ["讀不出影片畫面", "Cannot read video frame"],
+  "读取失败，请稍后重试": ["讀取失敗，請稍後重試", "Could not load. Try again later."],
+  "读取技能": ["讀取技能", "Read skill"],
+  "读取授权申请失败，请稍后重试": [
+    "讀取授權申請失敗，請稍後重試",
+    "Cannot load authorization request. Try again later."
+  ],
+  "读取画布": ["讀取畫布", "Read canvas"],
+  "读取短剧": ["讀取短劇", "Read series"],
+  "读取网页": ["讀取網頁", "Read page"],
+  "读完整大纲": ["讀完整大綱", "Read full outline"],
+  "调整 Agent 宽度": ["調整 Agent 寬度", "Resize agent panel"],
+  "调整选图": ["調整選圖", "Adjust selection"],
+  "账号不可用": ["帳號不可用", "Account unavailable"],
+  "账号已被停用，请联系管理员": [
+    "帳號已被停用，請聯絡管理員",
+    "Account disabled. Contact an administrator."
+  ],
+  "账户": ["帳戶", "Account"],
+  "账户备案记录": ["帳戶備案記錄", "Account registration history"],
+  "资产": ["資產", "Assets"],
+  "资产信息读取失败，请稍后重试": [
+    "資產資訊讀取失敗，請稍後重試",
+    "Failed to load assets. Try again."
+  ],
+  "资产图提示词": ["資產圖提示詞", "Asset image prompt"],
+  "资产图片": ["資產圖片", "Asset images"],
+  "资产库": ["資產庫", "Asset library"],
+  "资产拆解": ["資產拆解", "Asset breakdown"],
+  "资产来源": ["資產來源", "Source"],
+  "资产正在拆解，拆出的{0}会出现在这里": [
+    "資產正在拆解，拆出的{0}會出現在這裡",
+    "Analyzed {0} will appear here"
+  ],
+  "资产画布加载失败，请刷新页面重试": [
+    "資產畫布載入失敗，請重新整理頁面重試",
+    "Could not load asset canvas. Refresh and retry."
+  ],
+  "资产管理": ["資產管理", "Assets"],
+  "资产类型": ["資產型別", "Asset type"],
+  "资产范围": ["資產範圍", "Scope"],
+  "资产读取失败，切到别的标签再回来会重试": [
+    "資產讀取失敗，切到別的標籤再回來會重試",
+    "Could not load assets. Switch tabs and return to retry."
+  ],
+  "资产面板宽度": ["資產面板寬度", "Assets panel width"],
+  "资料": ["資料", "Profile"],
+  "赠送积分": ["贈送積分", "Bonus credits"],
+  "起始集": ["起始集", "First episode"],
+  "起点": ["起點", "Start"],
+  "超出当前模型的{0}参考数量（最多 {1} 个）": [
+    "超出當前模型的{0}參考數量（最多 {1} 個）",
+    "Too many {0} references (max {1})"
+  ],
+  "超出模型上限": ["超出模型上限", "Model limit exceeded"],
+  "超级管理员": ["超級管理員", "Super admin"],
+  "超过 3 倍上限": ["超過 3 倍上限", "Exceeds 3× limit"],
+  "跟拍": ["跟拍", "Track"],
+  "跟拍 1 份": ["跟拍 1 份", "One recreation"],
+  "跟拍版": ["跟拍版", "Recreation"],
+  "跟随{0}的视角": ["跟隨{0}的視角", "Follow {0}"],
+  "跟随系统": ["跟隨系統", "System"],
+  "跳转到工序、分集，或执行常用操作": [
+    "跳轉到工序、分集，或執行常用操作",
+    "Jump to a step, episode or common action"
+  ],
+  "跳转到工序、分集，或执行操作…": [
+    "跳轉到工序、分集，或執行操作…",
+    "Jump to a step, episode or action…"
+  ],
+  "跳过": ["跳過", "Skip"],
+  "跳过 ·": ["跳過 ·", "Skipped ·"],
+  "跳过了": ["跳過了", "Skipped"],
+  "跳过了 {0} 个问题": ["跳過了 {0} 個問題", "Skipped {0} questions"],
+  "跳过了这个问题": ["跳過了這個問題", "Question skipped"],
+  "跳过失败": ["跳過失敗", "Skip failed"],
+  "蹲": ["蹲", "Crouching"],
+  "轨道": ["軌道", "Track"],
+  "轨道已锁定": ["軌道已鎖定", "Track locked"],
+  "转写为": ["轉寫為", "Transcribe as"],
+  "转写为 H3": ["轉寫為 H3", "Convert to H3"],
+  "转写为 {0}": ["轉寫為 {0}", "Convert to {0}"],
+  "转写后生成": ["轉寫後生成", "Convert and generate"],
+  "转写失败，没有提交": ["轉寫失敗，沒有提交", "Conversion failed. Nothing submitted."],
+  "转到画布": ["轉到畫布", "Send to canvas"],
+  "转场": ["轉場", "Transition"],
+  "转移成功后，你将失去原画布的访问权限。": [
+    "轉移成功後，你將失去原畫布的訪問許可權。",
+    "You will lose access to the original canvas after transfer."
+  ],
+  "转移所有权": ["轉移所有權", "Transfer ownership"],
+  "轮": ["輪", "rounds"],
+  "轮次": ["輪次", "Round"],
+  "较早的对话没能整理": ["較早的對話沒能整理", "Could not summarize earlier messages"],
+  "较早的对话没能整理 · 这一轮不再自动整理，建议新开对话": [
+    "較早的對話沒能整理 · 這一輪不再自動整理，建議新開對話",
+    "Summary failed. Start a new chat if needed."
+  ],
+  "输入命令行上显示的用户码": [
+    "輸入命令列上顯示的使用者碼",
+    "Enter the user code shown in your terminal"
+  ],
+  "输入当前密码": ["輸入當前密碼", "Enter current password"],
+  "输入想法、剧本或上传参考": [
+    "輸入想法、劇本或上傳參考",
+    "Enter an idea, paste a script or upload references"
+  ],
+  "输出": ["輸出", "Output"],
+  "达到本轮步数上限": ["達到本輪步數上限", "Step limit reached for this turn"],
+  "过期": ["過期", "Expired"],
+  "运行中": ["執行中", "Running"],
+  "运行中不能切换会话": ["執行中不能切換會話", "Cannot switch chats during a run"],
+  "运行中不能回滚": ["執行中不能回滾", "Cannot roll back during a run"],
+  "运行中不能换模型": ["執行中不能換模型", "Cannot change models during a run"],
+  "运行中不能新建对话": ["執行中不能新建對話", "Cannot start a new chat during a run"],
+  "运行失败": ["執行失敗", "Run failed"],
+  "运行已结束，这条没有被读取": [
+    "執行已結束，這條沒有被讀取",
+    "Run ended before this message was read."
+  ],
+  "运行结束": ["執行結束", "Run finished"],
+  "运行脚本": ["執行指令碼", "Run script"],
+  "运行被中断": ["執行被中斷", "Run interrupted"],
+  "运行超时": ["執行超時", "Run timed out"],
+  "运镜": ["運鏡", "Camera motion"],
+  "运镜：": ["運鏡：", "Camera motion "],
+  "近 30 天": ["近 30 天", "Last 30 days"],
+  "近 7 天": ["近 7 天", "Last 7 days"],
+  "近 7 天 {0} 次": ["近 7 天 {0} 次", "{0} in the past 7 days"],
+  "返回": ["返回", "Back"],
+  "返回共享给我": ["返回共享給我", "Back to Shared with me"],
+  "返回图片列表": ["返回圖片列表", "Back to images"],
+  "返回指南": ["返回指南", "Back to guide"],
+  "返回整个周期": ["返回整個週期", "Back to full period"],
+  "返回本剧备案进度": ["返回本劇備案進度", "Back to registration progress"],
+  "返回核对": ["返回核對", "Review"],
+  "返回版本列表": ["返回版本列表", "Back to versions"],
+  "返回画布": ["返回畫布", "Back to canvas"],
+  "返回画布列表": ["返回畫布列表", "Back to canvases"],
+  "返回登录": ["返回登入", "Back to sign in"],
+  "返回短剧列表": ["返回短劇列表", "Back to series"],
+  "返回营销工作室": ["返回營銷工作室", "Back to marketing studio"],
+  "返回记录": ["返回記錄", "Back to history"],
+  "返回项目列表": ["返回專案列表", "Back to projects"],
+  "还原": ["還原", "Restore"],
+  "还有": ["還有", "Remaining"],
+  "还有 {0} 条": ["還有 {0} 條", "{0} more"],
+  "还有 {0} 镜没写画面描述，写好再生成": [
+    "還有 {0} 鏡沒寫畫面描述，寫好再生成",
+    "Describe the remaining {0} shots before generating."
+  ],
+  "还没有 H3 转写稿": ["還沒有 H3 轉寫稿", "No H3 version yet"],
+  "还没有 {0} 转写稿": ["還沒有 {0} 轉寫稿", "No {0} version yet"],
+  "还没有人与你共享{0}": ["還沒有人與你共享{0}", "No one has shared {0} with you yet"],
+  "还没有会话": ["還沒有會話", "No chats yet"],
+  "还没有作品，从这里开始": ["還沒有作品，從這裡開始", "Start your first project here"],
+  "还没有分集": ["還沒有分集", "No episodes yet"],
+  "还没有分集，研读完成后会出现在这里": [
+    "還沒有分集，研讀完成後會出現在這裡",
+    "Episodes will appear here after analysis."
+  ],
+  "还没有分集，研读完成后可以选择。": [
+    "還沒有分集，研讀完成後可以選擇。",
+    "Episodes become available after analysis."
+  ],
+  "还没有可用的片段视频": ["還沒有可用的片段影片", "No video clips available"],
+  "还没有启用的技能": ["還沒有啟用的技能", "No enabled skills"],
+  "还没有声音": ["還沒有聲音", "No voice yet"],
+  "还没有声音，点开详情设置": ["還沒有聲音，點開詳情設定", "Open details to add a voice"],
+  "还没有已发布的": ["還沒有已釋出的", "No published items"],
+  "还没有已确认的编辑。": ["還沒有已確認的編輯。", "No confirmed edits yet."],
+  "还没有形象": ["還沒有形象", "No looks yet"],
+  "还没有接入自定义模型": ["還沒有接入自定義模型", "No custom models connected"],
+  "还没有故事大纲": ["還沒有故事大綱", "No story outline yet"],
+  "还没有故事板": ["還沒有故事板", "No storyboards yet"],
+  "还没有机位": ["還沒有機位", "No cameras yet"],
+  "还没有片段采用视频，无法连播": [
+    "還沒有片段採用影片，無法連播",
+    "Select a video for at least one clip to play"
+  ],
+  "还没有生成内容": ["還沒有生成內容", "No content generated yet"],
+  "还没有生成记录，": ["還沒有生成記錄，", "No generations yet. "],
+  "还没有真人": ["還沒有真人", "No people yet"],
+  "还没有短剧": ["還沒有短劇", "No series yet"],
+  "还没有短剧，在上面上传一份剧本开始吧": [
+    "還沒有短劇，在上面上傳一份劇本開始吧",
+    "Upload a script above to start your first series."
+  ],
+  "还没有积分记录": ["還沒有積分記錄", "No transactions yet"],
+  "还没有营销片": ["還沒有營銷片", "No marketing videos yet"],
+  "还没有记录": ["還沒有記錄", "No history yet"],
+  "还没有评论。": ["還沒有評論。", "No comments yet."],
+  "还没有资产": ["還沒有資產", "No assets yet"],
+  "还没有资产，先在资产页做拆解": [
+    "還沒有資產，先在資產頁做拆解",
+    "Run a breakdown in Assets first."
+  ],
+  "还没有采用视频，合成时跳过": [
+    "還沒有采用影片，合成時跳過",
+    "No video selected. Skipping in final cut."
+  ],
+  "还需不到 1 分钟": ["還需不到 1 分鐘", "Less than a minute remaining"],
+  "还需约 {0}": ["還需約 {0}", "About {0} left"],
+  "这一帧已经截过了": ["這一幀已經截過了", "Frame already captured"],
+  "这一镜的分镜图正在生成，生成完再上传": [
+    "這一鏡的分鏡圖正在生成，生成完再上傳",
+    "Wait for this storyboard to finish before uploading."
+  ],
+  "这一集已经拆解资产，剧本已锁定。资产和分镜都以这一版为准。": [
+    "這一集已經拆解資產，劇本已鎖定。資產和分鏡都以這一版為準。",
+    "Asset breakdown has locked this script. Assets and storyboards use this version."
+  ],
+  "这一集已经有生成结果，重新生成会清空已有片段（片段提示词和采用状态）。已生成的视频文件不会被删除。": [
+    "這一集已經有生成結果，重新生成會清空已有片段（片段提示詞和採用狀態）。已生成的影片檔案不會被刪除。",
+    "Regenerating clears existing clips, prompts and selections. Generated video files will remain."
+  ],
+  "这一集读取失败，请稍后重试": [
+    "這一集讀取失敗，請稍後重試",
+    "Could not load episode. Try again later."
+  ],
+  "这一集还没有剧本": ["這一集還沒有劇本", "This episode has no script."],
+  "这一集还没有场次": ["這一集還沒有場次", "No scenes yet"],
+  "这一集还没有片段，点下方时间线末尾的「+」新建一个": [
+    "這一集還沒有片段，點下方時間線末尾的「+」新建一個",
+    "Add the first clip with + at the end of the timeline."
+  ],
+  "这一集还没有资产，可以切到「全集」看看": [
+    "這一集還沒有資產，可以切到「全集」看看",
+    "No assets in this episode. Try All episodes."
+  ],
+  "这个分类下还没有音色": ["這個分類下還沒有音色", "No voices in this category"],
+  "这个地方的样子、光线、气氛": [
+    "這個地方的樣子、光線、氣氛",
+    "Appearance, lighting and atmosphere"
+  ],
+  "这个密码过于常见，请换一个": ["這個密碼過於常見，請換一個", "Choose a less common password."],
+  "这个文件夹是空的": ["這個資料夾是空的", "This folder is empty."],
+  "这个文件是空的": ["這個檔案是空的", "The file is empty"],
+  "这个模型没有配置上下文上限": [
+    "這個模型沒有配置上下文上限",
+    "No context limit configured for this model"
+  ],
+  "这个片段在别处被修改过，已为你加载最新内容": [
+    "這個片段在別處被修改過，已為你載入最新內容",
+    "Clip changed elsewhere. Latest version loaded."
+  ],
+  "这个筛选下没有资产": ["這個篩選下沒有資產", "No assets match this filter"],
+  "这个筛选下还没有{0}": ["這個篩選下還沒有{0}", "No matching {0}"],
+  "这个组里没有节点，只会删除组本身。": [
+    "這個組裡沒有節點，只會刪除組本身。",
+    "This group is empty. Only the group will be deleted."
+  ],
+  "这个结果没有可引用的素材": ["這個結果沒有可引用的素材", "No assets to reference in this result"],
+  "这个节点已经被删除了": ["這個節點已經被刪除了", "This node has been deleted."],
+  "这个项目正在写脚本，等它写完再来一轮": [
+    "這個專案正在寫指令碼，等它寫完再來一輪",
+    "Wait for the script to finish before starting another round."
+  ],
+  "这个预设已不存在，发送时按普通文字处理": [
+    "這個預設已不存在，傳送時按普通文書處理",
+    "Preset no longer exists. It will be sent as plain text."
+  ],
+  "这份 {0} 转写稿被你改过，重新转写会覆盖这些修改。": [
+    "這份 {0} 轉寫稿被你改過，重新轉寫會覆蓋這些修改。",
+    "Converting again will overwrite your edits to the {0} version."
+  ],
+  "这张画布上的生成记录": ["這張畫布上的生成記錄", "Generation history on this canvas"],
+  "这张画布在另一个标签页或设备上被更新过，你这里还有没保存的改动。可以先把它另存为一张新画布，再加载最新内容。": [
+    "這張畫布在另一個標籤頁或裝置上被更新過，你這裡還有沒儲存的改動。可以先把它另存為一張新畫布，再載入最新內容。",
+    "Another tab or device updated this canvas. Save local edits to a new canvas before loading the latest version."
+  ],
+  "这张画布还没有生成过内容。": [
+    "這張畫布還沒有生成過內容。",
+    "Nothing generated on this canvas yet."
+  ],
+  "这条提示词在别处被修改过，请返回后重新打开": [
+    "這條提示詞在別處被修改過，請返回後重新開啟",
+    "Prompt updated elsewhere. Go back and reopen it."
+  ],
+  "这次没能把较早的对话整理成摘要（比如模型暂时不可用）。这一轮不会再自动整理，对话继续变长可能很快到上限；可以新开一个对话接着做。": [
+    "這次沒能把較早的對話整理成摘要（比如模型暫時不可用）。這一輪不會再自動整理，對話繼續變長可能很快到上限；可以新開一個對話接著做。",
+    "Could not summarize earlier messages. No more retries this turn. Start a new chat if context runs low."
+  ],
+  "这次申请的令牌已经发给命令行。不是你本人操作的话，请尽快在网页上修改密码。": [
+    "這次申請的令牌已經發給命令列。不是你本人操作的話，請儘快在網頁上修改密碼。",
+    "Token already sent to the CLI. Change your password immediately if you did not request it."
+  ],
+  "这段画面，由一句话生成": ["這段畫面，由一句話生成", "Created from a single prompt"],
+  "这笔是订单关闭后才收到的付款，已照常入账。": [
+    "這筆是訂單關閉後才收到的付款，已照常入賬。",
+    "Payment arrived after the order closed and has been credited."
+  ],
+  "这笔草稿已超过 24 小时，涉及": [
+    "這筆草稿已超過 24 小時，涉及",
+    "This draft is over 24 hours old with "
+  ],
+  "这部短剧在别处被修改过，已为你加载最新内容": [
+    "這部短劇在別處被修改過，已為你載入最新內容",
+    "Series changed elsewhere. Latest version loaded."
+  ],
+  "这里还没有素材": ["這裡還沒有素材", "No assets here yet"],
+  "进入制作": ["進入製作", "Produce"],
+  "进入剪辑台": ["進入剪輯臺", "Open editor"],
+  "进入导演台": ["進入導演臺", "Open director"],
+  "进入画布查看": ["進入畫布檢視", "View on canvas"],
+  "进度": ["進度", "Progress"],
+  "进度表分页": ["進度表分頁", "Progress pages"],
+  "进行中": ["進行中", "In progress"],
+  "进行中任务占用": ["進行中任務佔用", "Held for active tasks"],
+  "连上剧本，逐行写镜头的画面、景别、运镜和时长。": [
+    "連上劇本，逐行寫鏡頭的畫面、景別、運鏡和時長。",
+    "Connect a script and enter each shot’s visuals, framing, movement and duration."
+  ],
+  "连接中": ["連線中", "Connecting"],
+  "连接中断 · 重试": ["連線中斷 · 重試", "Disconnected · Retry"],
+  "连接图片、视频或音频，进入剪辑台。": [
+    "連線圖片、影片或音訊，進入剪輯臺。",
+    "Connect images, video or audio and open the editor."
+  ],
+  "连播": ["連播", "Autoplay"],
+  "连播中": ["連播中", "Playing"],
+  "连播结束（没出视频的片段已跳过）": [
+    "連播結束（沒出影片的片段已跳過）",
+    "Playback ended. Skipped clips without videos."
+  ],
+  "连播：按顺序播放各片段采用的视频，没有采用的跳过": [
+    "連播：按順序播放各片段採用的影片，沒有采用的跳過",
+    "Play selected videos in order, skipping clips without a selection"
+  ],
+  "连线": ["連線", "Connections"],
+  "追加 20 积分并继续": ["追加 20 積分並繼續", "Add 20 credits and continue"],
+  "追加到末尾": ["追加到末尾", "Append"],
+  "追加额度后可以继续": ["追加額度後可以繼續", "Add more budget to continue"],
+  "退出全屏": ["退出全屏", "Exit full screen"],
+  "退出共享": ["退出共享", "Leave shared canvas"],
+  "退出协作": ["退出協作", "Leave collaboration"],
+  "退出后，你将失去编辑和查看权限，画布也会从「共享给我」移除。已同步的修改会保留，未同步的本地草稿会清除。需要再次加入时，请联系所有者重新邀请。": [
+    "退出後，你將失去編輯和檢視許可權，畫布也會從「共享給我」移除。已同步的修改會保留，未同步的本地草稿會清除。需要再次加入時，請聯絡所有者重新邀請。",
+    "You will lose edit and view access. Synced changes remain, but local drafts are cleared. Ask the owner to invite you again to rejoin."
+  ],
+  "退出后，这张画布将从你的「共享给我」列表中移除，你也将失去查看权限。原画布会保留在分享者的作品中。如需再次查看，请联系分享者重新共享。": [
+    "退出後，這張畫布將從你的「共享給我」列表中移除，你也將失去檢視許可權。原畫布會保留在分享者的作品中。如需再次檢視，請聯絡分享者重新共享。",
+    "You will lose view access and this canvas will leave Shared with me. The owner keeps the original and can share it again."
+  ],
+  "退出登录": ["退出登入", "Sign out"],
+  "退出这张画布的共享？": ["退出這張畫布的共享？", "Leave this shared canvas?"],
+  "退出这张画布的协作？": ["退出這張畫布的協作？", "Leave this collaboration?"],
+  "退出这部短剧的共享？": ["退出這部短劇的共享？", "Leave this shared series?"],
+  "适应画布": ["適應畫布", "Fit to screen"],
+  "适用节点": ["適用節點", "Supported nodes"],
+  "适配宽度": ["適配寬度", "Fit width"],
+  "选一个 .txt 或 .md 文件，作为附件发给 Agent": [
+    "選一個 .txt 或 .md 檔案，作為附件發給 Agent",
+    "Attach a .txt or .md file for the agent"
+  ],
+  "选中": ["選中", "Selected"],
+  "选中后输入提示词生成{0}": [
+    "選中後輸入提示詞生成{0}",
+    "Select and enter a prompt to generate {0}"
+  ],
+  "选中后输入提示词生成形象": [
+    "選中後輸入提示詞生成形象",
+    "Select and enter a prompt to generate a look"
+  ],
+  "选中机位，从上方选一个运镜预设点「套用」；或拖动对象后按 K 记录关键帧": [
+    "選中機位，從上方選一個運鏡預設點「套用」；或拖動物件後按 K 記錄關鍵幀",
+    "Apply a camera preset, or drag an object and press K to record a keyframe."
+  ],
+  "选中的节点里还没有可下载的素材": [
+    "選中的節點裡還沒有可下載的素材",
+    "Selected nodes have no downloadable assets"
+  ],
+  "选区没有可打包的图片或视频": ["選區沒有可打包的圖片或影片", "No images or videos selected"],
+  "选区里没有可提交备案的图片": ["選區裡沒有可提交備案的圖片", "No eligible images selected"],
+  "选图备案": ["選圖備案", "Select images"],
+  "选填": ["選填", "Optional"],
+  "选择": ["選擇", "Select"],
+  "选择 {0}": ["選擇 {0}", "Select {0}"],
+  "选择{0}": ["選擇{0}", "Select {0}"],
+  "选择{0}节点的默认模型": ["選擇{0}節點的預設模型", "Default model for {0} nodes"],
+  "选择一个位置，文件夹只有一层。": [
+    "選擇一個位置，資料夾只有一層。",
+    "Choose a location. Folders cannot be nested."
+  ],
+  "选择一个备案可用的真人，用它的图片作为形象": [
+    "選擇一個備案可用的真人，用它的圖片作為形象",
+    "Choose a registered person to use their photo"
+  ],
+  "选择人物": ["選擇人物", "Choose character"],
+  "选择分集": ["選擇分集", "Select episode"],
+  "选择剧本文件": ["選擇劇本檔案", "Choose a script file"],
+  "选择图片": ["選擇圖片", "Choose image"],
+  "选择文件": ["選擇檔案", "Choose file"],
+  "选择替换图片": ["選擇替換圖片", "Select replacement image"],
+  "选择模型": ["選擇模型", "Choose model"],
+  "选择模型，当前 {0}": ["選擇模型，當前 {0}", "Select model · {0}"],
+  "选择画布文件": ["選擇畫布檔案", "Choose canvas file"],
+  "选择画布里已有的素材": ["選擇畫布裡已有的素材", "Choose an asset from the canvas"],
+  "选择真人": ["選擇真人", "Select person"],
+  "选择真人及当前渠道已备案的参考图": [
+    "選擇真人及當前渠道已備案的參考圖",
+    "Select a person and images registered with this provider"
+  ],
+  "选择要上传的文件": ["選擇要上傳的檔案", "Choose files to upload"],
+  "选择要引入的素材": ["選擇要引入的素材", "Select assets to import"],
+  "选择角色及造型": ["選擇角色及造型", "Choose character and look"],
+  "选择角色形象提交备案，或查看本剧备案进度。": [
+    "選擇角色形象提交備案，或檢視本劇備案進度。",
+    "Select character images for registration or check progress."
+  ],
+  "选择镜头…": ["選擇鏡頭…", "Choose shot…"],
+  "选择集数": ["選擇集數", "Choose episodes"],
+  "逐个下载": ["逐個下載", "Download individually"],
+  "通用": ["通用", "General"],
+  "通用段落": ["通用段落", "Common sections"],
+  "通用设置": ["通用設定", "General"],
+  "道具": ["道具", "Props"],
+  "道具不打关键帧。物体的正面朝 -z，旋转可以调整朝向。": [
+    "道具不打關鍵幀。物體的正面朝 -z，旋轉可以調整朝向。",
+    "Props have no keyframes. Rotate to change the default −Z direction."
+  ],
+  "那一页的登录方式。": ["那一頁的登入方式。", "for sign-in instructions."],
+  "邮箱": ["郵箱", "Email"],
+  "邮箱格式不正确": ["郵箱格式不正確", "Invalid email address"],
+  "邮箱验证码": ["郵箱驗證碼", "Email verification code"],
+  "部分未带入": ["部分未帶入", "Partially included"],
+  "都市": ["都市", "Urban"],
+  "配乐、音效、配音": ["配樂、音效、配音", "Music, effects and voices"],
+  "配乐：{0}；旁白音色：{1}": ["配樂：{0}；旁白音色：{1}", "Music {0} · Voice {1}"],
+  "配套技能": ["配套技能", "Companion skills"],
+  "配音、音效与 BGM": ["配音、音效與 BGM", "Voice-over, effects and music"],
+  "采用": ["採用", "Use"],
+  "里面的 {0} 个节点会一起被删除，相关连线也会断开。可以用撤销恢复。": [
+    "裡面的 {0} 個節點會一起被刪除，相關連線也會斷開。可以用撤銷恢復。",
+    "This deletes {0} nodes and their connections. You can undo this."
+  ],
+  "重做": ["重做", "Redo"],
+  "重做（Ctrl+Shift+Z）": ["重做（Ctrl+Shift+Z）", "Redo (Ctrl+Shift+Z)"],
+  "重写中": ["重寫中", "Rewriting"],
+  "重出": ["重出", "Render again"],
+  "重命名": ["重新命名", "Rename"],
+  "重命名对话": ["重新命名對話", "Rename chat"],
+  "重命名文件夹": ["重新命名資料夾", "Rename folder"],
+  "重命名素材": ["重新命名素材", "Rename asset"],
+  "重新下单": ["重新下單", "Order again"],
+  "重新加载": ["重新載入", "Reload"],
+  "重新加载成员": ["重新載入成員", "Reload members"],
+  "重新打包": ["重新打包", "Repack"],
+  "重新打开画布": ["重新開啟畫布", "Reopen canvas"],
+  "重新提交": ["重新提交", "Resubmit"],
+  "重新检查": ["重新檢查", "Check again"],
+  "重新检查参考图备案": ["重新檢查參考圖備案", "Check reference registration again"],
+  "重新生成": ["重新生成", "Regenerate"],
+  "重新生成分镜图": ["重新生成分鏡圖", "Regenerate storyboard"],
+  "重新生成分镜脚本": ["重新生成分鏡指令碼", "Regenerate storyboard script"],
+  "重新生成分镜脚本（已有出视频的片段会先确认）": [
+    "重新生成分鏡指令碼（已有出影片的片段會先確認）",
+    "Regenerate storyboard and confirm clips with existing videos"
+  ],
+  "重新生成第 {0} 集的分镜脚本？": [
+    "重新生成第 {0} 集的分鏡指令碼？",
+    "Regenerate the storyboard for episode {0}?"
+  ],
+  "重新生成脚本": ["重新生成指令碼", "Regenerate script"],
+  "重新生成视频": ["重新生成影片", "Regenerate video"],
+  "重新编辑": ["重新編輯", "Edit again"],
+  "重新识别中": ["重新識別中", "Analyzing again"],
+  "重新读取": ["重新讀取", "Reload"],
+  "重新转写": ["重新轉寫", "Transcribe again"],
+  "重新转写并生成": ["重新轉寫並生成", "Convert again and generate"],
+  "重新连接": ["重新連線", "Reconnect"],
+  "重新选择": ["重新選擇", "Reselect"],
+  "重置中...": ["重置中...", "Resetting…"],
+  "重置均分": ["重置均分", "Reset grid"],
+  "重置失败，请检查验证码和新密码": [
+    "重置失敗，請檢查驗證碼和新密碼",
+    "Reset failed. Check the code and new password."
+  ],
+  "重试": ["重試", "Retry"],
+  "重试 · {0}": ["重試 · {0}", "Retry · {0}"],
+  "重试上传": ["重試上傳", "Retry upload"],
+  "重试加载": ["重試載入", "Retry"],
+  "重试加载 7Code 钱包": ["重試載入 7Code 錢包", "Retry loading 7Code wallet"],
+  "重试失败项": ["重試失敗項", "Retry failed items"],
+  "重试拆解": ["重試拆解", "Retry analysis"],
+  "重试改名": ["重試改名", "Retry rename"],
+  "重试该机位": ["重試該機位", "Retry camera"],
+  "铺满": ["鋪滿", "Fill"],
+  "锁定": ["鎖定", "Lock"],
+  "锁定后不再跟随系统深浅色": ["鎖定後不再跟隨系統深淺色", "Override system theme"],
+  "镜": ["鏡", "shots"],
+  "镜 ·": ["鏡 ·", "shots ·"],
+  "镜头": ["鏡頭", "Shots"],
+  "镜头 {0}": ["鏡頭 {0}", "Shot {0}"],
+  "镜头 {0} 主体和动作": ["鏡頭 {0} 主體和動作", "Shot {0} subject and action"],
+  "镜头 {0} 台词": ["鏡頭 {0} 臺詞", "Shot {0} dialogue"],
+  "镜头 {0} 商品怎么出现": ["鏡頭 {0} 商品怎麼出現", "Shot {0} product placement"],
+  "镜头 {0} 旁白": ["鏡頭 {0} 旁白", "Shot {0} narration"],
+  "镜？": ["鏡？", "?"],
+  "门": ["門", "Door"],
+  "闪回": ["閃回", "Flashback"],
+  "闪回不能嵌套": ["閃回不能巢狀", "Flashbacks cannot be nested"],
+  "闪回没有结束": ["閃回沒有結束", "Missing flashback end"],
+  "闪回结束": ["閃回結束", "End flashback"],
+  "闪回结束前没有闪回": ["閃回結束前沒有閃回", "Missing flashback start"],
+  "降": ["降", "Lower"],
+  "隐藏": ["隱藏", "Hide"],
+  "隐藏密码": ["隱藏密碼", "Hide password"],
+  "隐藏桌宠": ["隱藏桌寵", "Hide pet"],
+  "隐藏这个计划": ["隱藏這個計劃", "Hide plan"],
+  "集": ["集", " "],
+  "集 ·": ["集 ·", "episodes ·"],
+  "集 · 第": ["集 · 第", "episodes · "],
+  "集 · 约": ["集 · 約", "episodes · About"],
+  "集会": ["集會", "episodes will"],
+  "集的剧本会": ["集的劇本會", "episode scripts will "],
+  "集还没有剧本": ["集還沒有劇本", "episodes need scripts"],
+  "集，同时开始": ["集，同時開始", "episodes, start together "],
+  "需": ["需", "Needs"],
+  "需处理": ["需處理", "Needs attention"],
+  "需确认的素材或关系缺口": ["需確認的素材或關係缺口", "Review missing assets or links"],
+  "需要读取当前影响范围才能确认。": [
+    "需要讀取當前影響範圍才能確認。",
+    "Review current impact before confirming."
+  ],
+  "需要连接{0}节点": ["需要連線{0}節點", "Connect a {0} node"],
+  "青年": ["青年", "Young adult"],
+  "静态验证未通过": ["靜態驗證未透過", "Static checks failed"],
+  "静态验证通过": ["靜態驗證透過", "Static checks passed"],
+  "静音": ["靜音", "Mute"],
+  "静音此段": ["靜音此段", "Mute clip"],
+  "静音（M）": ["靜音（M）", "Mute (M)"],
+  "音效": ["音效", "Sound effects"],
+  "音色": ["音色", "Voice"],
+  "音色已删除": ["音色已刪除", "Voice deleted"],
+  "音色已删除，{0} 处引用已失效": [
+    "音色已刪除，{0} 處引用已失效",
+    "Voice deleted. {0} references are now invalid."
+  ],
+  "音色已失效": ["音色已失效", "Voice expired"],
+  "音色已失效，点开详情重新绑定": [
+    "音色已失效，點開詳情重新繫結",
+    "Voice expired. Link another in details."
+  ],
+  "音色库": ["音色庫", "Voices"],
+  "音色库加载失败，请稍后重试": [
+    "音色庫載入失敗，請稍後重試",
+    "Could not load voices. Try again later."
+  ],
+  "音色引用已失效": ["音色引用已失效", "Voice reference expired"],
+  "音色描述加一句试音台词，例如：年轻女声，偏低，语速慢，句尾轻：“我回来了。”": [
+    "音色描述加一句試音臺詞，例如：年輕女聲，偏低，語速慢，句尾輕：“我回來了。”",
+    "Describe a voice and add a sample line. For example, a low, soft, slow female voice saying “I’m home.”"
+  ],
+  "音色没能生成：{0}": ["音色沒能生成：{0}", "Voice generation failed. {0}"],
+  "音色由管理员导入，稍后再来看": [
+    "音色由管理員匯入，稍後再來看",
+    "An administrator can add voices. Check back later."
+  ],
+  "音量": ["音量", "Volume"],
+  "音频": ["音訊", "Audio"],
+  "音频修剪": ["音訊修剪", "Trim audio"],
+  "音频尚未上传完成": ["音訊尚未上傳完成", "Audio upload incomplete"],
+  "音频已失效": ["音訊已失效", "Audio expired"],
+  "音频生成": ["音訊生成", "Audio generation"],
+  "音频节点": ["音訊節點", "Audio node"],
+  "音频轨": ["音訊軌", "Audio track"],
+  "页面上下文": ["頁面上下文", "Page context"],
+  "顶部": ["頂部", "Top"],
+  "项": ["項", "items"],
+  "项 ·": ["項 ·", "items ·"],
+  "项你之后改过，保持不动": ["項你之後改過，保持不動", "later edits kept"],
+  "项失败": ["項失敗", "failed"],
+  "项改动。应用前请确认当前画布内容。": [
+    "項改動。應用前請確認當前畫布內容。",
+    "changes. Check the canvas before applying."
+  ],
+  "项改动均未保存。": ["項改動均未儲存。", "changes were not saved."],
+  "项目名": ["專案名", "Project name"],
+  "项目设置": ["專案設定", "Project settings"],
+  "项需要注意": ["項需要注意", "items to review"],
+  "预估时长按对白每秒 4 个字、动作 / 空镜 / 字幕每条 2 秒估算": [
+    "預估時長按對白每秒 4 個字、動作 / 空鏡 / 字幕每條 2 秒估算",
+    "Estimate uses 4 characters per second for dialogue and 2 seconds per action, cutaway or subtitle."
+  ],
+  "预估积分，以实际扣费为准{0}": [
+    "預估積分，以實際扣費為準{0}",
+    "Estimated credits. Final cost may vary.{0}"
+  ],
+  "预估费用（示意）：": ["預估費用（示意）：", "Estimated cost"],
+  "预检原文并设置开拍": ["預檢原文並設定開拍", "Review source and set up production"],
+  "预览": ["預覽", "Preview"],
+  "预览失败，请重试": ["預覽失敗，請重試", "Preview failed. Try again."],
+  "预览开声音": ["預覽開聲音", "Unmute preview"],
+  "预览版本": ["預覽版本", "Preview version"],
+  "预览静音": ["預覽靜音", "Mute preview"],
+  "预计约": ["預計約", "Estimated"],
+  "预计约 {0}MB（粗估）· 逐帧离线渲染，不依赖实时播放": [
+    "預計約 {0}MB（粗估）· 逐幀離線渲染，不依賴實時播放",
+    "About {0} MB · Rendered offline frame by frame"
+  ],
+  "预设展开后提示词超过 {0} 个字，请去掉一个预设或缩短文字": [
+    "預設展開後提示詞超過 {0} 個字，請去掉一個預設或縮短文字",
+    "Expanded prompt exceeds {0} characters. Remove a preset or shorten the text."
+  ],
+  "预设模板": ["預設模板", "Presets"],
+  "题材": ["題材", "Genre"],
+  "颜色": ["顏色", "Color"],
+  "颜色 {0}": ["顏色 {0}", "Color {0}"],
+  "风格": ["風格", "Style"],
+  "首尾相接": ["首尾相接", "Join end to end"],
+  "首帧": ["首幀", "First frame"],
+  "首页对话": ["首頁對話", "Home chats"],
+  "验证 7Code 账号后兑换": ["驗證 7Code 帳號後兌換", "Verify 7Code account to exchange"],
+  "验证未完成或授权已过期，请重新发起。": [
+    "驗證未完成或授權已過期，請重新發起。",
+    "Verification incomplete or authorization expired. Please try again."
+  ],
+  "验证码": ["驗證碼", "Verification code"],
+  "验证码发送失败，请稍后重试": [
+    "驗證碼傳送失敗，請稍後重試",
+    "Failed to send code. Please retry."
+  ],
+  "验证码已发送，10 分钟内有效": [
+    "驗證碼已傳送，10 分鐘內有效",
+    "Code sent. Valid for 10 minutes."
+  ],
+  "验证码错误或已过期": ["驗證碼錯誤或已過期", "Invalid or expired code"],
+  "高": ["高", "Height"],
+  "高度": ["高度", "Height"],
+  "默认": ["預設", "Default"],
+  "默认外观": ["預設外觀", "Default theme"],
+  "默认文件名": ["預設檔名", "Original filename"],
+  "默认正文加载失败 · 重试": ["預設正文載入失敗 · 重試", "Failed to load default · Retry"],
+  "（{0} 个）": ["（{0} 個）", "({0})"],
+  "（冻结）": ["（凍結）", "(held)"],
+  "（目录 0700、文件 0600，内有站点地址与令牌）。 它等同你的登录态，能做的事和网页里一样， 不要提交进仓库、不要共享给他人。": [
+    "（目錄 0700、檔案 0600，內有網站地址與令牌）。 它等同你的登入態，能做的事和網頁裡一樣， 不要提交進倉庫、不要共享給他人。",
+    " (directory 0700, file 0600, includes site and token). This file grants your web session privileges. Keep it private and out of version control."
+  ],
+  "（空）": ["（空）", "(empty)"],
+  "＋ 别名": ["＋ 別名", "+ Alias"],
+  "，不能再修改。": ["，不能再修改。", " and cannot be edited."],
+  "，会覆盖旧凭据；非 https 且不是本机的地址会给出警告。": [
+    "，會覆蓋舊憑據；非 https 且不是本機的地址會給出警告。",
+    " to replace old credentials. Non-local HTTP addresses trigger a warning."
+  ],
+  "，手动打开打印出来的地址。": [
+    "，手動開啟列印出來的地址。",
+    " and open the printed URL yourself."
+  ],
+  "，改好后会自动保存": ["，改好後會自動儲存", ". Changes save automatically after correction."],
+  "；可用 {0}": ["；可用 {0}", " · {0} available"]
+}

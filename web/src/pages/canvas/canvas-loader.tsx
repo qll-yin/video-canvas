@@ -1,3 +1,4 @@
+import { siteName } from "@/store/site";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { Logo } from "@/components/brand/logo";
 import { FocusLoader } from "@/components/focus-loader";
@@ -21,7 +22,7 @@ export function CanvasLoader({
     <FocusLoader
       icon={<Logo size={56} animated />}
       plainIcon
-      title="连镜"
+      title={siteName()}
       subtitle={title ? `正在打开「${title}」` : "正在打开画布"}
       label={title ? `正在打开画布「${title}」` : "正在打开画布"}
       ready={ready}

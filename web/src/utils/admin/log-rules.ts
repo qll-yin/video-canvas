@@ -552,6 +552,7 @@ export function auditRequest(query: ListQuery, now: Date = new Date()): ListAudi
  */
 const ACTION_LABEL: Record<string, string> = {
   ...AUDIT_ACTION_LABEL,
+  "settings.site": "修改了站点设置",
   "settings.register": "修改了注册设置",
   "settings.smtp": "修改了邮件服务设置",
   "showcase.create": "添加了登录页作品",

@@ -1,3 +1,6 @@
+import { syncIndexing, useSite } from "@/store/site";
+import { language } from "@/i18n/ui";
+import SiteSettingsPage from "@/pages/admin/settings/site-settings";
 import { useEffect } from "react";
 import { createBrowserRouter, Navigate, Outlet, useLocation } from "react-router";
 
@@ -22,7 +25,6 @@ import PaymentAdminPage from "@/pages/admin/payment";
 import UsagePage from "@/pages/admin/usage";
 import AuditsPage from "@/pages/admin/logs";
 import EmailSettingsPage from "@/pages/admin/settings/email-settings";
-import ShowcaseSettingsPage from "@/pages/admin/settings/showcase";
 import AnnouncementsSettingsPage from "@/pages/admin/settings/announcements";
 import SevenSettingsPage from "@/pages/admin/settings/seven-settings";
 import PricingSettingsPage from "@/pages/admin/settings/pricing-settings";
@@ -69,7 +71,9 @@ function RequireAuth() {
 
   if (!loggedIn) {
     const next = `${location.pathname}${location.search}${location.hash}`;
-    return <Navigate to={`/login?next=${encodeURIComponent(next)}`} replace />;
+    return (
+      <Navigate to={next === "/" ? "/login" : `/login?next=${encodeURIComponent(next)}`} replace />
+    );
   }
 
   return (
@@ -83,6 +87,13 @@ function RequireAuth() {
 
 /** 根布局：全站弹窗挂在路由里面，弹窗内可以用 Link / useNavigate */
 function RootLayout() {
+  const { pathname, search, hash } = useLocation();
+  const site = useSite();
+  useEffect(() => {
+    document.documentElement.lang =
+      pathname.startsWith("/admin") && pathname !== "/admin/settings/site" ? "zh-CN" : language;
+    syncIndexing(pathname + search + hash, site, !!getToken());
+  }, [pathname, search, hash, site]);
   return (
     <>
       <Outlet />
@@ -206,6 +217,7 @@ export const router = createBrowserRouter([
               { path: "logs", element: <Navigate to="audits" replace /> },
               { path: "logs/audits", element: <AuditsPage /> },
               { path: "settings", element: <Navigate to="storage" replace /> },
+              { path: "settings/site", element: <SiteSettingsPage /> },
               { path: "settings/storage", element: <StoragePage /> },
               { path: "settings/image-processor", element: <ImageProcessorPage /> },
               { path: "settings/register", element: <RegisterSettingsPage /> },
@@ -213,7 +225,10 @@ export const router = createBrowserRouter([
               { path: "settings/pricing", element: <PricingSettingsPage /> },
               { path: "settings/email", element: <EmailSettingsPage /> },
               { path: "settings/announcements", element: <AnnouncementsSettingsPage /> },
-              { path: "settings/showcase", element: <ShowcaseSettingsPage /> },
+              {
+                path: "settings/showcase",
+                element: <Navigate to="/admin/settings/site?tab=login" replace />,
+              },
               { path: "settings/version", element: <VersionSettingsPage /> },
             ],
           },

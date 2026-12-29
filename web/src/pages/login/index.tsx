@@ -1,3 +1,6 @@
+import { LanguagePicker } from "@/components/brand/language-picker";
+import { useSite } from "@/store/site";
+import { uiText, uiFormat } from "@/i18n/ui";
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import { Navigate, useLocation, useNavigate } from "react-router";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
@@ -25,14 +28,10 @@ import { getToken, setToken } from "@/utils/storage/token";
 
 import { AuthPanel, type AuthMode } from "./auth-panel";
 import { IdeaDock } from "./idea-dock";
-import { LoginStage } from "./login-stage";
-import { WordSwapTitle } from "./word-swap-title";
+import { LoginStage, loginCopy } from "./login-stage";
 
 /** 还没取到作品时给播放器的空列表：用常量是为了引用稳定，别让播放器每次渲染都重算 */
 const NO_ITEMS: ShowcaseItemDto[] = [];
-
-/** 品牌主 Slogan，登录页顶栏用 */
-const BRAND_SLOGAN = "意义，在镜头之间。";
 
 /** 登录成功后「欢迎」过渡停留多久再进首页 */
 const ENTER_MS = 700;
@@ -46,7 +45,7 @@ function getDestination(search: string) {
 
 /**
  * 登录页（设计稿 docs/品牌包装/登录与首页改版原型）：整屏是一块深色舞台，
- * 顶栏是连镜 Logo 和 Slogan，中间是「从一句话，到一部片。」（末尾的词轮换）和一颗写想法的胶囊；
+ * 顶栏展示站点标识，中间是站点宣传语和一颗写想法的胶囊；
  * 点「开始创作」胶囊原地展开成登录 / 注册卡片，写下的想法登录后带到创作页。成功后黑场里亮出 Logo 和欢迎语，再进首页。
  * 保留 ?next= 跳转和 ?tab=register；带着 next 或 tab 来的（被拦截到登录页、点了注册链接）直接展开卡片。
  * 进页面先取 /auth/config：注册关闭时不显示注册入口；无需验证码时（首个账号）隐藏验证码。
@@ -54,7 +53,9 @@ function getDestination(search: string) {
 export default function Login() {
   const navigate = useNavigate();
   const location = useLocation();
-  usePageTitle(formatPageTitle("登录"));
+  const site = useSite();
+  const copy = loginCopy(site);
+  usePageTitle(site.seo_title || formatPageTitle(uiText("登录")));
   const params = new URLSearchParams(location.search);
   const destination = getDestination(location.search);
   const wantsRegister = params.get("tab") === "register";
@@ -115,7 +116,7 @@ export default function Login() {
   /** 登录 / 注册成功：带上想法，盖上欢迎过渡，稍后进首页（减少动态效果时立刻进） */
   const enter = (name: string) => {
     saveCarry(idea.trim());
-    setWelcome(name ? `欢迎，${name}` : "欢迎来到连镜");
+    setWelcome(name ? uiFormat("欢迎，{0}", name) : uiFormat("欢迎来到{0}", site.name));
     enterTimer.current = window.setTimeout(
       () => navigate(destination, { replace: true }),
       reducedMotion ? 0 : ENTER_MS,
@@ -156,21 +157,24 @@ export default function Login() {
       <LoginStage>{player.count > 0 && <ShowcaseLayers player={player} />}</LoginStage>
 
       <header className="absolute inset-x-0 top-0 z-10 flex h-16 items-center justify-between px-4 md:h-18 md:px-8">
-        <div className="flex items-center gap-2.5 text-lg font-semibold tracking-wide">
+        <div className="flex min-w-0 items-center gap-2.5 text-lg font-semibold tracking-wide">
           <Logo size={32} bright />
-          连镜
-          <span className="border-stage-glass-border text-on-stage-muted ml-1 border-l pl-3 text-[13px] font-normal tracking-normal max-md:hidden">
-            {BRAND_SLOGAN}
-          </span>
+          <span className="truncate">{site.name}</span>
+          {site.signature && (
+            <span className="text-on-stage-muted shrink-0 text-xs font-medium tracking-normal max-sm:hidden">
+              by 7Code
+            </span>
+          )}
         </div>
-        <div className="flex gap-2">
+        <div className="flex shrink-0 gap-2">
+          <LanguagePicker compact disabled={loading} />
           <motion.button
             type="button"
             whileTap={TAP}
             onClick={() => openCard("login")}
             className="hover:bg-stage-glass focus-visible:ring-on-stage/60 h-9 rounded-full px-3.5 outline-none focus-visible:ring-2"
           >
-            登录
+            {seven && !cardOpen ? <>7Code {uiText("登录")}</> : uiText("登录")}
           </motion.button>
           {registerOpen && (
             <motion.button
@@ -185,28 +189,31 @@ export default function Login() {
         </div>
       </header>
 
-      {/* 卡片展开时标题上移、缩小，副标题和角标淡出，把位置让给卡片 */}
+      {/* 展开表单时隐藏宣传语，把位置让给卡片 */}
       <div className="absolute inset-0 z-[5] flex flex-col items-center justify-center px-4 pb-[10svh]">
         <span
           className={cn(
-            "bg-stage-glass border-stage-glass-border text-on-stage-muted inline-flex h-7 items-center gap-1.5 rounded-full border px-3 text-xs tracking-[0.12em] backdrop-blur-md transition-opacity duration-200",
-            cardOpen && "pointer-events-none opacity-0",
+            "bg-stage-glass border-stage-glass-border text-on-stage-muted inline-flex max-w-[92vw] max-h-20 overflow-hidden min-h-7 text-center items-center gap-1.5 rounded-full border px-3 text-xs tracking-[0.12em] backdrop-blur-md transition-opacity duration-200",
+            cardOpen && "hidden",
           )}
         >
           <Clapperboard className="size-3.5" />
-          AI 视频创作画布
+          {copy.description}
         </span>
-        <WordSwapTitle
+        <h1
           className={cn(
-            "mt-5 text-center text-[clamp(40px,5.8vw,78px)] leading-[1.06] font-semibold tracking-[-0.035em] [text-shadow:0_2px_30px_oklch(0_0_0/0.35)]",
+            "mt-5 max-w-[1000px] text-balance text-center line-clamp-3 break-words text-[clamp(32px,5.8vw,78px)] leading-[1.15] font-semibold tracking-[-0.035em] [text-shadow:0_2px_30px_oklch(0_0_0/0.35)]",
             "transition-transform duration-[440ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none",
-            cardOpen && "-translate-y-3 scale-[0.86]",
+            cardOpen && "hidden",
           )}
-        />
+        >
+          {copy.lead}
+          <span className="text-beam-bright">{copy.accent}</span>
+        </h1>
         <p
           className={cn(
             "text-on-stage-muted mx-auto mt-4 max-w-[560px] text-center text-[15px] leading-relaxed transition-opacity duration-200 md:text-[16.5px]",
-            cardOpen && "pointer-events-none opacity-0",
+            cardOpen && "hidden",
           )}
         >
           写下脑海里的画面，AI 帮你拆分镜、生成镜头，在一张画布上连成故事。
@@ -216,7 +223,11 @@ export default function Login() {
             open={cardOpen}
             idea={idea}
             title={
-              activeMode === "login" ? "登录" : activeMode === "forgot" ? "找回密码" : "加入连镜"
+              activeMode === "login"
+                ? "登录"
+                : activeMode === "forgot"
+                  ? "找回密码"
+                  : uiFormat("加入{0}", site.name)
             }
             onIdeaChange={setIdea}
             onStart={() => openCard(registerOpen ? "register" : "login")}
@@ -267,6 +278,9 @@ export default function Login() {
         </footer>
       )}
 
+      <div className="text-on-stage-muted pointer-events-none absolute inset-x-3 bottom-1 z-10 truncate text-center text-[11px]">
+        {[site.copyright, site.icp, site.contact].filter(Boolean).join(" · ")}
+      </div>
       {/* 进入过渡：黑场里亮出 Logo 两笔和欢迎语，随后跳到首页 */}
       <AnimatePresence>
         {welcome && (

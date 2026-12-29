@@ -1,3 +1,4 @@
+import { uiText } from "@/i18n/ui";
 import { useEffect, useState, type FormEvent } from "react";
 import { ArrowLeft, ArrowRight, LoaderCircle, LockKeyhole, Mail, ShieldCheck } from "lucide-react";
 import { toast } from "sonner";
@@ -63,7 +64,7 @@ export function ForgotForm({ onDone }: { onDone: () => void }) {
       setRemaining(CODE_COOLDOWN_SECONDS);
       toast.success("验证码已发送，10 分钟内有效");
     } catch (caught) {
-      applyError(caught, "验证码发送失败，请稍后重试");
+      applyError(caught, uiText("验证码发送失败，请稍后重试"));
     } finally {
       setSending(false);
     }
@@ -85,7 +86,7 @@ export function ForgotForm({ onDone }: { onDone: () => void }) {
       toast.success("密码已重置，请用新密码登录");
       onDone();
     } catch (caught) {
-      applyError(caught, "重置失败，请检查验证码和新密码");
+      applyError(caught, uiText("重置失败，请检查验证码和新密码"));
     } finally {
       setLoading(false);
     }

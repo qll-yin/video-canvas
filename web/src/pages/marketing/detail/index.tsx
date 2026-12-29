@@ -1,3 +1,4 @@
+import { siteName } from "@/store/site";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router";
 import { ShoppingBag, X } from "lucide-react";
@@ -323,7 +324,7 @@ export default function MarketingDetailPage() {
     <FocusLoader
       icon={<Logo size={56} animated />}
       plainIcon
-      title="连镜"
+      title={siteName()}
       subtitle={project ? `正在打开「${project.title}」` : "正在打开营销片"}
       label={project ? `正在打开营销片「${project.title}」` : "正在打开营销片"}
       ready={!!project}

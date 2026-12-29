@@ -1,3 +1,4 @@
+import { uiText } from "@/i18n/ui";
 import { motion } from "motion/react";
 import { ChevronDown } from "lucide-react";
 
@@ -45,7 +46,7 @@ export function ModelMenu({
       status === "ready" ? "暂无可用模型" : status === "error" ? "模型加载失败" : "加载模型…";
     return (
       <button type="button" disabled className={BAR_BUTTON}>
-        <span className="truncate">{label}</span>
+        <span className="truncate">{uiText(label)}</span>
       </button>
     );
   }

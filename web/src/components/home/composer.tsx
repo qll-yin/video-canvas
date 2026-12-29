@@ -1,3 +1,4 @@
+import { uiFormat } from "@/i18n/ui";
 import {
   useEffect,
   useLayoutEffect,
@@ -270,10 +271,10 @@ export function Composer({
         <div className="flex-1" />
         {showCredits && (
           <span
-            title={`预估积分，以实际扣费为准${available === null ? "" : `；可用 ${available}`}`}
+            title={`预估积分，以实际扣费为准${available === null ? "" : uiFormat("；可用 {0}", available)}`}
             className={cn(
               "mr-1 inline-flex items-center gap-1 text-[13px] tabular-nums",
-              state.tone === "bad" && state.hint?.startsWith("余额")
+              state.tone === "bad" && available !== null && state.creditsTotal > available
                 ? "text-destructive font-medium"
                 : "text-muted-foreground",
             )}

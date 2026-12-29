@@ -1,3 +1,5 @@
+import { uiText } from "@/i18n/ui";
+import { siteName } from "@/store/site";
 import { useState, type ReactNode } from "react";
 import { Terminal, User } from "lucide-react";
 import { useNavigate } from "react-router";
@@ -31,7 +33,7 @@ export function SidebarAccount({ children }: { children?: ReactNode }) {
   return (
     <>
       <NavUser
-        name={name ?? "我的账户"}
+        name={name ?? uiText("我的账户")}
         description={isAdmin ? "管理员" : me?.nickname ? `@${me.username}` : undefined}
         initials={name ? avatarInitial(name) : "我"}
         avatarSrc={me?.avatarUrl}
@@ -43,7 +45,7 @@ export function SidebarAccount({ children }: { children?: ReactNode }) {
         {children}
         <DropdownMenuItem onClick={() => setCLIOpen(true)}>
           <Terminal />
-          连镜 CLI
+          {siteName()} CLI
         </DropdownMenuItem>
       </NavUser>
       <CLIAgentDialog open={cliOpen} onOpenChange={setCLIOpen} />

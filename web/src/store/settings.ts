@@ -1,3 +1,4 @@
+import { initialSite } from "@/store/site";
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 
@@ -63,13 +64,22 @@ const DEFAULT_SETTINGS: Settings = {
   background: "dots",
   wheelMode: "pan",
   collaborationAlignment: true,
-  theme: "dark",
+  theme: initialSite?.theme ?? "dark",
   showHints: true,
   defaultModels: {},
   customModels: [],
 };
 
 const STORAGE_KEY = "video-design-settings";
+// 沿用旧版已保存的明暗偏好。站点提供的默认值不写入个人偏好。
+function hasPersonalTheme() {
+  try {
+    return !!JSON.parse(localStorage.getItem(STORAGE_KEY) ?? "null")?.state?.theme;
+  } catch {
+    return false;
+  }
+}
+let personalTheme = hasPersonalTheme();
 
 /**
  * 全局设置：画布要读，节点的模型下拉也要读，所以放一个 store 里。
@@ -81,6 +91,7 @@ export const useSettingsStore = create<SettingsStore>()(
       ...DEFAULT_SETTINGS,
 
       updateSettings: (key, value) => {
+        if (key === "theme") personalTheme = true;
         set({ [key]: value } as Pick<Settings, typeof key>);
         if (key === "theme") applyTheme(get().theme);
       },
@@ -113,6 +124,7 @@ export const useSettingsStore = create<SettingsStore>()(
         const defaults = keys
           ? Object.fromEntries(keys.map((key) => [key, DEFAULT_SETTINGS[key]]))
           : DEFAULT_SETTINGS;
+        if (!keys || keys.includes("theme")) personalTheme = false;
         set(defaults);
         if (!keys || keys.includes("theme")) applyTheme(DEFAULT_SETTINGS.theme);
       },
@@ -128,11 +140,11 @@ export const useSettingsStore = create<SettingsStore>()(
         showHints,
         defaultModels,
         customModels,
-      }): Settings => ({
+      }): Partial<Settings> => ({
         background,
         wheelMode,
         collaborationAlignment,
-        theme,
+        ...(personalTheme ? { theme } : {}),
         showHints,
         defaultModels,
         customModels,
@@ -151,4 +163,12 @@ export const useSettingsStore = create<SettingsStore>()(
  */
 export function initTheme() {
   applyTheme(useSettingsStore.getState().theme);
+}
+
+/** 已保存的个人主题始终优先，未保存时跟随站点默认。 */
+export function applySiteTheme(theme: ThemeSetting) {
+  DEFAULT_SETTINGS.theme = theme;
+  if (personalTheme) return;
+  if (useSettingsStore.getState().theme !== theme) useSettingsStore.setState({ theme });
+  applyTheme(theme);
 }

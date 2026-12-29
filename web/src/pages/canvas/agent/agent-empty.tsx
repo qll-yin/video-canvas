@@ -1,3 +1,4 @@
+import { uiText } from "@/i18n/ui";
 import type { ReactNode } from "react";
 import { motion } from "motion/react";
 import { ArrowUpRight, Clapperboard, LayoutGrid, Users, type LucideIcon } from "lucide-react";
@@ -119,7 +120,7 @@ export function AgentEmpty({
               </span>
               <span className="min-w-0 flex-1">
                 <span className={branded ? "block font-medium" : "block truncate"}>
-                  {label ?? text}
+                  {label ?? uiText(text)}
                 </span>
                 {description && (
                   <span className="text-muted-foreground block text-[11px] leading-4">

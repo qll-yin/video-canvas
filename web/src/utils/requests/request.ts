@@ -1,3 +1,4 @@
+import { uiText } from "@/i18n/ui";
 import axios from "axios";
 import { toast } from "sonner";
 import type { AxiosInstance, AxiosResponse, InternalAxiosRequestConfig } from "axios";
@@ -68,10 +69,17 @@ const reject = (error: ApiError, silent = false) => {
   if (!silent) {
     // 有的错误能给用户一个出路（积分不足 → 去充值）：动作由业务模块注册，这里只查表
     const action = getErrorAction(error.code);
-    toast.error(error.message, {
-      id: `api:${error.code}`,
-      action: action ? { label: action.label, onClick: action.onClick } : undefined,
-    });
+    toast.error(
+      typeof location !== "undefined" &&
+        location.pathname.startsWith("/admin/") &&
+        location.pathname !== "/admin/settings/site"
+        ? error.message
+        : uiText(error.message),
+      {
+        id: `api:${error.code}`,
+        action: action ? { label: action.label, onClick: action.onClick } : undefined,
+      },
+    );
   }
   return Promise.reject(error);
 };

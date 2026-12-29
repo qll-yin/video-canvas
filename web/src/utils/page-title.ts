@@ -1,15 +1,14 @@
+import { siteName, useSite } from "@/store/site";
+import { uiText } from "@/i18n/ui";
 import { findNav } from "@/pages/admin/admin-nav";
-
-/** 应用名：所有标签页标题的末尾 */
-export const APP_NAME = "连镜";
 
 /**
  * 拼浏览器标签页标题：各段用「 - 」连接，末尾固定是应用名，空段忽略
  * @param parts 从具体到概括的各段，如 ["模型渠道", "后台管理"]
- * @returns 如「模型渠道 - 后台管理 - 连镜」
+ * @returns 如「模型渠道 - 后台管理 - 开场有戏」
  */
 export function formatPageTitle(...parts: (string | null | undefined)[]): string {
-  return [...parts.map((part) => part?.trim()), APP_NAME].filter(Boolean).join(" - ");
+  return [...parts.map((part) => part?.trim()), siteName()].filter(Boolean).join(" - ");
 }
 
 /**
@@ -17,6 +16,8 @@ export function formatPageTitle(...parts: (string | null | undefined)[]): string
  * @param pathname 当前路径，如 /admin/ai/channels
  */
 export function adminPageTitle(pathname: string): string {
+  if (pathname === "/admin/settings/site")
+    return formatPageTitle(uiText("站点设置"), uiText("后台管理"));
   return formatPageTitle(findNav(pathname)?.item.label, "后台管理");
 }
 
@@ -26,7 +27,7 @@ export function adminPageTitle(pathname: string): string {
  * @param prefix 状态前缀（如「⏸ 待批准 · 」），没有为空串
  */
 export function canvasPageTitle(title: string, prefix = ""): string {
-  return prefix + formatPageTitle(title.trim() || "未命名画布");
+  return prefix + formatPageTitle(title.trim() || uiText("未命名画布"));
 }
 
 /** 首页外壳下各一级页面的名称，首页（创作页）只显示应用名 */
@@ -44,5 +45,6 @@ const HOME_SECTIONS: Record<string, string> = {
  * @param pathname 当前路径
  */
 export function homePageTitle(pathname: string): string {
-  return formatPageTitle(HOME_SECTIONS[pathname.split("/")[1] ?? ""]);
+  const label = HOME_SECTIONS[pathname.split("/")[1] ?? ""];
+  return label ? formatPageTitle(uiText(label)) : useSite.getState().seo_title || siteName();
 }

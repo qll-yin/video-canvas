@@ -1,9 +1,10 @@
+import { language, uiText } from "@/i18n/ui";
 import { motion, useReducedMotion } from "motion/react";
 
 import { DURATION, EASE_OUT, STAGGER } from "@/lib/motion";
 
-/** 标题里带琥珀流光的词 */
-const HIGHLIGHT = "创作";
+/** 标题里带品牌色流光的词 */
+const HIGHLIGHT = uiText("创作");
 
 /** 每个字入场时从下方升起的距离（px） */
 const RISE = 8;
@@ -16,9 +17,15 @@ const RISE = 8;
  */
 export function GreetingTitle({ hello }: { hello: string }) {
   const reduced = useReducedMotion();
-  const lead = [...`${hello}，今天想要`];
+  if (language === "en")
+    return (
+      <h1 className="font-display text-center text-2xl font-bold md:text-3xl">
+        {uiText(hello)}! What will you <span className="home-glow-text">create</span> today?
+      </h1>
+    );
+  const lead = [...`${uiText(hello)}，今天想要`];
   const tail = [...HIGHLIGHT];
-  const end = [..."什么？"];
+  const end = [...uiText("什么？")];
 
   /** 第 index 个节拍的入场参数 */
   const enter = (index: number) => ({
@@ -29,7 +36,7 @@ export function GreetingTitle({ hello }: { hello: string }) {
 
   return (
     <h1
-      aria-label={`${hello}，今天想要${HIGHLIGHT}什么？`}
+      aria-label={[...lead, ...tail, ...end].join("")}
       className="font-display text-[26px] font-black tracking-wide md:text-[34px]"
     >
       <span aria-hidden>

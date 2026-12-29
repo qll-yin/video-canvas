@@ -12,6 +12,7 @@ const (
 	AdminAuditUserRole      = "user.role"
 	AdminAuditResetPassword = "user.reset_password"
 	AdminAuditUserLimit     = "user.limit"
+	AdminAuditSettingsSite  = "settings.site"
 	AdminAuditSettingsReg   = "settings.register"
 	AdminAuditSettingsSMTP  = "settings.smtp"
 

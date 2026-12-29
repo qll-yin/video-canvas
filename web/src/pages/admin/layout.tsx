@@ -1,3 +1,4 @@
+import { uiText } from "@/i18n/ui";
 import { useCallback, useEffect, useLayoutEffect, useState, type CSSProperties } from "react";
 import { ShieldCheck } from "lucide-react";
 import { Outlet, useLocation } from "react-router";
@@ -144,11 +145,17 @@ function AdminBody({ revealed }: { revealed: boolean }) {
             <Breadcrumb>
               <BreadcrumbList>
                 <BreadcrumbItem className="hidden sm:inline-flex">
-                  {current?.group.label ?? "后台管理"}
+                  {pathname === "/admin/settings/site"
+                    ? uiText("系统设置")
+                    : (current?.group.label ?? "后台管理")}
                 </BreadcrumbItem>
                 <BreadcrumbSeparator className="hidden sm:block" />
                 <BreadcrumbItem>
-                  <BreadcrumbPage>{current?.item.label ?? "后台"}</BreadcrumbPage>
+                  <BreadcrumbPage>
+                    {pathname === "/admin/settings/site"
+                      ? uiText("站点设置")
+                      : (current?.item.label ?? "后台")}
+                  </BreadcrumbPage>
                 </BreadcrumbItem>
               </BreadcrumbList>
             </Breadcrumb>

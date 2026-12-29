@@ -1,3 +1,4 @@
+import { language, uiText, uiFormat } from "@/i18n/ui";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { RefreshCw } from "lucide-react";
 import { toast } from "sonner";
@@ -11,10 +12,10 @@ import { startSeven } from "@/utils/seven";
 import { getRole } from "@/utils/storage/token";
 
 const statusText = {
-  paid: "已到账",
-  pending: "确认中",
-  insufficient: "余额不足",
-  denied: "未扣款",
+  paid: uiText("已到账"),
+  pending: uiText("确认中"),
+  insufficient: uiText("余额不足"),
+  denied: uiText("未扣款"),
 };
 const disabled = { amount: 0, daily: 0, threshold: 0 };
 
@@ -152,8 +153,9 @@ function WalletCard({ wallet: w, refresh }: { wallet: SevenWallet; refresh: () =
               "余额暂不可用"
             ) : (
               <>
-                余额 {(w.quota / w.unit_cost).toLocaleString("zh-CN", { maximumFractionDigits: 6 })}{" "}
-                {label} · 1 {label} 可兑换 {w.unit_credits} 积分
+                余额{" "}
+                {(w.quota / w.unit_cost).toLocaleString(language, { maximumFractionDigits: 6 })}{" "}
+                {label} · {uiFormat("1 {0} 可兑换 {1} 积分", label, w.unit_credits)}
               </>
             )}
           </p>
@@ -185,7 +187,7 @@ function WalletCard({ wallet: w, refresh }: { wallet: SevenWallet; refresh: () =
       ) : (
         <div className="flex flex-wrap items-end gap-3">
           <label className="grid gap-1.5">
-            兑换金额（{label}）
+            {uiFormat("兑换金额（{0}）", label)}
             <Input
               className="w-36"
               type="number"
@@ -203,9 +205,9 @@ function WalletCard({ wallet: w, refresh }: { wallet: SevenWallet; refresh: () =
             {pending
               ? "订单确认中"
               : confirm
-                ? "确认扣除 " + units + " " + label
+                ? uiFormat("确认扣除 {0} {1}", units, label)
                 : valid
-                  ? "兑换 " + units * w.unit_credits + " 积分"
+                  ? uiFormat("兑换 {0} 积分", units * w.unit_credits)
                   : "请输入可用金额"}
           </Button>
           {confirm && (
@@ -219,7 +221,7 @@ function WalletCard({ wallet: w, refresh }: { wallet: SevenWallet; refresh: () =
         <summary className="cursor-pointer font-medium">
           自动兑换 ·{" "}
           {w.amount
-            ? "已开启，每次 " + w.amount + " " + label + "，每日最多 " + w.daily + " " + label
+            ? uiFormat("已开启，每次 {0} {1}，每日最多 {2} {1}", w.amount, label, w.daily)
             : "未开启"}
         </summary>
         <p className="text-muted-foreground my-3 leading-relaxed">
@@ -243,9 +245,9 @@ function WalletCard({ wallet: w, refresh }: { wallet: SevenWallet; refresh: () =
               <label key={key} className="grid gap-1.5">
                 {
                   {
-                    threshold: "低于多少积分",
-                    amount: "每次扣款（" + label + "）",
-                    daily: "每日上限（" + label + "）",
+                    threshold: uiText("低于多少积分"),
+                    amount: uiFormat("每次扣款（{0}）", label),
+                    daily: uiFormat("每日上限（{0}）", label),
                   }[key]
                 }
                 <Input

@@ -1,3 +1,4 @@
+import { localizeUI } from "./build/localize-ui.ts";
 import path from "path";
 import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
@@ -8,7 +9,17 @@ const proxyTarget = process.env.VITE_PROXY_TARGET ?? "http://localhost:8080";
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  plugins: [
+    {
+      name: "video-canvas-ui-language",
+      enforce: "pre",
+      transform(code, id) {
+        return localizeUI(code, id);
+      },
+    },
+    react(),
+    tailwindcss(),
+  ],
   server: {
     proxy: {
       // 开发时 VITE_API_BASE_URL 用相对地址 /api/v1，请求与 WebSocket 都走这条代理，

@@ -1,3 +1,4 @@
+import { uiText, uiFormat } from "@/i18n/ui";
 import {
   useLayoutEffect,
   useRef,
@@ -91,13 +92,17 @@ export function MarketingComposer({ project }: { project?: Project }) {
 
   const videoCaps = model?.capabilities;
   const refDisabledReason = !model
-    ? "暂无可用的视频模型"
+    ? uiText("暂无可用的视频模型")
     : (videoCaps?.refs.video.on ?? false) && (videoCaps?.refs.video.max ?? 0) > 0
       ? null
       : `${model.label} 不支持参考视频`;
   const refMax = refVideoMaxSeconds(videoCaps) ?? options.refVideoMaxSeconds;
   const refHint = `上传爆款参考视频（可选${refMax ? `，≤${refMax} 秒` : ""}）`;
-  const insufficient = state.hint?.startsWith("余额") ?? false;
+  const insufficient =
+    state.tone === "bad" &&
+    composer.available !== null &&
+    composer.credits !== null &&
+    composer.credits > composer.available;
 
   return (
     <form
@@ -203,7 +208,7 @@ export function MarketingComposer({ project }: { project?: Project }) {
         <div className="flex-1" />
         <span
           title={`写脚本预估积分（各环节之和），出片另计${
-            composer.available === null ? "" : `；可用 ${composer.available}`
+            composer.available === null ? "" : uiFormat("；可用 {0}", composer.available)
           }`}
           className={cn(
             "mr-1 inline-flex items-center gap-1 text-[13px] tabular-nums",

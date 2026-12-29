@@ -2,19 +2,9 @@ import { useState, type ReactNode } from "react";
 import { Film, ImageIcon, Minus, Plus, Upload } from "lucide-react";
 
 import type { ShowcaseAdminItem, ShowcaseSettings } from "@/api/admin/showcase/type";
-import {
-  EmptyState,
-  EmptyStateActions,
-  EmptyStateIcon,
-  EmptyStateTitle,
-} from "@/components/admin-ui/empty-state";
+import { EmptyState, EmptyStateIcon, EmptyStateTitle } from "@/components/admin-ui/empty-state";
 import { Notice } from "@/components/admin-ui/notice";
-import {
-  PageHeader,
-  PageHeaderActions,
-  PageHeaderHeading,
-  PageHeaderTitle,
-} from "@/components/admin-ui/page-header";
+import { uiText as t, uiFormat } from "@/i18n/ui";
 import { ShowcaseLayers } from "@/components/showcase/showcase-layers";
 import { ShowcaseProgress } from "@/components/showcase/showcase-progress";
 import { Button } from "@/components/ui/button";
@@ -24,12 +14,11 @@ import { Switch } from "@/components/ui/switch";
 import { GLASS_PANEL } from "@/components/admin-ui/glass";
 import { cn } from "@/lib/utils";
 import { useShowcasePlayer } from "@/hooks/use-showcase-player";
-import { useAdminStore } from "@/store/admin";
-import { canManageInfra } from "@/utils/admin/role";
+import { palette, type SiteSettings } from "@/store/site";
+import { LoginStage, loginCopy } from "@/pages/login/login-stage";
 import { CLIP_SECONDS_MAX, CLIP_SECONDS_MIN } from "@/utils/showcase/rules";
 
-import { ReadOnlyNotice } from "../../shared";
-import { SettingsError } from "../settings-state";
+import { PreviewBrand } from "../site-preview";
 import { ShowcaseLibrary } from "./showcase-library";
 import { ShowcaseList } from "./showcase-list";
 import { ShowcaseSheet } from "./showcase-sheet";
@@ -51,50 +40,64 @@ function PanelHead({ title, aside }: { title: string; aside?: string }) {
   );
 }
 
-/**
- * 实时预览：和登录页用同一个播放器，只播启用的作品。
- * 改动保存后立刻生效，所以这里直接读服务端返回的列表和设置。
- */
+/** 草稿文案和已启用的作品共用访客登录页的舞台与播放器。 */
 function ShowcasePreview({
+  site,
   items,
   settings,
 }: {
+  site: SiteSettings;
   items: ReturnType<typeof useShowcaseAdmin>["playerItems"];
   settings: ShowcaseSettings;
 }) {
-  const player = useShowcasePlayer(items, settings.clip_seconds, settings.poster_only_on_save_data);
-  const playing = settings.show_on_login && items.length > 0;
-
-  let note: string | null =
-    `${items.length} 条 · 一轮约 ${items.length * settings.clip_seconds} 秒`;
-  if (!settings.show_on_login) note = "登录页播放已关闭";
-  else if (items.length === 0) note = null;
+  const player = useShowcasePlayer(
+    settings.show_on_login ? items : [],
+    settings.clip_seconds,
+    settings.poster_only_on_save_data,
+  );
+  const ink = palette(site.brand_color).dark;
+  const copy = loginCopy(site);
+  const note = !settings.show_on_login
+    ? t("登录页播放已关闭")
+    : items.length === 0
+      ? t("没有启用的作品，显示默认背景")
+      : uiFormat("{0} 条 · 一轮约 {1} 秒", items.length, items.length * settings.clip_seconds);
 
   return (
     <Card className={cn(GLASS_PANEL, "gap-0 py-0")}>
-      <PanelHead title="实时预览" />
+      <PanelHead title={t("实时预览")} />
       <CardContent className="py-4">
-        <div className="bg-stage text-on-stage relative aspect-[16/10] overflow-hidden rounded-xl">
-          {/* 没有作品时和登录页一样是两团柔光的渐变 */}
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_60%_at_70%_30%,var(--stage-glow-a),transparent_70%),radial-gradient(ellipse_60%_60%_at_20%_85%,var(--stage-glow-b),transparent_70%)]" />
-          {playing && <ShowcaseLayers player={player} />}
-          <div className="pointer-events-none absolute inset-0 z-10 bg-[linear-gradient(to_bottom,var(--stage-scrim-edge)_0%,transparent_24%,transparent_58%,var(--stage-scrim-edge)_100%),radial-gradient(ellipse_58%_46%_at_50%_47%,var(--stage-scrim-center),transparent_72%)]" />
-          <div className="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-center gap-2 pb-3.5">
-            <span className="text-[17px] font-semibold tracking-tight [text-shadow:0_1px_12px_oklch(0_0_0/0.4)]">
-              从一句话，到一部片。
-            </span>
-            <span className="bg-on-stage block h-4.5 w-[22%] rounded-full" />
+        <div className="bg-stage text-on-stage relative isolate flex aspect-[16/10] min-h-56 flex-col justify-between gap-3 overflow-hidden rounded-xl p-4">
+          <LoginStage>{player.count > 0 && <ShowcaseLayers player={player} />}</LoginStage>
+          <div className="relative flex min-w-0 items-center justify-between gap-2">
+            <PreviewBrand site={site} dark ink={ink} />
+            <span className="shrink-0 text-xs">{t("登录")}</span>
           </div>
-          <p className="text-on-stage-muted absolute inset-x-2.5 bottom-2 z-10 truncate text-[11px]">
-            {playing && player.current
-              ? `“${player.current.prompt}”`
-              : "没有启用的作品，显示默认背景"}
-          </p>
+          <div className="relative grid min-w-0 justify-items-center gap-2 text-center">
+            <span className="bg-stage-glass border-stage-glass-border text-on-stage-muted max-w-full truncate rounded-full border px-2 py-1 text-[11px]">
+              {copy.description}
+            </span>
+            <h3 className="line-clamp-3 max-w-full text-xl font-bold break-words text-balance">
+              {copy.lead}
+              <span style={{ color: ink }}>{copy.accent}</span>
+            </h3>
+            <span
+              className="mt-1 rounded-full px-4 py-1.5 text-xs font-medium text-black"
+              style={{ background: ink }}
+            >
+              {t("开始创作")}
+            </span>
+          </div>
+          <div className="text-on-stage-muted relative min-h-4 truncate text-[11px]">
+            {player.current
+              ? player.current.prompt
+              : [site.copyright, site.icp, site.contact].filter(Boolean).join(" · ")}
+          </div>
         </div>
-        {playing && (
+        {player.count > 0 && (
           <ShowcaseProgress player={player} tone="plain" className="mt-3 justify-between" />
         )}
-        {note && <p className="text-muted-foreground mt-2.5 text-xs leading-relaxed">{note}</p>}
+        <p className="text-muted-foreground mt-2.5 text-xs leading-relaxed">{note}</p>
       </CardContent>
     </Card>
   );
@@ -137,13 +140,13 @@ function SettingsPanel({
 
   return (
     <Card className={cn(GLASS_PANEL, "gap-0 py-0")}>
-      <PanelHead title="轮播设置" />
+      <PanelHead title={t("轮播设置")} />
       <CardContent className="py-1.5">
-        <SettingRow title="每条播放时长">
+        <SettingRow title={t("每条播放时长")}>
           <div className="border-border inline-flex items-center overflow-hidden rounded-lg border">
             <button
               type="button"
-              aria-label="减少一秒"
+              aria-label={t("减少一秒")}
               disabled={!canWrite || settings.clip_seconds <= CLIP_SECONDS_MIN}
               onClick={() => setSeconds(settings.clip_seconds - 1)}
               className="text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:ring-ring/50 grid size-7.5 place-items-center outline-none focus-visible:ring-2 focus-visible:ring-inset disabled:opacity-40 disabled:hover:bg-transparent"
@@ -151,11 +154,11 @@ function SettingsPanel({
               <Minus className="size-4" />
             </button>
             <output className="w-11 text-center text-sm tabular-nums">
-              {settings.clip_seconds} 秒
+              {uiFormat("{0} 秒", settings.clip_seconds)}
             </output>
             <button
               type="button"
-              aria-label="增加一秒"
+              aria-label={t("增加一秒")}
               disabled={!canWrite || settings.clip_seconds >= CLIP_SECONDS_MAX}
               onClick={() => setSeconds(settings.clip_seconds + 1)}
               className="text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:ring-ring/50 grid size-7.5 place-items-center outline-none focus-visible:ring-2 focus-visible:ring-inset disabled:opacity-40 disabled:hover:bg-transparent"
@@ -164,7 +167,7 @@ function SettingsPanel({
             </button>
           </div>
         </SettingRow>
-        <SettingRow title="登录页播放" htmlFor="showcase-on-login">
+        <SettingRow title={t("登录页播放")} htmlFor="showcase-on-login">
           <Switch
             id="showcase-on-login"
             checked={settings.show_on_login}
@@ -172,7 +175,7 @@ function SettingsPanel({
             onCheckedChange={(checked) => onChange({ ...settings, show_on_login: checked })}
           />
         </SettingRow>
-        <SettingRow title="省流量时只显示封面" htmlFor="showcase-save-data">
+        <SettingRow title={t("省流量时只显示封面")} htmlFor="showcase-save-data">
           <Switch
             id="showcase-save-data"
             checked={settings.poster_only_on_save_data}
@@ -187,14 +190,16 @@ function SettingsPanel({
   );
 }
 
-/**
- * 登录页展示（/admin/settings/showcase，设计稿「后台 · 登录页展示」）：
- * 左边是展示作品列表，右边是实时预览和轮播设置；顶部两个入口：上传视频、从素材库添加。
- * super_admin 可改，admin 只读。请求错误的全局提示由拦截器弹，这里不重复。
- */
-export default function ShowcaseSettingsPage() {
-  const role = useAdminStore((state) => state.role);
-  const canWrite = canManageInfra(role);
+/** 站点设置的登录页标签。宣传语保留在上层草稿中，作品和播放设置沿用原接口。 */
+export default function LoginSettings({
+  site,
+  canWrite,
+  children,
+}: {
+  site: SiteSettings;
+  canWrite: boolean;
+  children: ReactNode;
+}) {
   const admin = useShowcaseAdmin();
   const [sheet, setSheet] = useState<SheetState>({ open: false, item: null });
   const [libraryOpen, setLibraryOpen] = useState(false);
@@ -202,102 +207,103 @@ export default function ShowcaseSettingsPage() {
   const enabledCount = view?.items.filter((item) => item.enabled).length ?? 0;
 
   return (
-    <div className="h-full overflow-y-auto">
-      <main className="px-4 py-6 lg:px-6">
-        <PageHeader>
-          <PageHeaderHeading>
-            <PageHeaderTitle>登录页展示</PageHeaderTitle>
-          </PageHeaderHeading>
-          {canWrite && (
-            <PageHeaderActions>
-              <Button variant="outline" onClick={() => setSheet({ open: true, item: null })}>
-                <Upload />
-                上传视频
-              </Button>
-              <Button onClick={() => setLibraryOpen(true)}>
-                <ImageIcon />
-                从素材库添加
-              </Button>
-            </PageHeaderActions>
-          )}
-        </PageHeader>
-
-        {!canWrite && <ReadOnlyNotice className="mb-4" what="修改登录页展示" />}
-
-        {status === "loading" && <Skeleton className="h-80 w-full rounded-xl" />}
-        {status === "error" && <SettingsError onRetry={() => void admin.reload()} />}
-        {status === "ready" && view && (
-          <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr)_360px]">
-            <Card className={cn(GLASS_PANEL, "gap-0 py-0")}>
-              <PanelHead
-                title="展示作品"
-                aside={
-                  view.items.length > 0
-                    ? `${enabledCount} / ${view.items.length} 已启用`
-                    : undefined
-                }
-              />
-              {view.items.length > 0 && enabledCount === 0 && (
-                <Notice tone="warning" className="m-3 mb-0">
-                  没有启用的作品，登录页显示默认背景
-                </Notice>
+    <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:grid-rows-[auto_1fr]">
+      <section className="bg-card grid min-w-0 gap-2 rounded-2xl border p-5">
+        {children}
+        <p className="text-muted-foreground text-xs leading-relaxed">
+          {t("宣传语随站点设置保存，作品和轮播调整即时生效。")}
+        </p>
+      </section>
+      {status === "loading" && <Skeleton className="h-80 w-full rounded-xl" />}
+      {status === "error" && (
+        <Button variant="outline" onClick={() => void admin.reload()}>
+          {t("加载失败，点击重试")}
+        </Button>
+      )}
+      {status === "ready" && view && (
+        <>
+          <aside className="grid min-w-0 gap-5 lg:sticky lg:top-5 lg:col-start-2 lg:row-span-2 lg:row-start-1">
+            <ShowcasePreview site={site} items={admin.playerItems} settings={view.settings} />
+            <SettingsPanel
+              settings={view.settings}
+              canWrite={canWrite}
+              onChange={(next) => void admin.saveSettings(next)}
+            />
+          </aside>
+          <Card className={cn(GLASS_PANEL, "min-w-0 gap-0 py-0 lg:col-start-1")}>
+            <CardHeader className="flex flex-row flex-wrap items-center justify-between gap-3 border-b py-3.5">
+              <div className="grid gap-1">
+                <CardTitle className="text-sm">{t("展示作品")}</CardTitle>
+                {view.items.length > 0 && (
+                  <span className="text-muted-foreground text-xs tabular-nums">
+                    {uiFormat("{0} / {1} 已启用", enabledCount, view.items.length)}
+                  </span>
+                )}
+              </div>
+              {canWrite && (
+                <div className="flex flex-wrap gap-2">
+                  <Button
+                    size="sm"
+                    variant="outline"
+                    onClick={() => setSheet({ open: true, item: null })}
+                  >
+                    <Upload />
+                    {t("上传视频")}
+                  </Button>
+                  <Button size="sm" onClick={() => setLibraryOpen(true)}>
+                    <ImageIcon />
+                    {t("从素材库添加")}
+                  </Button>
+                </div>
               )}
-              {enabledCount > RECOMMENDED_MAX && (
-                <Notice tone="warning" className="m-3 mb-0">
-                  已启用 {enabledCount} 条，建议不超过 {RECOMMENDED_MAX} 条
-                </Notice>
-              )}
-              {view.items.length === 0 ? (
-                <EmptyState className="m-4 border-0">
-                  <EmptyStateIcon>
-                    <Film />
-                  </EmptyStateIcon>
-                  <EmptyStateTitle>还没有展示作品</EmptyStateTitle>
-                  {canWrite && (
-                    <EmptyStateActions>
-                      <Button onClick={() => setLibraryOpen(true)}>
-                        <ImageIcon />
-                        从素材库添加
-                      </Button>
-                    </EmptyStateActions>
-                  )}
-                </EmptyState>
-              ) : (
-                <ShowcaseList
-                  items={view.items}
-                  busyIds={admin.busyIds}
-                  canWrite={canWrite}
-                  onReorder={(items) => void admin.reorder(items)}
-                  onToggle={(item) => void admin.toggleEnabled(item)}
-                  onEdit={(item) => setSheet({ open: true, item })}
-                  onRemove={(item) => void admin.remove(item)}
-                />
-              )}
-            </Card>
-
-            <div className="grid gap-5 lg:sticky lg:top-6">
-              <ShowcasePreview items={admin.playerItems} settings={view.settings} />
-              <SettingsPanel
-                settings={view.settings}
+            </CardHeader>
+            {view.items.length > 0 && enabledCount === 0 && (
+              <Notice tone="warning" className="m-3 mb-0">
+                {t("没有启用的作品，登录页显示默认背景")}
+              </Notice>
+            )}
+            {enabledCount > RECOMMENDED_MAX && (
+              <Notice tone="warning" className="m-3 mb-0">
+                {uiFormat("已启用 {0} 条，建议不超过 {1} 条", enabledCount, RECOMMENDED_MAX)}
+              </Notice>
+            )}
+            {view.items.length === 0 ? (
+              <EmptyState className="m-4 border-0">
+                <EmptyStateIcon>
+                  <Film />
+                </EmptyStateIcon>
+                <EmptyStateTitle>{t("还没有展示作品")}</EmptyStateTitle>
+              </EmptyState>
+            ) : (
+              <ShowcaseList
+                items={view.items}
+                busyIds={admin.busyIds}
                 canWrite={canWrite}
-                onChange={(next) => void admin.saveSettings(next)}
+                onReorder={(items) => void admin.reorder(items)}
+                onToggle={(item) => void admin.toggleEnabled(item)}
+                onEdit={(item) => setSheet({ open: true, item })}
+                onRemove={(item) => void admin.remove(item)}
               />
-            </div>
-          </div>
-        )}
-
-        <ShowcaseSheet
-          open={sheet.open}
-          item={sheet.item}
-          onClose={() => setSheet((prev) => ({ ...prev, open: false }))}
-          onSaved={admin.upsert}
-        />
-        <ShowcaseLibrary
-          open={libraryOpen}
-          onClose={() => setLibraryOpen(false)}
-          onAdd={admin.addFromLibrary}
-        />
-      </main>
+            )}
+          </Card>
+        </>
+      )}
+      {canWrite && (
+        <>
+          {" "}
+          <ShowcaseSheet
+            open={sheet.open}
+            item={sheet.item}
+            onClose={() => setSheet((prev) => ({ ...prev, open: false }))}
+            onSaved={admin.upsert}
+          />
+          <ShowcaseLibrary
+            open={libraryOpen}
+            onClose={() => setLibraryOpen(false)}
+            onAdd={admin.addFromLibrary}
+          />
+        </>
+      )}
     </div>
   );
 }

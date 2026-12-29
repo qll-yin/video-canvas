@@ -1,3 +1,4 @@
+import { uiText as t, uiFormat } from "@/i18n/ui";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { toast } from "sonner";
 
@@ -36,7 +37,7 @@ export const toPlayerItem = (item: ShowcaseAdminItem): ShowcaseItemDto => ({
 });
 
 /**
- * 登录页展示后台页的数据与操作：进页面取一次；改动先落到界面，请求失败再回滚到服务端的样子。
+ * 登录页标签的作品与轮播设置，打开标签时取一次；改动先落到界面，请求失败再回滚到服务端的样子。
  * 请求错误的全局提示由拦截器弹，这里只管状态。
  */
 export function useShowcaseAdmin() {
@@ -119,7 +120,7 @@ export function useShowcaseAdmin() {
         void reorderShowcase(items.map((entry) => entry.id)).catch(() => void reload());
         return { ...prev, items };
       });
-      toast.success("已撤销移除");
+      toast.success(t("已撤销移除"));
     },
     [aliveRef, reload],
   );
@@ -135,9 +136,9 @@ export function useShowcaseAdmin() {
         setView((prev) =>
           prev ? { ...prev, items: prev.items.filter((entry) => entry.id !== item.id) } : prev,
         );
-        toast("已从片单移除", {
+        toast(t("已从片单移除"), {
           action: {
-            label: "撤销",
+            label: t("撤销"),
             onClick: () => void restore(item, Math.max(index, 0)).catch(() => undefined),
           },
         });
@@ -166,7 +167,7 @@ export function useShowcaseAdmin() {
           added += 1;
         }
       } finally {
-        if (added > 0) toast.success(`已添加 ${added} 个作品，提示词已从生成记录带入`);
+        if (added > 0) toast.success(uiFormat("已添加 {0} 个作品，提示词已从生成记录带入", added));
       }
     },
     [upsert],
@@ -178,7 +179,7 @@ export function useShowcaseAdmin() {
       setView((prev) => (prev ? { ...prev, items } : prev));
       try {
         await reorderShowcase(items.map((item) => item.id));
-        if (aliveRef.current) toast("顺序已保存");
+        if (aliveRef.current) toast(t("顺序已保存"));
       } catch {
         if (aliveRef.current) void reload();
       }
